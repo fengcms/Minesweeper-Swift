@@ -1,0 +1,153 @@
+import Foundation
+
+public struct Configuration: Codable, Hashable, Sendable {
+    public var columns: Int
+    public var rows: Int
+    public var mines: Int
+    public var easy: Bool
+    public init(columns: Int = 9, rows: Int = 9, mines: Int = 10, easy: Bool = false) {
+        self.columns = columns; self.rows = rows; self.mines = mines; self.easy = easy
+    }
+    public var count: Int { columns * rows }
+    public var valid: Bool { (9...30).contains(columns) && (9...24).contains(rows) && mines > 0 && mines < count }
+    public var difficulty: String {
+        switch (columns, rows, mines) {
+        case (9, 9, 10): "初级"
+        case (16, 16, 40): "中级"
+        case (30, 16, 99): "高级"
+        default: "自定义"
+        }
+    }
+    public var key: String { "\(columns)x\(rows)-\(mines)-\(easy)" }
+    public static let presets = [Configuration(), Configuration(columns: 16, rows: 16, mines: 40), Configuration(columns: 30, rows: 16, mines: 99)]
+}
+
+public enum Outcome: String, Codable, Sendable { case ready, playing, won, lost }
+public struct Move: Sendable {
+    public var revealed: [Int] = []
+    public var exploded: Int?
+    public var changed: Bool = false
+    public init() {}
+}
+public struct Game: Codable, Sendable {
+    public let id: UUID
+    public var configuration: Configuration
+    public private(set) var mines: Set<Int> = []
+    public private(set) var revealed: Set<Int> = []
+    public private(set) var flags: Set<Int> = []
+    public private(set) var outcome: Outcome = .ready
+    public private(set) var exploded: Int?
+    public private(set) var startedAt: Date?
+    public init(configuration: Configuration) { self.id = UUID(); self.configuration = configuration }
+    public func neighbors(_ index: Int) -> [Int] {
+        let x = index % configuration.columns, y = index / configuration.columns
+        return (-1...1).flatMap { dy in (-1...1).compactMap { dx in
+            let nx = x + dx, ny = y + dy
+            return (dx != 0 || dy != 0) && nx >= 0 && ny >= 0 && nx < configuration.columns && ny < configuration.rows ? ny * configuration.columns + nx : nil
+        }}
+    }
+    public func number(_ index: Int) -> Int { neighbors(index).filter { mines.contains($0) }.count }
+    public mutating func toggleFlag(_ index: Int) -> Bool {
+        guard index >= 0, index < configuration.count, !revealed.contains(index), outcome == .ready || outcome == .playing else { return false }
+        if flags.contains(index) { flags.remove(index) } else { flags.insert(index) }
+        return true
+    }
+    public mutating func reveal(_ index: Int) -> Move {
+        var move = Move()
+        guard index >= 0, index < configuration.count, !flags.contains(index), !revealed.contains(index), outcome == .ready || outcome == .playing else { return move }
+        if outcome == .ready {
+            mines = Set((0..<configuration.count).filter { $0 != index }.shuffled().prefix(configuration.mines))
+            outcome = .playing; startedAt = Date()
+        }
+        if configuration.easy, mines.contains(index), let layout = safeLayout(at: index) { mines = layout }
+        move.changed = true
+        if mines.contains(index) { outcome = .lost; exploded = index; move.exploded = index; return move }
+        var pending = [index]
+        while let next = pending.popLast() {
+            guard !revealed.contains(next), !flags.contains(next), !mines.contains(next) else { continue }
+            revealed.insert(next); move.revealed.append(next)
+            if number(next) == 0 { pending.append(contentsOf: neighbors(next)) }
+        }
+        if revealed.count == configuration.count - configuration.mines { outcome = .won }
+        return move
+    }
+    public mutating func chord(_ index: Int) -> Move {
+        var result = Move()
+        guard outcome == .playing, revealed.contains(index), number(index) > 0,
+              neighbors(index).filter({ flags.contains($0) }).count == number(index) else { return result }
+        for next in neighbors(index).sorted() where !flags.contains(next) && !revealed.contains(next) {
+            let move = reveal(next)
+            result.changed = result.changed || move.changed
+            result.revealed += move.revealed
+            if let hit = move.exploded { result.exploded = hit; break }
+            if outcome == .won { break }
+        }
+        return result
+    }
+    public func safeLayout(at index: Int) -> Set<Int>? {
+        guard index >= 0, index < configuration.count else { return nil }
+        let constraints = revealed.map { Equation(cells: neighbors($0).filter { !revealed.contains($0) }, target: number($0)) }
+        return MineSolver.solve(count: configuration.count, total: configuration.mines, equations: constraints, safe: revealed.union([index]))
+    }
+    public var structurallyValid: Bool {
+        guard configuration.valid, revealed.allSatisfy({ (0..<configuration.count).contains($0) }), flags.allSatisfy({ (0..<configuration.count).contains($0) }), mines.allSatisfy({ (0..<configuration.count).contains($0) }), revealed.isDisjoint(with: flags), revealed.isDisjoint(with: mines) else { return false }
+        if outcome == .ready { return mines.isEmpty && revealed.isEmpty && startedAt == nil && exploded == nil }
+        guard mines.count == configuration.mines, startedAt != nil else { return false }
+        if outcome == .lost { return exploded.map { mines.contains($0) } == true }
+        guard exploded == nil else { return false }
+        return outcome == .won ? revealed.count == configuration.count - configuration.mines : revealed.count < configuration.count - configuration.mines
+    }
+}
+
+public struct Equation: Sendable {
+    public var cells: [Int]
+    public var target: Int
+    public init(cells: [Int], target: Int) { self.cells = cells; self.target = target }
+}
+
+/// Exact Boolean constraint solver. Flags never enter these equations.
+public enum MineSolver {
+    public static func solve(count: Int, total: Int, equations: [Equation], safe: Set<Int>) -> Set<Int>? {
+        guard count > 0, total >= 0, total <= count, safe.allSatisfy({ (0..<count).contains($0) }), equations.allSatisfy({ $0.target >= 0 && $0.target <= $0.cells.count && $0.cells.allSatisfy { (0..<count).contains($0) } }) else { return nil }
+        var values = Array(repeating: Int8(-1), count: count)
+        for i in safe { values[i] = 0 }
+        let all = equations + [Equation(cells: Array(0..<count), target: total)]
+        let frontier = Set(equations.flatMap(\.cells))
+        var weights = Array(repeating: 0, count: count)
+        for eq in equations { for cell in eq.cells { weights[cell] += 1 } }
+        func search(_ input: [Int8]) -> [Int8]? {
+            var values = input
+            var changed = true
+            while changed {
+                changed = false
+                for eq in all {
+                    var sum = 0, unknown: [Int] = []
+                    for cell in eq.cells {
+                        if values[cell] < 0 { unknown.append(cell) } else { sum += Int(values[cell]) }
+                    }
+                    let remaining = eq.target - sum
+                    if remaining < 0 || remaining > unknown.count { return nil }
+                    if !unknown.isEmpty && (remaining == 0 || remaining == unknown.count) {
+                        for cell in unknown { values[cell] = remaining == 0 ? 0 : 1 }
+                        changed = true
+                    }
+                }
+            }
+            // Variables outside the numbered frontier share only the global count.
+            guard let branch = frontier.filter({ values[$0] < 0 }).max(by: { weights[$0] == weights[$1] ? $0 > $1 : weights[$0] < weights[$1] }) else {
+                let assigned = values.filter { $0 == 1 }.count
+                let free = values.indices.filter { values[$0] < 0 }
+                let remaining = total - assigned
+                guard remaining >= 0 && remaining <= free.count else { return nil }
+                for (offset, cell) in free.enumerated() { values[cell] = offset < remaining ? 1 : 0 }
+                return values
+            }
+            for choice: Int8 in [0, 1] {
+                var candidate = values; candidate[branch] = choice
+                if let solution = search(candidate) { return solution }
+            }
+            return nil
+        }
+        return search(values).map { result in Set(result.indices.filter { result[$0] == 1 }) }
+    }
+}
