@@ -12,6 +12,21 @@ struct Preferences: Codable {
     var effects = true
     var musicVolume = 0.15
     var effectsVolume = 0.45
+    var colorThemes = ColorThemes()
+    init() {}
+    enum CodingKeys: String, CodingKey { case configuration, appearance, animationSpeed, celebration, music, effects, musicVolume, effectsVolume, colorThemes }
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        configuration = try c.decodeIfPresent(Configuration.self, forKey: .configuration) ?? Configuration()
+        appearance = try c.decodeIfPresent(String.self, forKey: .appearance) ?? "system"
+        animationSpeed = try c.decodeIfPresent(String.self, forKey: .animationSpeed) ?? "medium"
+        celebration = try c.decodeIfPresent(Bool.self, forKey: .celebration) ?? true
+        music = try c.decodeIfPresent(Bool.self, forKey: .music) ?? true
+        effects = try c.decodeIfPresent(Bool.self, forKey: .effects) ?? true
+        musicVolume = try c.decodeIfPresent(Double.self, forKey: .musicVolume) ?? 0.15
+        effectsVolume = try c.decodeIfPresent(Double.self, forKey: .effectsVolume) ?? 0.45
+        colorThemes = (try? c.decode(ColorThemes.self, forKey: .colorThemes)) ?? ColorThemes()
+    }
     var duration: Double { switch animationSpeed { case "none": 0; case "slow": 0.24; case "fast": 0.08; default: 0.15 } }
     var celebrationDuration: Double { switch animationSpeed { case "none": 0; case "slow": 2.4; case "fast": 0.8; default: 1.6 } }
 }
@@ -82,6 +97,7 @@ struct SavedState: Codable {
     private var work: Task<(Game, Move), Never>?
     private var hintTask: Task<Void, Never>?
     private let workDelay: Duration
+    private var colorSaveTask: Task<Void, Never>?
     private var animationTask: Task<Void, Never>?
     var terminal: Bool { game.outcome == .won || game.outcome == .lost }
     var blocked: Bool { paused || !active || busy || settingsVisible }
@@ -131,6 +147,27 @@ struct SavedState: Codable {
         lastTick = now
     }
     func syncAudio() { audio.update(preferences, playing: active && !paused && !terminal && !settingsVisible) }
+    func palette(for scheme: ColorScheme) -> GamePalette {
+        let mode: ThemeMode = scheme == .dark ? .dark : .light
+        return GamePalette(palette: preferences.colorThemes[mode], mode: mode)
+    }
+    func setColor(_ value: RGB?, id: GameColor, mode: ThemeMode) {
+        guard value == nil || value!.valid else { return }
+        preferences.colorThemes[mode].overrides[id.rawValue] = value
+        scheduleColorSave()
+    }
+    func resetColors(_ mode: ThemeMode? = nil) {
+        if let mode { preferences.colorThemes[mode] = ColorPalette() } else { preferences.colorThemes = ColorThemes() }
+        save()
+    }
+    private func scheduleColorSave() {
+        colorSaveTask?.cancel()
+        colorSaveTask = Task { [weak self] in
+            try? await Task.sleep(for: .milliseconds(250))
+            guard !Task.isCancelled else { return }
+            self?.save()
+        }
+    }
     func preferencesChanged() { syncAudio(); save() }
     func setActive(_ value: Bool) { accountTime(); active = value; syncAudio(); save() }
     func togglePause() {
@@ -222,6 +259,7 @@ struct SavedState: Codable {
         save()
     }
     func save() {
+        colorSaveTask?.cancel(); colorSaveTask = nil
         do {
             try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
             let state = SavedState(preferences: preferences, game: game, elapsed: elapsed, history: history)

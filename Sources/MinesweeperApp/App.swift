@@ -60,6 +60,7 @@ struct MainView: View {
     @Environment(\.colorScheme) private var colorScheme
     @State private var custom = false
     @State private var customConfig = Configuration()
+    var palette: GamePalette { session.palette(for: colorScheme) }
     var minimumWidth: Double { max(440, Double(session.game.configuration.columns) * 24 + 64) }
     var minimumHeight: Double { max(460, Double(session.game.configuration.rows) * 20 + 176) }
     var body: some View {
@@ -67,7 +68,7 @@ struct MainView: View {
             HStack {
                 meter(icon: "flag.fill", value: String(session.game.configuration.mines - session.game.flags.count), title: "剩余雷数")
                 Spacer()
-                Button { session.requestNew() } label: { Face(outcome: session.game.outcome).frame(width: 42, height: 42) }
+                Button { session.requestNew() } label: { Face(outcome: session.game.outcome, palette: palette).frame(width: 42, height: 42) }
                     .buttonStyle(.plain).help("新局（⌘N）").accessibilityLabel("新局")
                 Spacer()
                 meter(icon: "clock", value: timeString(session.elapsed), title: "用时")
@@ -75,21 +76,23 @@ struct MainView: View {
             HStack(spacing: 8) {
                 Text(session.game.configuration.difficulty).font(.caption.weight(.medium))
                 Text(session.game.configuration.easy ? "容易" : "经典").font(.caption.weight(.semibold)).padding(.horizontal, 8).padding(.vertical, 3)
-                    .background(session.game.configuration.easy ? Color.green.opacity(0.12) : Color.accentColor.opacity(0.1), in: Capsule())
-                Text("\(session.game.configuration.columns) × \(session.game.configuration.rows)").font(.caption).foregroundStyle(.secondary)
+                    .background(palette.color(session.game.configuration.easy ? .easyBadge : .classicBadge).opacity(session.game.configuration.easy ? 0.12 : 0.1), in: Capsule())
+                Text("\(session.game.configuration.columns) × \(session.game.configuration.rows)").font(.caption).foregroundStyle(palette.color(.secondaryText))
             }
             Board(session: session).id(session.game.id).transition(.opacity).padding(.horizontal, 14).padding(.top, 4)
             HStack {
-                Text(session.status).font(.callout).foregroundStyle(session.terminal ? .primary : .secondary)
+                Text(session.status).font(.callout).foregroundStyle(palette.color(session.terminal ? .primaryText : .secondaryText))
                 Spacer()
                 if session.game.outcome == .won {
-                    if session.isRecord { Label("新纪录", systemImage: "trophy.fill").foregroundStyle(.orange).font(.caption.weight(.semibold)) }
+                    if session.isRecord { Label("新纪录", systemImage: "trophy.fill").foregroundStyle(palette.color(.record)).font(.caption.weight(.semibold)) }
                     Button("再来一局") { session.requestNew() }.buttonStyle(.borderedProminent)
-                } else if let best = session.personalBest { Text("最佳 \(timeString(best))").font(.caption).foregroundStyle(.secondary) }
+                } else if let best = session.personalBest { Text("最佳 \(timeString(best))").font(.caption).foregroundStyle(palette.color(.secondaryText)) }
             }.padding(.horizontal, 26).padding(.top, 8).padding(.bottom, 18)
         }
+        .foregroundStyle(palette.color(.primaryText))
+        .tint(palette.color(.accent))
         .frame(minWidth: minimumWidth, minHeight: minimumHeight)
-        .background(MeadowBackground())
+        .background(MeadowBackground(palette: palette))
         .background(NewGameShortcuts(session: session).frame(width: 0, height: 0))
         .toolbar {
             ToolbarItemGroup(placement: .automatic) {
@@ -139,25 +142,26 @@ struct MainView: View {
     }
     func meter(icon: String, value: String, title: String) -> some View {
         VStack(alignment: .leading, spacing: 3) {
-            Label(title, systemImage: icon).font(.caption).foregroundStyle(.secondary)
+            Label(title, systemImage: icon).font(.caption).foregroundStyle(palette.color(.secondaryText))
             Text(value).font(.system(size: 27, weight: .medium, design: .rounded)).monospacedDigit().frame(minWidth: 90, alignment: .leading)
         }.accessibilityElement(children: .combine)
     }
 }
 struct Face: View {
     var outcome: Outcome
+    var palette: GamePalette
     var body: some View {
         Canvas { context, size in
             let rect = CGRect(origin: .zero, size: size).insetBy(dx: 3, dy: 3)
-            context.fill(Path(ellipseIn: rect), with: .color(Color(red: 1, green: 0.8, blue: 0.28)))
-            context.stroke(Path(ellipseIn: rect), with: .color(.orange.opacity(0.4)), lineWidth: 1)
+            context.fill(Path(ellipseIn: rect), with: .color(palette.color(.faceFill)))
+            context.stroke(Path(ellipseIn: rect), with: .color(palette.color(.faceBorder).opacity(0.4)), lineWidth: 1)
             for x in [15.0, 27.0] {
                 if outcome == .lost {
-                    var p = Path(); p.move(to: CGPoint(x: x-2, y: 15)); p.addLine(to: CGPoint(x: x+2, y: 19)); p.move(to: CGPoint(x: x+2, y: 15)); p.addLine(to: CGPoint(x: x-2, y: 19)); context.stroke(p, with: .color(.black.opacity(0.8)), lineWidth: 1.5)
-                } else { context.fill(Path(ellipseIn: CGRect(x: x-1.5, y: 15, width: 3, height: 4)), with: .color(.black.opacity(0.8))) }
+                    var p = Path(); p.move(to: CGPoint(x: x-2, y: 15)); p.addLine(to: CGPoint(x: x+2, y: 19)); p.move(to: CGPoint(x: x+2, y: 15)); p.addLine(to: CGPoint(x: x-2, y: 19)); context.stroke(p, with: .color(palette.color(.faceFeatures).opacity(0.8)), lineWidth: 1.5)
+                } else { context.fill(Path(ellipseIn: CGRect(x: x-1.5, y: 15, width: 3, height: 4)), with: .color(palette.color(.faceFeatures).opacity(0.8))) }
             }
-            var smile = Path(); smile.move(to: CGPoint(x: 13, y: outcome == .lost ? 30 : 26)); smile.addQuadCurve(to: CGPoint(x: 29, y: outcome == .lost ? 30 : 26), control: CGPoint(x: 21, y: outcome == .lost ? 20 : 36)); context.stroke(smile, with: .color(.black.opacity(0.8)), style: StrokeStyle(lineWidth: 1.7, lineCap: .round))
-            if outcome == .won { context.fill(Path(roundedRect: CGRect(x: 10, y: 14, width: 23, height: 7), cornerRadius: 2), with: .color(.black.opacity(0.8))) }
+            var smile = Path(); smile.move(to: CGPoint(x: 13, y: outcome == .lost ? 30 : 26)); smile.addQuadCurve(to: CGPoint(x: 29, y: outcome == .lost ? 30 : 26), control: CGPoint(x: 21, y: outcome == .lost ? 20 : 36)); context.stroke(smile, with: .color(palette.color(.faceFeatures).opacity(0.8)), style: StrokeStyle(lineWidth: 1.7, lineCap: .round))
+            if outcome == .won { context.fill(Path(roundedRect: CGRect(x: 10, y: 14, width: 23, height: 7), cornerRadius: 2), with: .color(palette.color(.sunglasses).opacity(0.8))) }
         }
     }
 }

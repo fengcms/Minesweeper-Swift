@@ -3,13 +3,14 @@ import AppKit
 
 /// Procedural, static meadow texture. No downloaded images or animation overhead.
 struct MeadowBackground: View {
-    @Environment(\.colorScheme) var scheme
+    var palette: GamePalette
+    var scheme: ColorScheme { palette.mode == .dark ? .dark : .light }
     var body: some View {
         ZStack {
             if scheme == .dark {
-                LinearGradient(colors: [Color(red: 0.11, green: 0.14, blue: 0.15), Color(red: 0.09, green: 0.11, blue: 0.12)], startPoint: .topLeading, endPoint: .bottomTrailing)
+                LinearGradient(colors: [palette.color(.backgroundStart), palette.color(.backgroundMiddle), palette.color(.backgroundEnd)], startPoint: .topLeading, endPoint: .bottomTrailing)
             } else {
-                LinearGradient(colors: [Color(red: 0.75, green: 0.84, blue: 0.78), Color(red: 0.63, green: 0.77, blue: 0.70), Color(red: 0.70, green: 0.80, blue: 0.68)], startPoint: .topLeading, endPoint: .bottomTrailing)
+                LinearGradient(colors: [palette.color(.backgroundStart), palette.color(.backgroundMiddle), palette.color(.backgroundEnd)], startPoint: .topLeading, endPoint: .bottomTrailing)
                 Canvas { context, size in
                     for i in 0..<200 {
                         let n = Double(i)
@@ -18,7 +19,7 @@ struct MeadowBackground: View {
                         var blade = Path()
                         blade.move(to: CGPoint(x: x, y: y))
                         blade.addQuadCurve(to: CGPoint(x: x + sin(n) * 8, y: y - 12 - Double(i % 11)), control: CGPoint(x: x + 5, y: y - 8))
-                        context.stroke(blade, with: .color(Color(red: 0.24, green: 0.43, blue: 0.31).opacity(0.055)), lineWidth: 1)
+                        context.stroke(blade, with: .color(palette.color(.grass).opacity(0.055)), lineWidth: 1)
                     }
                 }
             }
