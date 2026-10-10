@@ -11,7 +11,15 @@
 open build/Minesweeper.app
 ```
 
-需要 Apple Command Line Tools 或 Xcode。应用无第三方运行时依赖，音频已随源码打包，离线运行。可在 Xcode 中打开 `Package.swift`；打包使用上述脚本。当前使用本机临时签名，尚未制作发布安装包。
+需要 Apple Command Line Tools 或 Xcode。应用无第三方运行时依赖，音频已随源码打包，离线运行。可在 Xcode 中打开 `Package.swift`；打包使用上述脚本。当前使用本机临时签名，尚未经过 Apple 公证。
+
+生成 DMG 安装包：
+
+```sh
+./scripts/build-dmg.sh
+```
+
+输出 `build/Minesweeper-1.1.0-arm64.dmg` 和 SHA-256 校验文件。DMG 包含应用、Applications 快捷方式及安装说明。GitHub Release 提供下载。
 
 ## 玩法
 
