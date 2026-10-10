@@ -64,6 +64,7 @@ struct SavedState: Codable {
     @Published private(set) var showWorkHint = false
     @Published var settingsVisible = false
     @Published var settingsRequested = false
+    @Published var settingsPage: SettingsPage = .game
     @Published var pendingNew: Configuration?
     @Published var error: String?
     @Published var lastMove: [Int] = []

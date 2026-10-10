@@ -26,7 +26,7 @@ import MinesweeperCore
                 Button("操作说明") { showRules() }
             }
             CommandGroup(replacing: .appInfo) {
-                Button("关于扫雷") { NSApp.orderFrontStandardAboutPanel(options: [.applicationName: "扫雷 · Minesweeper", .applicationVersion: "1.0.0", .credits: NSAttributedString(string: "原生 macOS 经典扫雷与动态容易模式\n作者：Fungleo\n键鼠请游戏人间 风流谈笑傲江湖\n音乐：Carefree — Kevin MacLeod (CC BY 4.0)\n音效：Kenney (CC0)")]) }
+                OpenSettingsButton(session: session, page: .about, title: "关于扫雷")
             }
         }
 
@@ -48,8 +48,10 @@ struct OpenHistoryButton: View {
 struct OpenSettingsButton: View {
     @ObservedObject var session: Session
     @Environment(\.openWindow) var openWindow
+    var page: SettingsPage = .game
+    var title = "设置…"
     var body: some View {
-        Button("设置…") { openWindow(id: "game"); session.settingsRequested = true }
+        Button(title) { session.settingsPage = page; openWindow(id: "game"); session.settingsRequested = true }
     }
 }
 struct MainView: View {
@@ -118,15 +120,7 @@ struct MainView: View {
         } message: { Text("当前对局将记录为放弃。") }
         .alert("提示", isPresented: Binding(get: { session.error != nil }, set: { if !$0 { session.error = nil } })) { Button("好") { session.error = nil } } message: { Text(session.error ?? "") }
         .sheet(isPresented: $session.settingsRequested) {
-            VStack(spacing: 0) {
-                HStack {
-                    Text("设置").font(.headline)
-                    Spacer()
-                    Button("完成") { session.settingsRequested = false }.keyboardShortcut(.cancelAction)
-                }.padding(.horizontal, 20).padding(.vertical, 12)
-                Divider()
-                SettingsView(session: session)
-            }.preferredColorScheme(session.scheme)
+            SettingsView(session: session).preferredColorScheme(session.scheme)
         }
         .sheet(isPresented: $custom) {
             VStack(alignment: .leading, spacing: 18) {
