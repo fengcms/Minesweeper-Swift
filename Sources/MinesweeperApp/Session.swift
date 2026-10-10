@@ -61,6 +61,7 @@ struct SavedState: Codable {
     @Published var paused = false
     @Published var active = true
     @Published var busy = false
+    @Published private(set) var showWorkHint = false
     @Published var settingsVisible = false
     @Published var settingsRequested = false
     @Published var pendingNew: Configuration?
@@ -78,17 +79,20 @@ struct SavedState: Codable {
     private var lastSave = ProcessInfo.processInfo.systemUptime
     private var ticker: Timer?
     private var work: Task<(Game, Move), Never>?
+    private var hintTask: Task<Void, Never>?
+    private let workDelay: Duration
     private var animationTask: Task<Void, Never>?
     var terminal: Bool { game.outcome == .won || game.outcome == .lost }
     var blocked: Bool { paused || !active || busy || settingsVisible }
     var animationDuration: Double { NSWorkspace.shared.accessibilityDisplayShouldReduceMotion ? 0 : preferences.duration }
     var scheme: ColorScheme? { preferences.appearance == "dark" ? .dark : preferences.appearance == "light" ? .light : nil }
     var status: String {
-        if busy { return "正在推理安全布局…" }
+        if showWorkHint { return "正在推理安全布局…" }
         if paused || !active { return "已暂停" }
         switch game.outcome { case .ready: return "点击任意方格开始"; case .playing: return game.configuration.easy ? "存在安全可能，点击就安全" : "仔细观察，谨慎揭格"; case .won: return "胜利！"; case .lost: return "触雷了，再来一局" }
     }
-    init() {
+    init(workDelay: Duration = .zero) {
+        self.workDelay = workDelay
         let verification = CommandLine.arguments.contains("--verification")
         let arguments = CommandLine.arguments
         if verification, let index = arguments.firstIndex(of: "--verification-directory"), index + 1 < arguments.count {
@@ -125,7 +129,7 @@ struct SavedState: Codable {
         if game.outcome == .playing && !paused && active && !busy && delta >= 0 && delta < 2 { elapsed += delta }
         lastTick = now
     }
-    func syncAudio() { audio.update(preferences, playing: active && !paused && !busy && !terminal && !settingsVisible) }
+    func syncAudio() { audio.update(preferences, playing: active && !paused && !terminal && !settingsVisible) }
     func preferencesChanged() { syncAudio(); save() }
     func setActive(_ value: Bool) { accountTime(); active = value; syncAudio(); save() }
     func togglePause() {
@@ -143,7 +147,7 @@ struct SavedState: Codable {
         guard config.valid else { return }
         accountTime()
         if game.outcome == .playing { record("放弃") }
-        generation = UUID(); work?.cancel(); work = nil; animationTask?.cancel(); animationRunning = false; busy = false; paused = settingsVisible
+        generation = UUID(); work?.cancel(); work = nil; hintTask?.cancel(); showWorkHint = false; animationTask?.cancel(); animationRunning = false; busy = false; paused = settingsVisible
         withAnimation(.easeInOut(duration: animationDuration)) { game = Game(configuration: config) }
         preferences.configuration = config
         elapsed = 0; focused = 0; lastMove = []; flagAnimation = nil; animationDate = .distantPast
@@ -160,12 +164,20 @@ struct SavedState: Codable {
     }
     func reveal(_ index: Int, chord: Bool = false) {
         guard !blocked, !terminal, (0..<game.configuration.count).contains(index) else { return }
+        if chord && !game.canChord(index) { return }
         if !chord && (game.flags.contains(index) || game.revealed.contains(index)) { return }
         accountTime(); focused = index
         // All rule work runs away from the UI. Discard a result if a new game started.
-        busy = true; syncAudio()
-        let current = game, token = generation
+        busy = true
+        let current = game, token = generation, delay = workDelay
+        hintTask?.cancel(); showWorkHint = false
+        hintTask = Task {
+            try? await Task.sleep(for: .milliseconds(300))
+            guard !Task.isCancelled, generation == token, busy else { return }
+            showWorkHint = true
+        }
         let task = Task.detached(priority: .userInitiated) {
+                if delay > .zero { try? await Task.sleep(for: delay) }
                 var updated = current
                 let move = chord ? updated.chord(index) : updated.reveal(index)
                 return (updated, move)
@@ -174,7 +186,7 @@ struct SavedState: Codable {
         Task {
             let result = await task.value
             guard generation == token else { return }
-            work = nil
+            work = nil; hintTask?.cancel(); showWorkHint = false
             game = result.0; busy = false; lastTick = ProcessInfo.processInfo.systemUptime
             if terminal { paused = false }
             let move = result.1

@@ -71,10 +71,15 @@ public struct Game: Codable, Sendable {
         if revealed.count == configuration.count - configuration.mines { outcome = .won; flags = mines }
         return move
     }
+    public func canChord(_ index: Int) -> Bool {
+        guard outcome == .playing, revealed.contains(index), number(index) > 0 else { return false }
+        let adjacent = neighbors(index)
+        return adjacent.filter { flags.contains($0) }.count == number(index)
+            && adjacent.contains { !revealed.contains($0) && !flags.contains($0) }
+    }
     public mutating func chord(_ index: Int) -> Move {
         var result = Move()
-        guard outcome == .playing, revealed.contains(index), number(index) > 0,
-              neighbors(index).filter({ flags.contains($0) }).count == number(index) else { return result }
+        guard canChord(index) else { return result }
         for next in neighbors(index).sorted() where !flags.contains(next) && !revealed.contains(next) {
             if Task.isCancelled { break }
             let move = reveal(next)

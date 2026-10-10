@@ -28,6 +28,20 @@ extension Bundle { static var module: Bundle { .main } }
         paused.reveal(0); paused.newGame(Configuration.presets[2])
         try? await Task.sleep(for: .milliseconds(100))
         precondition(paused.game.configuration.columns == 30 && paused.game.outcome == .ready && !paused.busy)
+        // Invalid chords do not start background work or visible feedback.
+        paused.reveal(0, chord: true)
+        precondition(!paused.busy && !paused.showWorkHint)
+        let slow = Session(workDelay: .milliseconds(400))
+        slow.newGame(Configuration(columns: 9, rows: 9, mines: 80, easy: true))
+        slow.reveal(0)
+        precondition(slow.busy && !slow.showWorkHint)
+        try? await Task.sleep(for: .milliseconds(340))
+        precondition(slow.busy && slow.showWorkHint)
+        while slow.busy { try? await Task.sleep(for: .milliseconds(10)) }
+        precondition(!slow.showWorkHint && slow.game.outcome == .won)
+        slow.newGame(Configuration()); slow.reveal(0); slow.newGame(Configuration.presets[2])
+        try? await Task.sleep(for: .milliseconds(450))
+        precondition(!slow.busy && !slow.showWorkHint && slow.game.outcome == .ready)
         // Invalid storage preserves its bytes before replacement.
         try! Data("invalid".utf8).write(to: paused.directory.appendingPathComponent("state-v1.json"))
         let repaired = Session()

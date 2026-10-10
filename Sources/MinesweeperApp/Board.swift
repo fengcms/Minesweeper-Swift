@@ -30,10 +30,7 @@ struct Board: View {
                         if session.active { Button("继续游戏") { session.togglePause() }.buttonStyle(.borderedProminent) }
                     }
                 }
-                if session.busy {
-                    VStack(spacing: 10) { ProgressView(); Text("正在推理…").font(.caption) }
-                        .padding(18).background(.regularMaterial, in: RoundedRectangle(cornerRadius: 12))
-                }
+
             }.frame(maxWidth: .infinity, maxHeight: .infinity)
                 .animation(.easeInOut(duration: session.animationDuration), value: session.paused)
         }
