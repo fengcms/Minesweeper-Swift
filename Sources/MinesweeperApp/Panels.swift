@@ -28,7 +28,7 @@ struct SettingsView: View {
                     switch session.settingsPage {
                     case .game: gameSettings
                     case .appearance: appearanceSettings
-                    case .colors: colorsSettings
+                    case .colors: ColorSettings(session: session)
                     case .sound: soundSettings
                     case .about: AboutContent(palette: palette)
                     }
@@ -76,12 +76,6 @@ struct SettingsView: View {
                 session.preferences.appearance = "system"; session.preferences.animationSpeed = "medium"; session.preferences.celebration = true
                 session.preferencesChanged()
             }
-        }
-    }
-    private var colorsSettings: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Text("自定义配色").font(.headline)
-            Text("接下来在这里配置亮色和暗色方案，预览棋盘，并恢复单项或全部默认颜色。").foregroundStyle(palette.color(.secondaryText))
         }
     }
     private var soundSettings: some View {

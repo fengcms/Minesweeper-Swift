@@ -75,7 +75,7 @@ enum GameColor: String, CaseIterable, Identifiable {
         case .number4: return system(.systemIndigo)
         case .number5, .record, .confetti3: return system(.systemOrange)
         case .number6: return system(.systemTeal)
-        case .number8, .secondaryText: return system(.secondaryLabelColor)
+        case .number8, .secondaryText: return dark ? RGB(0.60,0.60,0.62) : RGB(0.42,0.42,0.44)
         case .accent, .classicBadge, .focus, .revealFeedback: return system(.controlAccentColor)
         case .easyBadge: return system(.systemGreen)
         case .confetti1: return system(.systemBlue)
@@ -85,7 +85,7 @@ enum GameColor: String, CaseIterable, Identifiable {
         case .cellHighlight: return RGB(1,1,1)
         case .shadow, .faceFeatures, .sunglasses: return RGB(0,0,0)
         case .faceBorder: return system(.systemOrange)
-        default: return system(.labelColor)
+        default: return primary
         }
     }
 }

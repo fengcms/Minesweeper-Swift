@@ -72,9 +72,20 @@ extension Bundle { static var module: Bundle { .main } }
         precondition(partial.preferences.colorThemes.light.overrides.isEmpty && !partial.preferences.colorThemes.dark.overrides.isEmpty)
         partial.setColor(rgb, id: .flag, mode: .light); partial.resetColors(.light)
         precondition(partial.preferences.colorThemes.light.overrides.isEmpty && !partial.preferences.colorThemes.dark.overrides.isEmpty)
+        for mode in ThemeMode.allCases {
+            for (index, id) in GameColor.allCases.enumerated() {
+                let sample = RGB(Double(index) / 50, 0.25, 0.75)
+                partial.setColor(sample, id: id, mode: mode)
+                precondition(partial.preferences.colorThemes[mode].value(id, mode: mode) == sample)
+            }
+        }
+        precondition(GameColor.allCases.count == 42 && GameColor.allCases.allSatisfy { !$0.title.isEmpty })
+        let intact = partial.preferences.colorThemes
+        partial.setColor(RGB(-1, 0, 0), id: .flag, mode: .light)
+        precondition(partial.preferences.colorThemes == intact)
         partial.resetColors()
         precondition(partial.preferences.colorThemes == ColorThemes() && partial.game.id == gameID && partial.history.count == historyCount)
-        precondition(partial.preferences.configuration == oldPreferences.configuration && partial.preferences.music == oldPreferences.music && partial.preferences.animationSpeed == oldPreferences.animationSpeed)
+        precondition(partial.preferences.configuration == oldPreferences.configuration && partial.preferences.music == oldPreferences.music && partial.preferences.animationSpeed == oldPreferences.animationSpeed && partial.preferences.effects == oldPreferences.effects && partial.preferences.musicVolume == oldPreferences.musicVolume && partial.preferences.effectsVolume == oldPreferences.effectsVolume && partial.preferences.appearance == oldPreferences.appearance && partial.preferences.celebration == oldPreferences.celebration)
         // Invalid storage preserves its bytes before replacement.
         try! Data("invalid".utf8).write(to: paused.directory.appendingPathComponent("state-v1.json"))
         let repaired = Session()
