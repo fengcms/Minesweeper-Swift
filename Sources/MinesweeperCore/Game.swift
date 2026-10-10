@@ -31,7 +31,7 @@ public struct Move: Sendable {
 }
 public struct Game: Codable, Sendable {
     public let id: UUID
-    public var configuration: Configuration
+    public let configuration: Configuration
     public private(set) var mines: Set<Int> = []
     public private(set) var revealed: Set<Int> = []
     public private(set) var flags: Set<Int> = []
@@ -68,7 +68,7 @@ public struct Game: Codable, Sendable {
             revealed.insert(next); move.revealed.append(next)
             if number(next) == 0 { pending.append(contentsOf: neighbors(next)) }
         }
-        if revealed.count == configuration.count - configuration.mines { outcome = .won }
+        if revealed.count == configuration.count - configuration.mines { outcome = .won; flags = mines }
         return move
     }
     public mutating func chord(_ index: Int) -> Move {
@@ -76,6 +76,7 @@ public struct Game: Codable, Sendable {
         guard outcome == .playing, revealed.contains(index), number(index) > 0,
               neighbors(index).filter({ flags.contains($0) }).count == number(index) else { return result }
         for next in neighbors(index).sorted() where !flags.contains(next) && !revealed.contains(next) {
+            if Task.isCancelled { break }
             let move = reveal(next)
             result.changed = result.changed || move.changed
             result.revealed += move.revealed
@@ -86,8 +87,25 @@ public struct Game: Codable, Sendable {
     }
     public func safeLayout(at index: Int) -> Set<Int>? {
         guard index >= 0, index < configuration.count else { return nil }
-        let constraints = revealed.map { Equation(cells: neighbors($0).filter { !revealed.contains($0) }, target: number($0)) }
-        return MineSolver.solve(count: configuration.count, total: configuration.mines, equations: constraints, safe: revealed.union([index]))
+        if outcome == .ready {
+            return MineSolver.solve(count: configuration.count, total: configuration.mines, equations: [], safe: [index], seed: UInt64(index))
+        }
+        if !mines.contains(index) { return mines }
+        var seed = UInt64(index + 1)
+        for byte in id.uuidString.utf8 { seed = (seed ^ UInt64(byte)) &* 1099511628211 }
+        for cell in mines.sorted() { seed = (seed ^ UInt64(cell)) &* 1099511628211 }
+        var random = LayoutRandom(seed: seed)
+        // A two-cell swap is enough when both cells touch exactly the same clues.
+        // This preserves the entire existing layout except for the necessary move.
+        let clues = Set(neighbors(index).filter { revealed.contains($0) })
+        let destinations = (0..<configuration.count).filter {
+            !revealed.contains($0) && !mines.contains($0) && Set(neighbors($0).filter { revealed.contains($0) }) == clues
+        }
+        if let destination = destinations.shuffled(using: &random).first {
+            var layout = mines; layout.remove(index); layout.insert(destination); return layout
+        }
+        let constraints = revealed.sorted().map { Equation(cells: neighbors($0).filter { !revealed.contains($0) }, target: number($0)) }
+        return MineSolver.solve(count: configuration.count, total: configuration.mines, equations: constraints, safe: revealed.union([index]), preferred: mines, seed: seed)
     }
     public var structurallyValid: Bool {
         guard configuration.valid, revealed.allSatisfy({ (0..<configuration.count).contains($0) }), flags.allSatisfy({ (0..<configuration.count).contains($0) }), mines.allSatisfy({ (0..<configuration.count).contains($0) }), revealed.isDisjoint(with: flags), revealed.isDisjoint(with: mines) else { return false }
@@ -105,17 +123,34 @@ public struct Equation: Sendable {
     public init(cells: [Int], target: Int) { self.cells = cells; self.target = target }
 }
 
-/// Exact Boolean constraint solver. Flags never enter these equations.
+struct LayoutRandom: RandomNumberGenerator {
+    var state: UInt64
+    init(seed: UInt64) { state = seed }
+    mutating func next() -> UInt64 {
+        state &+= 0x9E3779B97F4A7C15
+        var value = state
+        value = (value ^ (value >> 30)) &* 0xBF58476D1CE4E5B9
+        value = (value ^ (value >> 27)) &* 0x94D049BB133111EB
+        return value ^ (value >> 31)
+    }
+}
+
+/// Exact feasibility solver. Preferences and random ordering never exclude legal solutions.
+/// Randomized search removes index bias; it is not uniform sampling of all constrained layouts.
 public enum MineSolver {
-    public static func solve(count: Int, total: Int, equations: [Equation], safe: Set<Int>) -> Set<Int>? {
+    public static func solve(count: Int, total: Int, equations: [Equation], safe: Set<Int>, preferred: Set<Int>? = nil, seed: UInt64 = 0) -> Set<Int>? {
         guard count > 0, total >= 0, total <= count, safe.allSatisfy({ (0..<count).contains($0) }), equations.allSatisfy({ $0.target >= 0 && $0.target <= $0.cells.count && $0.cells.allSatisfy { (0..<count).contains($0) } }) else { return nil }
         var values = Array(repeating: Int8(-1), count: count)
         for i in safe { values[i] = 0 }
         let all = equations + [Equation(cells: Array(0..<count), target: total)]
-        let frontier = Set(equations.flatMap(\.cells))
+        var random = LayoutRandom(seed: seed)
+        let order = Array(0..<count).shuffled(using: &random)
+        let frontierCells = Set(equations.flatMap(\.cells))
+        let frontier = order.filter { frontierCells.contains($0) }
         var weights = Array(repeating: 0, count: count)
         for eq in equations { for cell in eq.cells { weights[cell] += 1 } }
         func search(_ input: [Int8]) -> [Int8]? {
+            if Task.isCancelled { return nil }
             var values = input
             var changed = true
             while changed {
@@ -134,15 +169,17 @@ public enum MineSolver {
                 }
             }
             // Variables outside the numbered frontier share only the global count.
-            guard let branch = frontier.filter({ values[$0] < 0 }).max(by: { weights[$0] == weights[$1] ? $0 > $1 : weights[$0] < weights[$1] }) else {
+            guard let branch = frontier.filter({ values[$0] < 0 }).max(by: { weights[$0] < weights[$1] }) else {
                 let assigned = values.filter { $0 == 1 }.count
-                let free = values.indices.filter { values[$0] < 0 }
+                let free = order.filter { values[$0] < 0 }
+                let prioritized = preferred.map { mines in free.filter { mines.contains($0) } + free.filter { !mines.contains($0) } } ?? free
                 let remaining = total - assigned
                 guard remaining >= 0 && remaining <= free.count else { return nil }
-                for (offset, cell) in free.enumerated() { values[cell] = offset < remaining ? 1 : 0 }
+                for (offset, cell) in prioritized.enumerated() { values[cell] = offset < remaining ? 1 : 0 }
                 return values
             }
-            for choice: Int8 in [0, 1] {
+            let first: Int8 = preferred.map { $0.contains(branch) ? 1 : 0 } ?? Int8(order.firstIndex(of: branch)! % 2)
+            for choice: Int8 in [first, 1 - first] {
                 var candidate = values; candidate[branch] = choice
                 if let solution = search(candidate) { return solution }
             }
