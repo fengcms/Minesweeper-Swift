@@ -124,17 +124,17 @@ struct AboutContent: View {
             VStack(spacing: 8) {
                 Text("作者 · Fungleo").font(.headline)
                 Text("键鼠轻游戏人间 风流谈笑傲江湖").font(.system(size: 14, design: .serif))
-                Link("GitHub · fengcms/Minesweeper-Swift", destination: URL(string: "https://github.com/fengcms/Minesweeper-Swift")!)
-                Link("个人博客 · fungleo.com", destination: URL(string: "http://fungleo.com")!)
+                Link("GitHub · fengcms/Minesweeper-Swift", destination: URL(string: "https://github.com/fengcms/Minesweeper-Swift")!).foregroundStyle(palette.color(.accent))
+                Link("个人博客 · fungleo.com", destination: URL(string: "http://fungleo.com")!).foregroundStyle(palette.color(.accent))
             }.padding(.top, 8)
             DisclosureGroup("音乐与素材致谢") {
                 VStack(alignment: .leading, spacing: 8) {
                     Text("Carefree — Kevin MacLeod · CC BY 4.0\n原曲随应用打包，播放时低音量循环。")
-                    Link("音乐来源", destination: URL(string: "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037")!)
-                    Link("CC BY 4.0 许可证", destination: URL(string: "https://creativecommons.org/licenses/by/4.0/")!)
+                    Link("音乐来源", destination: URL(string: "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037")!).foregroundStyle(palette.color(.accent))
+                    Link("CC BY 4.0 许可证", destination: URL(string: "https://creativecommons.org/licenses/by/4.0/")!).foregroundStyle(palette.color(.accent))
                     Text("操作音效：Kenney · CC0\n部分音效已转换为 WAV，来源记录随应用保存。")
-                    Link("Kenney 素材", destination: URL(string: "https://kenney.nl/assets")!)
-                    Link("CC0 许可证", destination: URL(string: "https://creativecommons.org/publicdomain/zero/1.0/")!)
+                    Link("Kenney 素材", destination: URL(string: "https://kenney.nl/assets")!).foregroundStyle(palette.color(.accent))
+                    Link("CC0 许可证", destination: URL(string: "https://creativecommons.org/publicdomain/zero/1.0/")!).foregroundStyle(palette.color(.accent))
                 }.font(.caption).padding(.top, 8).frame(maxWidth: .infinity, alignment: .leading)
             }.padding(.top, 8)
         }.frame(maxWidth: .infinity)

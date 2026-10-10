@@ -6,14 +6,15 @@ struct ColorSettings: View {
     @Environment(\.colorScheme) private var scheme
     @State private var mode: ThemeMode = .light
     @State private var resetAll = false
+    var interfacePalette: GamePalette { session.palette(for: scheme) }
     var palette: GamePalette { GamePalette(palette: session.preferences.colorThemes[mode], mode: mode) }
     var lowContrast: Bool { !palette.palette.overrides.isEmpty && (GameColor.numbers.contains { palette.rgb($0).contrast(palette.rgb(.revealed)) < 2 } || palette.rgb(.primaryText).contrast(palette.rgb(.backgroundMiddle)) < 3) }
     var body: some View {
         VStack(alignment: .leading, spacing: 18) {
             Picker("编辑配色", selection: $mode) { ForEach(ThemeMode.allCases) { Text($0.title).tag($0) } }.pickerStyle(.segmented)
             ThemePreview(palette: palette)
-            Text("预览为独立示意棋盘。编辑对应方案会立即应用，不改变当前对局。阴影、纹理等透明度沿用绘制规则；暗色默认不显示草地纹理。").font(.caption).foregroundStyle(.secondary)
-            if lowContrast { Label("部分文字或数字对比偏低，可调整颜色或恢复默认。", systemImage: "circle.lefthalf.filled").font(.caption).foregroundStyle(.secondary) }
+            Text("预览为独立示意棋盘。编辑对应方案会立即应用，不改变当前对局。阴影、纹理等透明度沿用绘制规则；暗色默认不显示草地纹理。").font(.caption).foregroundStyle(interfacePalette.color(.secondaryText))
+            if lowContrast { Label("部分文字或数字对比偏低，可调整颜色或恢复默认。", systemImage: "circle.lefthalf.filled").font(.caption).foregroundStyle(interfacePalette.color(.secondaryText)) }
             HStack {
                 Button("恢复当前方案") { session.resetColors(mode) }
                 Button("恢复全部颜色…") { resetAll = true }
@@ -26,7 +27,7 @@ struct ColorSettings: View {
                     }
                 }
             }
-            Text("窗口按钮、系统菜单及控件材质由 macOS 管理。").font(.caption).foregroundStyle(.secondary)
+            Text("窗口按钮、系统菜单及控件材质由 macOS 管理。").font(.caption).foregroundStyle(interfacePalette.color(.secondaryText))
         }
         .onAppear { mode = scheme == .dark ? .dark : .light }
         .alert("恢复亮色和暗色的全部颜色？", isPresented: $resetAll) {
