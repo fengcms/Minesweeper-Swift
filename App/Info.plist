@@ -1,17 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0"><dict>
-<key>CFBundleName</key><string>Minesweeper</string>
-<key>CFBundleDisplayName</key><string>扫雷</string>
-<key>CFBundleIdentifier</key><string>local.fungleo.Minesweeper</string>
-<key>CFBundleExecutable</key><string>Minesweeper</string>
-<key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.1.0</string>
-<key>CFBundleVersion</key><string>2</string>
-<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
-<key>CFBundleLocalizations</key><array><string>zh-Hans</string></array>
-<key>LSMinimumSystemVersion</key><string>14.0</string>
-<key>NSHighResolutionCapable</key><true/>
-<key>NSPrincipalClass</key><string>NSApplication</string>
-<key>CFBundleIconFile</key><string>Minesweeper</string>
-</dict></plist>
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>扫雷</string>
+	<key>CFBundleExecutable</key>
+	<string>Minesweeper</string>
+	<key>CFBundleIconFile</key>
+	<string>Minesweeper</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.fungleo.Minesweeper</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>zh-Hans</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>Minesweeper</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.1.1</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+</dict>
+</plist>

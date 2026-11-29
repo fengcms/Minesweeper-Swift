@@ -19,7 +19,7 @@ open build/Minesweeper.app
 ./scripts/build-dmg.sh
 ```
 
-输出 `build/Minesweeper-1.1.0-arm64.dmg` 和 SHA-256 校验文件。DMG 包含应用、Applications 快捷方式及安装说明。GitHub Release 提供下载。
+输出 `build/Minesweeper-1.1.1-arm64.dmg` 和 SHA-256 校验文件。DMG 包含应用、Applications 快捷方式及安装说明。GitHub Release 提供下载。
 
 ## 玩法
 
