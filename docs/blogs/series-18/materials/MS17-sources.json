@@ -1,7 +1,7 @@
 {
   "number": 17,
-  "title": "Swift 游戏测试：用穷举对照证明求解器没有漏解",
-  "file": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
+  "title": "Swift 游戏测试：用小规模穷举对照验证求解器",
+  "file": "MS17-Swift 游戏测试-用小规模穷举对照验证求解器.md",
   "snippets": [
     {
       "path": "Tests/MinesweeperChecks/main.swift",

@@ -20,17 +20,12 @@ def verify():
     configs=sorted(ROOT.glob('MS[0-9][0-9]-*.publish.json'))
     assert len(configs)==18,'Expected 18 configs'
     assert len(list(ROOT.glob('MS[0-9][0-9]-*.md')))==18
-    baseline=json.loads((ROOT/'publishing/content-baseline.json').read_text())
+    # Current approved release snapshot; initial and editorial baselines remain historical.
+    baseline=json.loads((ROOT/'publishing/release-content-baseline.json').read_text())
     assert len(baseline)==72
-    editorial=json.loads((ROOT/'publishing/editorial-review.json').read_text())
-    assert editorial['status']=='complete'
-    reviewed={x['article']:x for x in editorial['items']}
-    assert set(reviewed)=={name for name in baseline if name.endswith('.md')}
+    assert {x for x in baseline if x.endswith('.md')}=={p.name for p in ROOT.glob('MS*.md')}
     for name,sha in baseline.items():
-        if name in reviewed:
-            assert reviewed[name]['originalSha256']==sha
-            sha=reviewed[name]['finalSha256']
-        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==sha,f'Content changed after review: {name}'
+        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==sha,f'Content changed after release review: {name}'
     result=[]
     required={'schemaVersion','id','platform','title','description','tags','categoryNames','articleType','cover','ready'}
     for n,p in enumerate(configs,1):
@@ -71,5 +66,5 @@ def verify():
         c=json.loads(config.read_text())
         assert c['description'] in preview and '、'.join(c['tags']) in preview
     assert sum(x['codeBlocks'] for x in result)==54
-    return dict(scope='local-only',articles=18,configs=18,covers=18,inlineImages=36,codeBlocks=54,verifiedBaselineFiles=len(baseline),onlyBodyChanges='18 articles editorially revised; all code blocks and link targets preserved; all image bytes unchanged',readyCount=18,remoteVerified=False,items=result)
+    return dict(scope='local-only',articles=18,configs=18,covers=18,inlineImages=36,codeBlocks=54,verifiedBaselineFiles=len(baseline),onlyBodyChanges='MS03 committed-source links and diagram label updated; MS17 title narrowed and paths renamed; executable snippets unchanged',readyCount=18,remoteVerified=False,items=result)
 if __name__=='__main__':print(json.dumps(verify(),ensure_ascii=False,indent=2))

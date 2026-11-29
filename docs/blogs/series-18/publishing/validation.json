@@ -6,7 +6,7 @@
   "inlineImages": 36,
   "codeBlocks": 54,
   "verifiedBaselineFiles": 72,
-  "onlyBodyChanges": "18 articles editorially revised; all code blocks and link targets preserved; all image bytes unchanged",
+  "onlyBodyChanges": "MS03 committed-source links and diagram label updated; MS17 title narrowed and paths renamed; executable snippets unchanged",
   "readyCount": 18,
   "remoteVerified": false,
   "items": [
@@ -668,11 +668,11 @@
     },
     {
       "id": "MS17",
-      "article": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
-      "config": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.publish.json",
-      "title": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用穷举对照证明求解器没有漏解",
+      "article": "MS17-Swift 游戏测试-用小规模穷举对照验证求解器.md",
+      "config": "MS17-Swift 游戏测试-用小规模穷举对照验证求解器.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用小规模穷举对照验证求解器",
       "descriptionChars": 104,
-      "titleChars": 49,
+      "titleChars": 48,
       "tags": [
         "Swift",
         "macOS",

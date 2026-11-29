@@ -122,8 +122,8 @@
     },
     {
       "number": 17,
-      "file": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
-      "title": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用穷举对照证明求解器没有漏解",
+      "file": "MS17-Swift 游戏测试-用小规模穷举对照验证求解器.md",
+      "title": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用小规模穷举对照验证求解器",
       "before_sha256": "ce29426c69991a1ef30e0d2702887a0bec4a67c8dfc87095b0a4689360f48cc7",
       "after_sha256": "ea83009ef301fe75df57cba4fc361bb3a9ab166b63f97a90e89d92cba798b39b"
     },

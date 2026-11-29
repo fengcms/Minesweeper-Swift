@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-29",
+  "scope": "local-only",
+  "changes": [
+    {
+      "path": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
+      "beforeSha256": "f1ace2a83a3d53ee48d732e4a73359d151ead855cc67539c003dcad1d8b7e9f3",
+      "afterSha256": "39ee6c585e8c06f90e2759e5c0b8497022c34c68a0fe9b196160dbe0a1f203ca"
+    },
+    {
+      "path": "发布准备清单.md",
+      "beforeSha256": "db724bf7fc35ddbeb20e2684e604b11eb4d59f4d3e08aafccf9843463a2b9dda",
+      "afterSha256": "6ffb21830485beb69230b2122908c500b4c137dd890fe23e743fa1d91870ccdf"
+    },
+    {
+      "path": "发布摘要与标签.md",
+      "beforeSha256": "79892388265992ae26d524ebff13f621e3a414d72cfc13f80c0ed05fc30ebde5",
+      "afterSha256": "30ccf0a0227f840f03cc1eb003f17c6c15ca484315b6d145c05b06eb2efba6c5"
+    },
+    {
+      "path": "配图清单.md",
+      "beforeSha256": "0a4203283a2d5f5f9be7f82c0f0bd8efddeb5a252860d96734a4d15c7444d326",
+      "afterSha256": "24a3d499af81ea329f3eb8f3f7aed20923c808249980cb7551687d45a0e44121"
+    },
+    {
+      "path": "配图总览.html",
+      "beforeSha256": "5b703964e3401c48ce945426da1995d6ff4c35a1bbcb81780cc3e05fa3c30a8c",
+      "afterSha256": "f3726b43cbc074eacb61de6bed4e23d5be2a5b4902f114856bb6ff99c877f5a6"
+    },
+    {
+      "path": "README.md",
+      "beforeSha256": "6e8aec6c66bc592a2c1b8c0b6331d47f56b5cc55f97db4d0c91c861294ceccd2",
+      "afterSha256": "6655a80ba083ccec48c401e6390338c3795d82be8f81c31e5e0ff380dc311a30"
+    },
+    {
+      "path": "MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
+      "beforeSha256": "f99714d33fb4f6b962c09a462808c8f6a158a093ce965ee127ad20581f59a016",
+      "afterSha256": "5aa9947a97e5dfd2e049dd10ab7fed1bf14100f4922c656b0169a8dcf0e8ea6e"
+    },
+    {
+      "path": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
+      "beforeSha256": "6dc97467418213e8c24f6fdd71e1cae1f8abfae9cd4bc923a282531d30368cd7",
+      "afterSha256": null
+    },
+    {
+      "path": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.publish.json",
+      "beforeSha256": "ece7391897fb626cc6c81aed35c1d88684e242c626b68cf819ce67f3d46c2115",
+      "afterSha256": null
+    },
+    {
+      "path": "正文交付与核对记录.md",
+      "beforeSha256": "413acaa35992948642fc53063d495ed3d9207679b319f3de845437cd335cdfa2",
+      "afterSha256": "d1e5f044f46399568da3b6cdd423c7bf7663b5d107f412cab2c5635b2646baa7"
+    },
+    {
+      "path": "publishing/release-manifest.json",
+      "beforeSha256": "0aba2128dfeee13434b20ee72a02728085cc6a59e405e2bd8873b1c76e529410",
+      "afterSha256": "3412198cef9efbdc4e3d725fa6f88152d164a62e1dadddb7cd8e5094b49271a2"
+    },
+    {
+      "path": "publishing/validation.json",
+      "beforeSha256": "7b06835f1b03d1908b5b9948148fb225490e1413aae57a5607457bfd5ed303ef",
+      "afterSha256": "3a70f2f0bfeb010c6799b3a09618f562015677b29de57497aa0ed93f269db8e9"
+    },
+    {
+      "path": "publishing/verify_publish.py",
+      "beforeSha256": "10cdfeec2a246de79d41e5f96372204031117f575bd8f8b89d656a2026c96fd4",
+      "afterSha256": "e3875736a5036f1b3c63012a8e8d91a728a11ae0919317103f27fd438b45b75c"
+    },
+    {
+      "path": "materials/verify_articles.py",
+      "beforeSha256": "2d624b1aabd2dd88b27a768c0bf5002d12ec8a7904487057b49ad26f51a6ea5e",
+      "afterSha256": "a4a7bc54485ab7868fb7c86f852f9d21678dba504e60f8248282b82abeff7c52"
+    },
+    {
+      "path": "materials/MS03-sources.json",
+      "beforeSha256": "87ed8ff82996700d74b44a6c89f87a6b0f07dd8430054a9eb618fc86b0ecf5bd",
+      "afterSha256": "dd8c2026a4b680ae7b2d2c9a2d61289ff386dbd2db288b2b939936d57645aa20"
+    },
+    {
+      "path": "materials/MS17-sources.json",
+      "beforeSha256": "9000dee102451c0590e9dcb0dcb4c6189738d559f671b3ffde3b0caa51310f19",
+      "afterSha256": "e5d4c422a87263a40eee858309f830cc67ebe9d095a6bd79dd5e3203f8a9772d"
+    },
+    {
+      "path": "images/MS03-inline-01.png",
+      "beforeSha256": "690ad39d4b98d420efab37dee4c4603cbf4c528a82b07a34de153dca68b458a0",
+      "afterSha256": "da4d77769233791fa33b9ee9202f8a4fdcebdc1e4083bc7c9852b150ef6bf96c"
+    },
+    {
+      "path": "materials/verification/article-check.json",
+      "beforeSha256": "11254449bedb247be63f5c8e341d81fa67669cc3d20cac3e7c6179aa478626ec",
+      "afterSha256": "895c12502e8c2da0348e9183ab995e44f7ecabcfa09202a0b4fcb98295ff185f"
+    },
+    {
+      "path": "materials/visuals/image-manifest.json",
+      "beforeSha256": "d46123cb768ecb11f109e3e359965aaefb4b16cb42a2faa789502b3c88c9e074",
+      "afterSha256": "6957819c6659ea92a4ad2227f50c4c3231e2ded04d83e4f3f96505a762cb5919"
+    },
+    {
+      "path": "materials/visuals/render_diagrams.py",
+      "beforeSha256": "6ec5deedf94dca21ecb1bfeb1586564d6aaf48f372ec490fb9aeee49fa2f28cf",
+      "afterSha256": "dc9613ac58fe2e1382b40d701649786bc772d56934722f62afc95dca4ccf10f6"
+    }
+  ],
+  "remoteVerified": false,
+  "validation": "passed"
+}

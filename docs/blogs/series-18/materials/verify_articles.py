@@ -31,7 +31,7 @@ for item in items:
     assert len(code) == len(item['snippets']) == 3, article.name
     for actual, source in zip(code, item['snippets']):
         local = source['local_uncommitted']
-        original = (root / source['path']).read_text() if local else subprocess.check_output(['git', 'show', f"{head}:{source['path']}"], cwd=root, text=True)
+        original = (root / source['path']).read_text() if local else subprocess.check_output(['git', 'show', f"{source.get('commit', head)}:{source['path']}"], cwd=root, text=True)
         raw = '\n'.join(original.splitlines()[source['start']-1:source['end']])
         assert hashlib.sha256(raw.encode()).hexdigest() == source['sha256'], (number, source)
         assert textwrap.dedent(raw) == actual, (number, source)

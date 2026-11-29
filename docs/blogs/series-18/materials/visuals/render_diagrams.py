@@ -2,7 +2,10 @@
 """Render source-grounded diagrams from primitives; never retouch screenshots or covers."""
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
-import math, json
+import math, json, argparse
+parser=argparse.ArgumentParser()
+parser.add_argument("--only", help="Export one diagram, for example MS03-inline-01")
+only=parser.parse_args().only
 BASE=Path(__file__).resolve().parents[2]; OUT=BASE/'images'; OUT.mkdir(exist_ok=True)
 FONT='/System/Library/Fonts/STHeiti Medium.ttc'
 BG='#071827'; PANEL='#10273a'; LINE='#29485e'; WHITE='#f0f6fb'; MUTED='#a8bdcb'; CYAN='#43d9e4'; ORANGE='#ff913f'; GREEN='#78d8aa'; RED='#ff7882'
@@ -49,7 +52,8 @@ class Fig:
      v=str(values[i]);font=ImageFont.truetype(FONT,int(cell*.40));b=self.d.textbbox((0,0),v,font=font);tw=b[2];th=b[3]-b[1]
      self.d.text((xx+(cell-4-tw)/2,yy+(cell-4-th)/2-b[1]),v,font=font,fill=WHITE)
  def save(self):
-  name=f'MS{self.n:02d}-inline-{self.k:02d}.png';self.im.save(OUT/name)
+  name=f'MS{self.n:02d}-inline-{self.k:02d}.png'
+  if only is None or Path(name).stem == only:self.im.save(OUT/name)
   records.append({'article':self.n,'slot':self.k,'filename':name,'kind':'diagram','title':self.title,'dimensions':[1600,900]})
 
 def simple_flow(n,k,title,subtitle,nodes,notes,foot):
@@ -80,7 +84,7 @@ f.arrow(516,342,570,342);f.arrow(1026,342,1080,342)
 f.panel(80,465,690,260,'每次弹出前检查');f.lines(110,544,['已揭 → 跳过；有旗 → 跳过','地雷 → 跳过；安全 → 加入 revealed','只有数字为 0 才追加邻域'],28,gap=48,maxw=620)
 f.panel(830,465,690,260,'胜利条件');f.lines(860,544,['已揭数 = 总格数 − 雷数','不以“插够旗”作为胜利依据','Move.revealed 只记录本次变化'],28,gap=48,maxw=620);f.note('撤旗只改变标记；不会自动触发补充展开。');f.save()
 # MS03 first click capacity and dense board.
-f=Fig(3,1,'首击中心：先保护 9 格，再向外布雷','本地未提交补丁示意 · 9×9 棋盘，中心编号 40')
+f=Fig(3,1,'首击中心：先保护 9 格，再向外布雷','首击邻域保护实现示意 · 9×9 棋盘，中心编号 40')
 protected={r*9+c for r in range(3,6) for c in range(3,6)}
 f.grid(110,250,9,9,54,{40:'点'},{i:('#9b5c2d' if i==40 else '#256b62') for i in protected})
 f.panel(720,270,810,430,'候选范围与容量');f.lines(754,350,['总格数 81','首击格 1 + 邻域 8 = 保护区 9','外部候选 81 − 9 = 72','M ≤ 72：首击数字可保证为 0','M > 72：不足的雷放回邻域'],31,gap=62,maxw=740)

@@ -6,7 +6,7 @@
   ],
   "article_count": 18,
   "code_blocks": 54,
-  "total_han_without_code_footer": 42712,
+  "total_han_without_code_footer": 42596,
   "articles": [
     {
       "number": 1,
@@ -29,11 +29,11 @@
     {
       "number": 3,
       "file": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
-      "han_without_code_footer": 2413,
+      "han_without_code_footer": 2303,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "f1ace2a83a3d53ee48d732e4a73359d151ead855cc67539c003dcad1d8b7e9f3"
+      "sha256": "39ee6c585e8c06f90e2759e5c0b8497022c34c68a0fe9b196160dbe0a1f203ca"
     },
     {
       "number": 4,
@@ -154,12 +154,12 @@
     },
     {
       "number": 17,
-      "file": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
-      "han_without_code_footer": 2298,
+      "file": "MS17-Swift 游戏测试-用小规模穷举对照验证求解器.md",
+      "han_without_code_footer": 2292,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 2,
-      "sha256": "6dc97467418213e8c24f6fdd71e1cae1f8abfae9cd4bc923a282531d30368cd7"
+      "sha256": "6fc31728aad32769b34c18a9aaea602192e3a95b53a7e59a889c385f96ac796b"
     },
     {
       "number": 18,
@@ -168,7 +168,7 @@
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "f99714d33fb4f6b962c09a462808c8f6a158a093ce965ee127ad20581f59a016"
+      "sha256": "5aa9947a97e5dfd2e049dd10ab7fed1bf14100f4922c656b0169a8dcf0e8ea6e"
     }
   ]
 }
