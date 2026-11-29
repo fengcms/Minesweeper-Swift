@@ -1,0 +1,9 @@
+{
+  "head": "9dcffc85c0b1a853962a67710f5e4410879507cd",
+  "date": "2026-11-29",
+  "original_worktree_files_sha256": {
+    "README.md": "536e27fd9316a1935bb34b10b1757f1450b18674790381773142ec6167b091ef",
+    "Sources/MinesweeperCore/Game.swift": "db4869dba8f2f67fadc5c786cd2f11c2f7266af5e0a05149c21b9e5044c9c14a",
+    "Tests/MinesweeperChecks/main.swift": "2e85be34352e7d5d3506066ccd88322fc36a0aaf0fad5f73a8545f22c0e53ad4"
+  }
+}

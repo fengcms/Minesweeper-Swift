@@ -1,0 +1,63 @@
+diff --git a/README.md b/README.md
+index 3adb39f..c4320ba 100644
+--- a/README.md
++++ b/README.md
+@@ -25,7 +25,7 @@ open build/Minesweeper.app
+ 
+ - 初级 9×9／10 雷、中级 16×16／40 雷、高级 30×16／99 雷；自定义 9～30 列、9～24 行、1～总格数减 1 颗雷。
+ - 左键揭格，右键或 Control + 点击插旗／取消。双击已揭数字，在周围旗帜数符合数字时快速揭格；错误旗帜仍可能触雷。
+-- 首次揭格保证安全，揭开全部非雷格即获胜；胜利后自动标记地雷，剩余雷数归零。
++- 首次揭格保证安全，常规难度会从空白格自动展开。自定义棋盘雷数过多时，尽可能保护首击周围的格子。揭开全部非雷格即获胜；胜利后自动标记地雷，剩余雷数归零。
+ - **容易模式**允许动态布雷。只依据已揭数字、已揭格安全性及地雷总数求解，旗帜不参与约束。点击格只要存在安全合法布局，就保证安全；只有逻辑上必然有雷时才判负。已揭数字永远不变。
+ - 容易模式求解在后台运行，不采用概率抽样判雷；计算期间暂停输入和计时。极复杂局面可能需要较长计算，开始新局可以取消旧计算。
+ - 自动保存当前对局、偏好和历史。恢复进行中对局时保持暂停，由玩家继续；经典与容易纪录按棋盘参数分别计算。
+diff --git a/Sources/MinesweeperCore/Game.swift b/Sources/MinesweeperCore/Game.swift
+index b77f24c..b5b055a 100644
+--- a/Sources/MinesweeperCore/Game.swift
++++ b/Sources/MinesweeperCore/Game.swift
+@@ -56,7 +56,14 @@ public struct Game: Codable, Sendable {
+         var move = Move()
+         guard index >= 0, index < configuration.count, !flags.contains(index), !revealed.contains(index), outcome == .ready || outcome == .playing else { return move }
+         if outcome == .ready {
+-            mines = Set((0..<configuration.count).filter { $0 != index }.shuffled().prefix(configuration.mines))
++            let adjacent = Set(neighbors(index))
++            let outside = (0..<configuration.count).filter { $0 != index && !adjacent.contains($0) }
++            var layout = outside.shuffled().prefix(configuration.mines)
++            // Dense custom boards may need some of the neighbors to hold mines.
++            if layout.count < configuration.mines {
++                layout.append(contentsOf: adjacent.shuffled().prefix(configuration.mines - layout.count))
++            }
++            mines = Set(layout)
+             outcome = .playing; startedAt = Date()
+         }
+         if configuration.easy, mines.contains(index), let layout = safeLayout(at: index) { mines = layout }
+diff --git a/Tests/MinesweeperChecks/main.swift b/Tests/MinesweeperChecks/main.swift
+index e81bd24..9177f8f 100644
+--- a/Tests/MinesweeperChecks/main.swift
++++ b/Tests/MinesweeperChecks/main.swift
+@@ -80,6 +80,25 @@ for _ in 0..<10 {
+         expect(game.outcome != .lost && numbers.allSatisfy { game.number($0.key) == $0.value }, "局部换雷保持安全和全部数字")
+     }
+ }
++// A zero opening works at the corner, edge and center in both modes.
++for preset in Configuration.presets {
++    for easy in [false, true] {
++        var config = preset
++        config.easy = easy
++        for first in [0, config.columns / 2, (config.rows / 2) * config.columns + config.columns / 2] {
++            var game = Game(configuration: config)
++            let move = game.reveal(first)
++            expect(game.number(first) == 0 && game.neighbors(first).allSatisfy { game.revealed.contains($0) }, "首击空白并展开相邻格")
++            expect(move.revealed.count > 1 && game.mines.count == config.mines && game.structurallyValid, "首击保留总雷数和有效布局")
++        }
++    }
++}
++for mineCount in [72, 73, 79, 80] {
++    var game = Game(configuration: Configuration(columns: 9, rows: 9, mines: mineCount))
++    _ = game.reveal(40)
++    expect(game.number(40) == max(0, mineCount - 72) && game.revealed.contains(40), "密集棋盘尽量保护首击邻格")
++    expect(game.mines.count == mineCount && game.structurallyValid, "密集棋盘保持总雷数")
++}
+ var won = Game(configuration: Configuration(columns: 9, rows: 9, mines: 1))
+ _ = won.reveal(0)
+ for cell in 0..<81 where !won.mines.contains(cell) { _ = won.reveal(cell) }

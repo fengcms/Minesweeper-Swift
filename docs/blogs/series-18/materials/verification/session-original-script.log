@@ -1,0 +1,18 @@
+Building for production...
+[1 / 5]
+[2 / 6] MinesweeperCore
+[4 / 7] MinesweeperCore
+/Users/fungleo/Sites/Study/Minesweeper-Swift/Package.swift: MinesweeperCore: ld: warning: search path '/Library/Developer/CommandLineTools/Developer/Library/Frameworks' not found
+[9 / 12] MinesweeperChecks-product
+[10 / 13] MinesweeperChecks-product
+/Users/fungleo/Sites/Study/Minesweeper-Swift/Package.swift: MinesweeperChecks-product: ld: warning: search path '/Library/Developer/CommandLineTools/Developer/usr/lib' not found
+/Users/fungleo/Sites/Study/Minesweeper-Swift/Package.swift: MinesweeperChecks-product: ld: warning: search path '/Library/Developer/CommandLineTools/Developer/Library/Frameworks' not found
+[12 / 13] MinesweeperChecks-product
+Build complete! (6.43秒)
+Sources/MinesweeperApp/Session.swift:4:8: error: no such module 'MinesweeperCore'
+  2 | import AppKit
+  3 | import AVFoundation
+  4 | import MinesweeperCore
+    |        `- error: no such module 'MinesweeperCore'
+  5 | 
+  6 | struct Preferences: Codable {

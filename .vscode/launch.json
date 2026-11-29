@@ -1,0 +1,44 @@
+{
+	"configurations": [
+		{
+			"type": "swift",
+			"request": "launch",
+			"args": [],
+			"cwd": "${workspaceFolder:Minesweeper-Swift}",
+			"name": "Debug Minesweeper",
+			"target": "Minesweeper",
+			"configuration": "debug",
+			"preLaunchTask": "swift: Build Debug Minesweeper"
+		},
+		{
+			"type": "swift",
+			"request": "launch",
+			"args": [],
+			"cwd": "${workspaceFolder:Minesweeper-Swift}",
+			"name": "Release Minesweeper",
+			"target": "Minesweeper",
+			"configuration": "release",
+			"preLaunchTask": "swift: Build Release Minesweeper"
+		},
+		{
+			"type": "swift",
+			"request": "launch",
+			"args": [],
+			"cwd": "${workspaceFolder:Minesweeper-Swift}",
+			"name": "Debug MinesweeperChecks",
+			"target": "MinesweeperChecks",
+			"configuration": "debug",
+			"preLaunchTask": "swift: Build Debug MinesweeperChecks"
+		},
+		{
+			"type": "swift",
+			"request": "launch",
+			"args": [],
+			"cwd": "${workspaceFolder:Minesweeper-Swift}",
+			"name": "Release MinesweeperChecks",
+			"target": "MinesweeperChecks",
+			"configuration": "release",
+			"preLaunchTask": "swift: Build Release MinesweeperChecks"
+		}
+	]
+}

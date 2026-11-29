@@ -1,0 +1,38 @@
+{
+  "number": 8,
+  "title": "Swift 后台计算：取消任务后怎样隔离过期结果",
+  "file": "MS08-Swift 后台计算-取消任务后怎样隔离过期结果.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 209,
+      "end": 222,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L209-L222",
+      "sha256": "43251e267e61f6ef3c4d7e36cb45d1da8439b896b2fe174dd245284e3f7a14e3"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 223,
+      "end": 237,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L223-L237",
+      "sha256": "0ad3aea9fc0f3373afd5384f0fda70eefe6049fa2bc9ba3151614e08164531b6"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 184,
+      "end": 193,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L184-L193",
+      "sha256": "28529db32fa4d41a95346b7bd6d77b6dd7372d17281c0bbb55ca35323668e983"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 171114075,
+      "title": "FengCMS · PHP+MySQL升级实录 ·并发一致性连环坑：模板缓存、排队保存、备份恢复的竞态",
+      "reason": "旧任务与新状态的竞态也出现在缓存、保存和恢复流程中，可对照结果归属的处理。"
+    }
+  ]
+}

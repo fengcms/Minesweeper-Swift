@@ -1,0 +1,38 @@
+{
+  "number": 18,
+  "title": "从 Swift 项目到 DMG：资源、签名与交付复盘",
+  "file": "MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
+  "snippets": [
+    {
+      "path": "scripts/check-audio.swift",
+      "start": 1,
+      "end": 8,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/scripts/check-audio.swift#L1-L8",
+      "sha256": "c7c41b42ba8dfd5b8c0936a98c24c0712f231c8ecacdd7411181d769fc76c1a7"
+    },
+    {
+      "path": "scripts/build-app.sh",
+      "start": 9,
+      "end": 19,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/scripts/build-app.sh#L9-L19",
+      "sha256": "49aa3c44509da1b025588d890374ea0d683c1c4c9907f79e065fb42558af156b"
+    },
+    {
+      "path": "scripts/build-dmg.sh",
+      "start": 25,
+      "end": 29,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/scripts/build-dmg.sh#L25-L29",
+      "sha256": "eb676657a47905f72e230b04187649e5602ff2bb05092be543bc0958638b48f5"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 171501541,
+      "title": "FengCMS · PHP+MySQL 升级实录 · 开源发布工程：GitHub Releases + SHA-256+ 三版发布说明",
+      "reason": "可继续阅读版本材料、Release 与摘要如何组成可核对的发布记录。"
+    }
+  ]
+}

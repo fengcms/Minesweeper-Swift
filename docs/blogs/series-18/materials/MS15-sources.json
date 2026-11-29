@@ -1,0 +1,38 @@
+{
+  "number": 15,
+  "title": "Swift 语义配色系统：亮暗隔离与局部容错解码",
+  "file": "MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/Theme.swift",
+      "start": 29,
+      "end": 43,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Theme.swift#L29-L43",
+      "sha256": "c251a330beeaf6b5353248532d0966c549b324af8b1603918bde56bc0326d899"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Theme.swift",
+      "start": 92,
+      "end": 104,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Theme.swift#L92-L104",
+      "sha256": "02cabb70aff4092a2d6ca62bd5f99636ca0203d6e8487bcc647d80251856082d"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Theme.swift",
+      "start": 116,
+      "end": 129,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Theme.swift#L116-L129",
+      "sha256": "bef8f130fb5328952c2cfc2a031ddc3b7c6d1e4a3a9b8dfa9eb91c259e58dff0"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 170781231,
+      "title": "成为全栈·Vue 管理后台篇·Naive UI 主题对齐：React 后台配色与明暗模式",
+      "reason": "同样采用语义令牌与明暗方案，可对照跨组件主题如何保持一致。"
+    }
+  ]
+}

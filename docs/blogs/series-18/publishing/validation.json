@@ -1,0 +1,752 @@
+{
+  "scope": "local-only",
+  "articles": 18,
+  "configs": 18,
+  "covers": 18,
+  "inlineImages": 36,
+  "codeBlocks": 54,
+  "verifiedBaselineFiles": 72,
+  "onlyBodyChanges": "none; all article and image bytes unchanged",
+  "readyCount": 18,
+  "remoteVerified": false,
+  "items": [
+    {
+      "id": "MS01",
+      "article": "MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.md",
+      "config": "MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验",
+      "descriptionChars": 122,
+      "titleChars": 50,
+      "tags": [
+        "Swift",
+        "macOS",
+        "游戏开发",
+        "软件架构",
+        "需求分析"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS01-cover.png",
+      "images": [
+        "images/MS01-cover.png",
+        "images/MS01-inline-01.png",
+        "images/MS01-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS02",
+      "article": "MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
+      "config": "MS02-Swift 扫雷状态建模-格子、邻域与空白展开.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 02｜Swift 扫雷状态建模：格子、邻域与空白展开",
+      "descriptionChars": 99,
+      "titleChars": 47,
+      "tags": [
+        "Swift",
+        "macOS",
+        "数据结构",
+        "扫雷算法",
+        "状态建模"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS02-cover.png",
+      "images": [
+        "images/MS02-cover.png",
+        "images/MS02-inline-01.png",
+        "images/MS02-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS03",
+      "article": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
+      "config": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 03｜扫雷首击安全怎么实现：从避开一格到保护邻域",
+      "descriptionChars": 101,
+      "titleChars": 45,
+      "tags": [
+        "Swift",
+        "macOS",
+        "扫雷算法",
+        "首击保护",
+        "边界条件"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS03-cover.png",
+      "images": [
+        "images/MS03-cover.png",
+        "images/MS03-inline-01.png",
+        "images/MS03-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS04",
+      "article": "MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
+      "config": "MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 04｜扫雷插旗与双击展开：数量正确为什么仍会触雷",
+      "descriptionChars": 98,
+      "titleChars": 45,
+      "tags": [
+        "Swift",
+        "macOS",
+        "游戏交互",
+        "扫雷算法",
+        "规则设计"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS04-cover.png",
+      "images": [
+        "images/MS04-cover.png",
+        "images/MS04-inline-01.png",
+        "images/MS04-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS05",
+      "article": "MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
+      "config": "MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全",
+      "descriptionChars": 105,
+      "titleChars": 49,
+      "tags": [
+        "Swift",
+        "macOS",
+        "约束求解",
+        "扫雷算法",
+        "布尔变量"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS05-cover.png",
+      "images": [
+        "images/MS05-cover.png",
+        "images/MS05-inline-01.png",
+        "images/MS05-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS06",
+      "article": "MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
+      "config": "MS06-Swift 回溯求解器-约束传播、分支与剪枝.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 06｜Swift 回溯求解器：约束传播、分支与剪枝",
+      "descriptionChars": 101,
+      "titleChars": 46,
+      "tags": [
+        "Swift",
+        "macOS",
+        "回溯算法",
+        "约束传播",
+        "剪枝算法"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS06-cover.png",
+      "images": [
+        "images/MS06-cover.png",
+        "images/MS06-inline-01.png",
+        "images/MS06-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS07",
+      "article": "MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
+      "config": "MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 07｜动态布雷为何集中在顶部：局部换雷与搜索偏向",
+      "descriptionChars": 102,
+      "titleChars": 45,
+      "tags": [
+        "Swift",
+        "macOS",
+        "随机算法",
+        "游戏优化",
+        "回归测试"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS07-cover.png",
+      "images": [
+        "images/MS07-cover.png",
+        "images/MS07-inline-01.png",
+        "images/MS07-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS08",
+      "article": "MS08-Swift 后台计算-取消任务后怎样隔离过期结果.md",
+      "config": "MS08-Swift 后台计算-取消任务后怎样隔离过期结果.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+      "descriptionChars": 111,
+      "titleChars": 48,
+      "tags": [
+        "Swift",
+        "macOS",
+        "Swift并发",
+        "任务取消",
+        "竞态条件"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS08-cover.png",
+      "images": [
+        "images/MS08-cover.png",
+        "images/MS08-inline-01.png",
+        "images/MS08-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS09",
+      "article": "MS09-加载提示不该闪烁-把忙碌、提示和动画分开.md",
+      "config": "MS09-加载提示不该闪烁-把忙碌、提示和动画分开.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 09｜加载提示不该闪烁：把忙碌、提示和动画分开",
+      "descriptionChars": 98,
+      "titleChars": 44,
+      "tags": [
+        "Swift",
+        "macOS",
+        "异步交互",
+        "状态管理",
+        "动画设计"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS09-cover.png",
+      "images": [
+        "images/MS09-cover.png",
+        "images/MS09-inline-01.png",
+        "images/MS09-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS10",
+      "article": "MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.md",
+      "config": "MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
+      "descriptionChars": 112,
+      "titleChars": 50,
+      "tags": [
+        "Swift",
+        "macOS",
+        "SwiftUI",
+        "Canvas",
+        "动画开发"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS10-cover.png",
+      "images": [
+        "images/MS10-cover.png",
+        "images/MS10-inline-01.png",
+        "images/MS10-inline-02.jpg"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1120,
+          1100
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS11",
+      "article": "MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.md",
+      "config": "MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
+      "descriptionChars": 112,
+      "titleChars": 53,
+      "tags": [
+        "Swift",
+        "macOS",
+        "SwiftUI",
+        "AppKit",
+        "键盘交互"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS11-cover.png",
+      "images": [
+        "images/MS11-cover.png",
+        "images/MS11-inline-01.png",
+        "images/MS11-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS12",
+      "article": "MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.md",
+      "config": "MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 12｜扫雷计时与成绩：有效时长、放弃与纪录去重",
+      "descriptionChars": 110,
+      "titleChars": 44,
+      "tags": [
+        "Swift",
+        "macOS",
+        "游戏计时",
+        "数据统计",
+        "状态管理"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS12-cover.png",
+      "images": [
+        "images/MS12-cover.png",
+        "images/MS12-inline-01.png",
+        "images/MS12-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS13",
+      "article": "MS13-Swift Codable 存档恢复-状态校验与失败边界.md",
+      "config": "MS13-Swift Codable 存档恢复-状态校验与失败边界.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 13｜Swift Codable 存档恢复：状态校验与失败边界",
+      "descriptionChars": 112,
+      "titleChars": 52,
+      "tags": [
+        "Swift",
+        "macOS",
+        "Codable",
+        "数据持久化",
+        "异常处理"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS13-cover.png",
+      "images": [
+        "images/MS13-cover.png",
+        "images/MS13-inline-01.png",
+        "images/MS13-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS14",
+      "article": "MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.md",
+      "config": "MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 14｜macOS 全屏中的设置面板：从独立窗口到附属面板",
+      "descriptionChars": 106,
+      "titleChars": 49,
+      "tags": [
+        "Swift",
+        "macOS",
+        "SwiftUI",
+        "窗口管理",
+        "设置面板"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS14-cover.png",
+      "images": [
+        "images/MS14-cover.png",
+        "images/MS14-inline-01.png",
+        "images/MS14-inline-02.jpg"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1120,
+          1100
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS15",
+      "article": "MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.md",
+      "config": "MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 15｜Swift 语义配色系统：亮暗隔离与局部容错解码",
+      "descriptionChars": 105,
+      "titleChars": 48,
+      "tags": [
+        "Swift",
+        "macOS",
+        "主题设计",
+        "深色模式",
+        "Codable"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS15-cover.png",
+      "images": [
+        "images/MS15-cover.png",
+        "images/MS15-inline-01.png",
+        "images/MS15-inline-02.jpg"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1120,
+          1100
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS16",
+      "article": "MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.md",
+      "config": "MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
+      "descriptionChars": 111,
+      "titleChars": 55,
+      "tags": [
+        "Swift",
+        "macOS",
+        "SwiftUI",
+        "颜色转换",
+        "防抖保存"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS16-cover.png",
+      "images": [
+        "images/MS16-cover.png",
+        "images/MS16-inline-01.png",
+        "images/MS16-inline-02.jpg"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1120,
+          1100
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS17",
+      "article": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
+      "config": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用穷举对照证明求解器没有漏解",
+      "descriptionChars": 104,
+      "titleChars": 49,
+      "tags": [
+        "Swift",
+        "macOS",
+        "软件测试",
+        "穷举算法",
+        "测试覆盖"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS17-cover.png",
+      "images": [
+        "images/MS17-cover.png",
+        "images/MS17-inline-01.png",
+        "images/MS17-inline-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "MS18",
+      "article": "MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
+      "config": "MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.publish.json",
+      "title": "Swift macOS 开发实战·扫雷篇 18｜从 Swift 项目到 DMG：资源、签名与交付复盘",
+      "descriptionChars": 108,
+      "titleChars": 50,
+      "tags": [
+        "Swift",
+        "macOS",
+        "应用打包",
+        "DMG",
+        "软件发布"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/MS18-cover.png",
+      "images": [
+        "images/MS18-cover.png",
+        "images/MS18-inline-01.png",
+        "images/MS18-inline-02.jpg"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1120,
+          1100
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    }
+  ]
+}

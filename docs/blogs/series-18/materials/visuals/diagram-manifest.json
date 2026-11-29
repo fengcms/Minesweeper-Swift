@@ -1,0 +1,343 @@
+[
+  {
+    "article": 1,
+    "slot": 1,
+    "filename": "MS01-inline-01.png",
+    "kind": "diagram",
+    "title": "两层代码，分别负责规则与桌面体验",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 1,
+    "slot": 2,
+    "filename": "MS01-inline-02.png",
+    "kind": "diagram",
+    "title": "一次点击，沿同一条路径完成",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 2,
+    "slot": 1,
+    "filename": "MS02-inline-01.png",
+    "kind": "diagram",
+    "title": "编号相邻，不一定是空间邻居",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 2,
+    "slot": 2,
+    "filename": "MS02-inline-02.png",
+    "kind": "diagram",
+    "title": "空白展开：结果集合同时负责去重",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 3,
+    "slot": 1,
+    "filename": "MS03-inline-01.png",
+    "kind": "diagram",
+    "title": "首击中心：先保护 9 格，再向外布雷",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 3,
+    "slot": 2,
+    "filename": "MS03-inline-02.png",
+    "kind": "diagram",
+    "title": "高密度开局：雷数必须保持正确",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 4,
+    "slot": 1,
+    "filename": "MS04-inline-01.png",
+    "kind": "diagram",
+    "title": "旗数对了，位置仍可能错",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 4,
+    "slot": 2,
+    "filename": "MS04-inline-02.png",
+    "kind": "diagram",
+    "title": "快速展开：先有资格，再逐格执行",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 5,
+    "slot": 1,
+    "filename": "MS05-inline-01.png",
+    "kind": "diagram",
+    "title": "把数字、总数与点击写成约束",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 5,
+    "slot": 2,
+    "filename": "MS05-inline-02.png",
+    "kind": "diagram",
+    "title": "可能安全，与必然安全不同",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 6,
+    "slot": 1,
+    "filename": "MS06-inline-01.png",
+    "kind": "diagram",
+    "title": "传播的四种结果，只看剩余数量",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 6,
+    "slot": 2,
+    "filename": "MS06-inline-02.png",
+    "kind": "diagram",
+    "title": "一次回退：首选失败后仍要试另一支",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 7,
+    "slot": 1,
+    "filename": "MS07-inline-01.png",
+    "kind": "diagram",
+    "title": "两格换雷：邻接同一组已揭数字",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 7,
+    "slot": 2,
+    "filename": "MS07-inline-02.png",
+    "kind": "diagram",
+    "title": "分区回归：检查明显顶部聚集",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 8,
+    "slot": 1,
+    "filename": "MS08-inline-01.png",
+    "kind": "diagram",
+    "title": "旧任务返回，不代表还能写入",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 8,
+    "slot": 2,
+    "filename": "MS08-inline-02.png",
+    "kind": "diagram",
+    "title": "写回之前，先守住整段副作用",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 9,
+    "slot": 1,
+    "filename": "MS09-inline-01.png",
+    "kind": "diagram",
+    "title": "忙碌立即生效，文字晚一点出现",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 9,
+    "slot": 2,
+    "filename": "MS09-inline-02.png",
+    "kind": "diagram",
+    "title": "三个开关，分别回答三个问题",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 10,
+    "slot": 1,
+    "filename": "MS10-inline-01.png",
+    "kind": "diagram",
+    "title": "绘制与命中，共用一个格子边长",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 11,
+    "slot": 1,
+    "filename": "MS11-inline-01.png",
+    "kind": "diagram",
+    "title": "一次鼠标事件，先变成局部坐标",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 11,
+    "slot": 2,
+    "filename": "MS11-inline-02.png",
+    "kind": "diagram",
+    "title": "鼠标与键盘，汇合到同一组命令",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 12,
+    "slot": 1,
+    "filename": "MS12-inline-01.png",
+    "kind": "diagram",
+    "title": "有效用时账本：暂停时间不补回来",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 12,
+    "slot": 2,
+    "filename": "MS12-inline-02.png",
+    "kind": "diagram",
+    "title": "成绩比较前，先确定属于哪一局、哪一组",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 13,
+    "slot": 1,
+    "filename": "MS13-inline-01.png",
+    "kind": "diagram",
+    "title": "恢复存档：解码以后还要检查状态",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 13,
+    "slot": 2,
+    "filename": "MS13-inline-02.png",
+    "kind": "diagram",
+    "title": "坏档备份：当前实现还有失败缺口",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 14,
+    "slot": 1,
+    "filename": "MS14-inline-01.png",
+    "kind": "diagram",
+    "title": "设置随主窗口展示，关闭后仍保持暂停",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 15,
+    "slot": 1,
+    "filename": "MS15-inline-01.png",
+    "kind": "diagram",
+    "title": "默认值 + 用户覆盖，亮暗分别保存",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 16,
+    "slot": 1,
+    "filename": "MS16-inline-01.png",
+    "kind": "diagram",
+    "title": "三种输入，一份 RGB 事实",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 17,
+    "slot": 1,
+    "filename": "MS17-inline-01.png",
+    "kind": "diagram",
+    "title": "穷举对照器：验证“有没有解”",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 17,
+    "slot": 2,
+    "filename": "MS17-inline-02.png",
+    "kind": "diagram",
+    "title": "测试结论，要与实际执行范围对应",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  {
+    "article": 18,
+    "slot": 1,
+    "filename": "MS18-inline-01.png",
+    "kind": "diagram",
+    "title": "交付链：程序、资源与说明一起进入 App",
+    "dimensions": [
+      1600,
+      900
+    ]
+  }
+]

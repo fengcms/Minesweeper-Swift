@@ -1,0 +1,38 @@
+{
+  "number": 10,
+  "title": "SwiftUI Canvas 绘制扫雷棋盘与按需动画",
+  "file": "MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/Board.swift",
+      "start": 10,
+      "end": 13,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Board.swift#L10-L13",
+      "sha256": "be78fc2d77a2870036bb3253d2398dad5e45a5d75ff8177af8df557fc1f907b0"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Board.swift",
+      "start": 42,
+      "end": 56,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Board.swift#L42-L56",
+      "sha256": "674a48278ea05ad52a5dfc64c32cf59e590d30111cd63feaa21b4e4bff97dcc4"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Board.swift",
+      "start": 19,
+      "end": 24,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Board.swift#L19-L24",
+      "sha256": "5fed9c476d616a07f45351588343af3bfd7ec4a5b6e287ad53ff71f92d0675de"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 167266219,
+      "title": "成为全栈·Flutter App 篇·从 React 到 Flutter：声明式 UI 相似，状态与布局模型哪里不同",
+      "reason": "可对照声明式 UI 的状态与布局模型，理解绘制刷新和规则更新为什么需要分开。"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "number": 17,
+  "title": "Swift 游戏测试：用穷举对照证明求解器没有漏解",
+  "file": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
+  "snippets": [
+    {
+      "path": "Tests/MinesweeperChecks/main.swift",
+      "start": 10,
+      "end": 27,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Tests/MinesweeperChecks/main.swift#L10-L27",
+      "sha256": "961e5675d1e85664dc67c668dc3e4d9ae98e9609d771d0b8caae97493a2b9771"
+    },
+    {
+      "path": "Tests/SessionChecks/main.swift",
+      "start": 34,
+      "end": 44,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Tests/SessionChecks/main.swift#L34-L44",
+      "sha256": "9cc07037b7978f0e890fd3fbf2f9181146460dc9a87443cc566287ab2a69e290"
+    },
+    {
+      "path": "scripts/check-session.sh",
+      "start": 1,
+      "end": 8,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/scripts/check-session.sh#L1-L8",
+      "sha256": "9a5797d7ab88dcf68c8700d6357e11dc20623dbdce27cb155a6414907a7a3e32"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 169252089,
+      "title": "成为全栈·Go 后端篇·契约一致性与差分测试：两套实现如何互相校验",
+      "reason": "两套不同实现互相校验的思路，正好对应枚举对照器与生产求解器。"
+    },
+    {
+      "id": 170822232,
+      "title": "成为全栈·Vue 管理后台篇·Vue 后台测试怎么分层：从纯函数到真实页面路径",
+      "reason": "可参考逻辑、会话和真实界面分别证明什么。"
+    }
+  ]
+}

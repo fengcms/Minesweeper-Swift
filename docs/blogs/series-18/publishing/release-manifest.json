@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "purpose": "local-release-inventory",
+  "series": "Swift macOS 开发实战·扫雷篇",
+  "platform": "csdn",
+  "pathBase": "manifest-directory",
+  "publishOrder": "MS01 → MS18",
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "items": [
+    {
+      "order": 1,
+      "id": "MS01",
+      "article": "../MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.md",
+      "config": "../MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.publish.json",
+      "images": [
+        "../images/MS01-cover.png",
+        "../images/MS01-inline-01.png",
+        "../images/MS01-inline-02.png"
+      ]
+    },
+    {
+      "order": 2,
+      "id": "MS02",
+      "article": "../MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
+      "config": "../MS02-Swift 扫雷状态建模-格子、邻域与空白展开.publish.json",
+      "images": [
+        "../images/MS02-cover.png",
+        "../images/MS02-inline-01.png",
+        "../images/MS02-inline-02.png"
+      ]
+    },
+    {
+      "order": 3,
+      "id": "MS03",
+      "article": "../MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
+      "config": "../MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.publish.json",
+      "images": [
+        "../images/MS03-cover.png",
+        "../images/MS03-inline-01.png",
+        "../images/MS03-inline-02.png"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "MS04",
+      "article": "../MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
+      "config": "../MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.publish.json",
+      "images": [
+        "../images/MS04-cover.png",
+        "../images/MS04-inline-01.png",
+        "../images/MS04-inline-02.png"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "MS05",
+      "article": "../MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
+      "config": "../MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.publish.json",
+      "images": [
+        "../images/MS05-cover.png",
+        "../images/MS05-inline-01.png",
+        "../images/MS05-inline-02.png"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "MS06",
+      "article": "../MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
+      "config": "../MS06-Swift 回溯求解器-约束传播、分支与剪枝.publish.json",
+      "images": [
+        "../images/MS06-cover.png",
+        "../images/MS06-inline-01.png",
+        "../images/MS06-inline-02.png"
+      ]
+    },
+    {
+      "order": 7,
+      "id": "MS07",
+      "article": "../MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
+      "config": "../MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.publish.json",
+      "images": [
+        "../images/MS07-cover.png",
+        "../images/MS07-inline-01.png",
+        "../images/MS07-inline-02.png"
+      ]
+    },
+    {
+      "order": 8,
+      "id": "MS08",
+      "article": "../MS08-Swift 后台计算-取消任务后怎样隔离过期结果.md",
+      "config": "../MS08-Swift 后台计算-取消任务后怎样隔离过期结果.publish.json",
+      "images": [
+        "../images/MS08-cover.png",
+        "../images/MS08-inline-01.png",
+        "../images/MS08-inline-02.png"
+      ]
+    },
+    {
+      "order": 9,
+      "id": "MS09",
+      "article": "../MS09-加载提示不该闪烁-把忙碌、提示和动画分开.md",
+      "config": "../MS09-加载提示不该闪烁-把忙碌、提示和动画分开.publish.json",
+      "images": [
+        "../images/MS09-cover.png",
+        "../images/MS09-inline-01.png",
+        "../images/MS09-inline-02.png"
+      ]
+    },
+    {
+      "order": 10,
+      "id": "MS10",
+      "article": "../MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.md",
+      "config": "../MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.publish.json",
+      "images": [
+        "../images/MS10-cover.png",
+        "../images/MS10-inline-01.png",
+        "../images/MS10-inline-02.jpg"
+      ]
+    },
+    {
+      "order": 11,
+      "id": "MS11",
+      "article": "../MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.md",
+      "config": "../MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.publish.json",
+      "images": [
+        "../images/MS11-cover.png",
+        "../images/MS11-inline-01.png",
+        "../images/MS11-inline-02.png"
+      ]
+    },
+    {
+      "order": 12,
+      "id": "MS12",
+      "article": "../MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.md",
+      "config": "../MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.publish.json",
+      "images": [
+        "../images/MS12-cover.png",
+        "../images/MS12-inline-01.png",
+        "../images/MS12-inline-02.png"
+      ]
+    },
+    {
+      "order": 13,
+      "id": "MS13",
+      "article": "../MS13-Swift Codable 存档恢复-状态校验与失败边界.md",
+      "config": "../MS13-Swift Codable 存档恢复-状态校验与失败边界.publish.json",
+      "images": [
+        "../images/MS13-cover.png",
+        "../images/MS13-inline-01.png",
+        "../images/MS13-inline-02.png"
+      ]
+    },
+    {
+      "order": 14,
+      "id": "MS14",
+      "article": "../MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.md",
+      "config": "../MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.publish.json",
+      "images": [
+        "../images/MS14-cover.png",
+        "../images/MS14-inline-01.png",
+        "../images/MS14-inline-02.jpg"
+      ]
+    },
+    {
+      "order": 15,
+      "id": "MS15",
+      "article": "../MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.md",
+      "config": "../MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.publish.json",
+      "images": [
+        "../images/MS15-cover.png",
+        "../images/MS15-inline-01.png",
+        "../images/MS15-inline-02.jpg"
+      ]
+    },
+    {
+      "order": 16,
+      "id": "MS16",
+      "article": "../MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.md",
+      "config": "../MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.publish.json",
+      "images": [
+        "../images/MS16-cover.png",
+        "../images/MS16-inline-01.png",
+        "../images/MS16-inline-02.jpg"
+      ]
+    },
+    {
+      "order": 17,
+      "id": "MS17",
+      "article": "../MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
+      "config": "../MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.publish.json",
+      "images": [
+        "../images/MS17-cover.png",
+        "../images/MS17-inline-01.png",
+        "../images/MS17-inline-02.png"
+      ]
+    },
+    {
+      "order": 18,
+      "id": "MS18",
+      "article": "../MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
+      "config": "../MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.publish.json",
+      "images": [
+        "../images/MS18-cover.png",
+        "../images/MS18-inline-01.png",
+        "../images/MS18-inline-02.jpg"
+      ]
+    }
+  ]
+}

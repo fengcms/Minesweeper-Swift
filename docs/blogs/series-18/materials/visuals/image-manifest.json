@@ -1,0 +1,1058 @@
+{
+  "status": "complete",
+  "date": "2026-11-29",
+  "counts": {
+    "cover": 18,
+    "diagram": 31,
+    "raw_screenshot": 5,
+    "total": 54
+  },
+  "articles": [
+    {
+      "number": 1,
+      "file": "MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.md",
+      "title": "Swift macOS 开发实战·扫雷篇 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验",
+      "before_sha256": "d5f13d45ba027c69d2ccc9a4c2a333d65e0c9da1d9b63b387d710e51581952cf",
+      "after_sha256": "ab4d8514f2eff26b896e95a22d068b74809197c834a6f6869d891806d4d759f5"
+    },
+    {
+      "number": 2,
+      "file": "MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
+      "title": "Swift macOS 开发实战·扫雷篇 02｜Swift 扫雷状态建模：格子、邻域与空白展开",
+      "before_sha256": "dbea092b72f2612e36dcaa1f5da65133427a4f9e35e4a8adfc7a4da42b28bf0d",
+      "after_sha256": "3f0459cd2e5bc5eae71b694ac05a7d8d621bbf4221f360e0709b3cd11a868085"
+    },
+    {
+      "number": 3,
+      "file": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
+      "title": "Swift macOS 开发实战·扫雷篇 03｜扫雷首击安全怎么实现：从避开一格到保护邻域",
+      "before_sha256": "06384cb78d79aaa2b5fd3c45fe5443e6b8bac0af3657c5717ded91b54b88e386",
+      "after_sha256": "515ffe6b0d87f8efbbd64b1b414efcf2651def82460f0429fc8a42c787b77026"
+    },
+    {
+      "number": 4,
+      "file": "MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
+      "title": "Swift macOS 开发实战·扫雷篇 04｜扫雷插旗与双击展开：数量正确为什么仍会触雷",
+      "before_sha256": "50bb406872a99c54a24c061897666ab2f5b1cb67e5d77e05f36e7428848ae16e",
+      "after_sha256": "e0c875e78fdbbdcca72dde96daac14b30e673e90243c6cbc1a0d5314023c84d8"
+    },
+    {
+      "number": 5,
+      "file": "MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
+      "title": "Swift macOS 开发实战·扫雷篇 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全",
+      "before_sha256": "42ac61f49aefdb64b90c69331bbd6b1f01cc15f2e2f0cf9e9900f545f997a9ee",
+      "after_sha256": "53acc8942bd94cb2fd38734d2166d4214813648b7729a368bc1dea696839fe8b"
+    },
+    {
+      "number": 6,
+      "file": "MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
+      "title": "Swift macOS 开发实战·扫雷篇 06｜Swift 回溯求解器：约束传播、分支与剪枝",
+      "before_sha256": "7172c9ceea05aacdc370ae0b8a2dff61bd83b904601610c330f090c6e822b09f",
+      "after_sha256": "765c0345066c41251247902b262d52f9dcead03fb6d3f3a409e942d1c5c95029"
+    },
+    {
+      "number": 7,
+      "file": "MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
+      "title": "Swift macOS 开发实战·扫雷篇 07｜动态布雷为何集中在顶部：局部换雷与搜索偏向",
+      "before_sha256": "7e0c3a2a7db1510ddc6293a513f616f88ad9a70118e3bab4b17b1b575e8c1537",
+      "after_sha256": "1c7037ff8d30abb5cbd4720cc2834dd4e333ee716c33c5ac926780c4dd91b15b"
+    },
+    {
+      "number": 8,
+      "file": "MS08-Swift 后台计算-取消任务后怎样隔离过期结果.md",
+      "title": "Swift macOS 开发实战·扫雷篇 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+      "before_sha256": "4049b79a901bebdea53b82372012223184400adec5cd0893b254deb39fc2b68e",
+      "after_sha256": "44dc10a3aad84913dc60a64b0f343f4c5828da5ac39af87a12d2f733b51347d7"
+    },
+    {
+      "number": 9,
+      "file": "MS09-加载提示不该闪烁-把忙碌、提示和动画分开.md",
+      "title": "Swift macOS 开发实战·扫雷篇 09｜加载提示不该闪烁：把忙碌、提示和动画分开",
+      "before_sha256": "a9319b9effed5177ed997952bb3d1678cae75bfc62ca4ff4ad60af76d8cba64e",
+      "after_sha256": "c8232cd7cc52e6e5c92127e6d94455adf97358a3e65ff63d1c45880b034fa6d0"
+    },
+    {
+      "number": 10,
+      "file": "MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.md",
+      "title": "Swift macOS 开发实战·扫雷篇 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
+      "before_sha256": "34226f610780d0434acdfac2ae97c630e8936796238ba3b0b936c056adfba91a",
+      "after_sha256": "a3a3c9735b37fbaa9592f87347e62373ef8a41bd770bcad6a34bf1227adbfa66"
+    },
+    {
+      "number": 11,
+      "file": "MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.md",
+      "title": "Swift macOS 开发实战·扫雷篇 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
+      "before_sha256": "3d2943cbcac3c875871ebafc2a938dac79b6231c3604d15d736fe5d13f7b3cc4",
+      "after_sha256": "5c86e37a456f966feb521ebff9895cf5f9ea5e026f3487b57bffb9be34f43734"
+    },
+    {
+      "number": 12,
+      "file": "MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.md",
+      "title": "Swift macOS 开发实战·扫雷篇 12｜扫雷计时与成绩：有效时长、放弃与纪录去重",
+      "before_sha256": "7b9dcbcb975464695d7973b08329755eeb1b9fed6c7a80388c89f96d947acfdc",
+      "after_sha256": "faf90c6a3367e8248fa0e5403190adfe91f8f411885ac77dbab62900609b49be"
+    },
+    {
+      "number": 13,
+      "file": "MS13-Swift Codable 存档恢复-状态校验与失败边界.md",
+      "title": "Swift macOS 开发实战·扫雷篇 13｜Swift Codable 存档恢复：状态校验与失败边界",
+      "before_sha256": "16fcaf923ac1b32216b356c896652305ff5d374592568bfd67bba3974579cb0c",
+      "after_sha256": "2ccb973634f69a6599c012117911601e4ad152e7458d9c3dcd6bc29a5ae94d10"
+    },
+    {
+      "number": 14,
+      "file": "MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.md",
+      "title": "Swift macOS 开发实战·扫雷篇 14｜macOS 全屏中的设置面板：从独立窗口到附属面板",
+      "before_sha256": "eee2929d1cb55065fd6b9b21f992369e3a69f243e07d7148df9d8769757b303a",
+      "after_sha256": "d8db03b1d98536bd7e2deaf9a6c53ae2ac21017c104cf45efd3aeef6718933f6"
+    },
+    {
+      "number": 15,
+      "file": "MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.md",
+      "title": "Swift macOS 开发实战·扫雷篇 15｜Swift 语义配色系统：亮暗隔离与局部容错解码",
+      "before_sha256": "a4f409164532cf5a7a4c55d676598be0e13b90821edc31a89d03dcb7d61806b7",
+      "after_sha256": "b1cc144e09a44e684b4de76b3038072d98c19ccb7f21cf6d0649e1527eb9d896"
+    },
+    {
+      "number": 16,
+      "file": "MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.md",
+      "title": "Swift macOS 开发实战·扫雷篇 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
+      "before_sha256": "d7187ef86dc9ed8a57783081d1e2d0e34baac1b9f3f7c8500d5b305d540d8fee",
+      "after_sha256": "0f2afac25a1cebe2ad7876a17d13318914f3a397e546b2ff474f1225308aadda"
+    },
+    {
+      "number": 17,
+      "file": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
+      "title": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用穷举对照证明求解器没有漏解",
+      "before_sha256": "ce29426c69991a1ef30e0d2702887a0bec4a67c8dfc87095b0a4689360f48cc7",
+      "after_sha256": "ea83009ef301fe75df57cba4fc361bb3a9ab166b63f97a90e89d92cba798b39b"
+    },
+    {
+      "number": 18,
+      "file": "MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
+      "title": "Swift macOS 开发实战·扫雷篇 18｜从 Swift 项目到 DMG：资源、签名与交付复盘",
+      "before_sha256": "38b055fbab6fe6b5662ead5dd6e6a2a31f4dfe1ac7b5d44db7764e2e4ed29e71",
+      "after_sha256": "cac93a2f1ad1364c7fc0a6e8b897e62b749f04d3ef5ef2de679d49f58663ae39"
+    }
+  ],
+  "images": [
+    {
+      "article": 1,
+      "slot": 0,
+      "filename": "MS01-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 01 · 规则与桌面体验",
+      "source": "/Users/fungleo/Sites/Study/Minesweeper-Swift/docs/blogs/cover-templates/C-dark-technical.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "9e566438d7e4a24a64f47b6eeee2efc0a77b3e39d44c9a92a85b5d8b91d4e0e7",
+      "path": "images/MS01-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 1,
+      "slot": 1,
+      "filename": "MS01-inline-01.png",
+      "kind": "diagram",
+      "title": "两层代码，分别负责规则与桌面体验",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：两层代码，分别负责规则与桌面体验。",
+      "format": "PNG",
+      "sha256": "c637889d00876548471718ec8a70d0941b6b575aeac1351d135e203294ba7a4c",
+      "path": "images/MS01-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 1,
+      "slot": 2,
+      "filename": "MS01-inline-02.png",
+      "kind": "diagram",
+      "title": "一次点击，沿同一条路径完成",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：一次点击，沿同一条路径完成。",
+      "format": "PNG",
+      "sha256": "76b59219205e48741ffa46e417df51c41446b1e1bef8254c8b13d528619f871f",
+      "path": "images/MS01-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 2,
+      "slot": 0,
+      "filename": "MS02-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 02 · 棋盘状态建模",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-5ec326df-8e85-4b29-8989-9dfdc0f0f5b6.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "2c89a8939b400ea127d37894f6c24ae28092dea85e89188608091eef40c5fe74",
+      "path": "images/MS02-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 2,
+      "slot": 1,
+      "filename": "MS02-inline-01.png",
+      "kind": "diagram",
+      "title": "编号相邻，不一定是空间邻居",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：编号相邻，不一定是空间邻居。",
+      "format": "PNG",
+      "sha256": "6a76d6d02c2373e995abbe8458522bde6cb0b718f330782737d74125f38bd21b",
+      "path": "images/MS02-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 2,
+      "slot": 2,
+      "filename": "MS02-inline-02.png",
+      "kind": "diagram",
+      "title": "空白展开：结果集合同时负责去重",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：空白展开：结果集合同时负责去重。",
+      "format": "PNG",
+      "sha256": "2593c3bca9c377f62167458e30133cd79a6a1b48ee7e91d0282f13e6d6150862",
+      "path": "images/MS02-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 3,
+      "slot": 0,
+      "filename": "MS03-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 03 · 首击邻域保护",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-d6ce11df-b27b-4fbb-a66a-c3fdf41eb069.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "2110c16b9c8a43fcadff0e5fb5d928c1e98c461d47067740178a8c86c2feaae1",
+      "path": "images/MS03-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 3,
+      "slot": 1,
+      "filename": "MS03-inline-01.png",
+      "kind": "diagram",
+      "title": "首击中心：先保护 9 格，再向外布雷",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：首击中心：先保护 9 格，再向外布雷。",
+      "format": "PNG",
+      "sha256": "690ad39d4b98d420efab37dee4c4603cbf4c528a82b07a34de153dca68b458a0",
+      "path": "images/MS03-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 3,
+      "slot": 2,
+      "filename": "MS03-inline-02.png",
+      "kind": "diagram",
+      "title": "高密度开局：雷数必须保持正确",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：高密度开局：雷数必须保持正确。",
+      "format": "PNG",
+      "sha256": "c745d0f340a715fc53809c92b67f434728d84036eed648a904a4e686570c0a57",
+      "path": "images/MS03-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 4,
+      "slot": 0,
+      "filename": "MS04-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 04 · 插旗与快速展开",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-9acce135-4091-43ec-b863-a87fe3acd523.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "b6a881bafd17ce5dd34fdea92549dcd0c56c71ba5504f5f717dc8e70542068d7",
+      "path": "images/MS04-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 4,
+      "slot": 1,
+      "filename": "MS04-inline-01.png",
+      "kind": "diagram",
+      "title": "旗数对了，位置仍可能错",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：旗数对了，位置仍可能错。",
+      "format": "PNG",
+      "sha256": "7555e3d4e42f6791d47b4a05b955b0831f2c909f0a581fd216892f39620965fc",
+      "path": "images/MS04-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 4,
+      "slot": 2,
+      "filename": "MS04-inline-02.png",
+      "kind": "diagram",
+      "title": "快速展开：先有资格，再逐格执行",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：快速展开：先有资格，再逐格执行。",
+      "format": "PNG",
+      "sha256": "39bb2202492b6f3ce6272a5f5e783e15af330310f27c57c89987e5184dfddb6c",
+      "path": "images/MS04-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 5,
+      "slot": 0,
+      "filename": "MS05-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 05 · 安全布局约束",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-76a10d82-5dd3-447c-867a-0a3a62568eb7.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "20b24b8ab2da79a6c1fe393c91c57f532d4e0bd76bff97c9f14bc6a30d3dd13b",
+      "path": "images/MS05-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 5,
+      "slot": 1,
+      "filename": "MS05-inline-01.png",
+      "kind": "diagram",
+      "title": "把数字、总数与点击写成约束",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：把数字、总数与点击写成约束。",
+      "format": "PNG",
+      "sha256": "b6a2a628638912745aa3e368d3b91559a0836a3ae6b0ccd9f085e94075e4cd2a",
+      "path": "images/MS05-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 5,
+      "slot": 2,
+      "filename": "MS05-inline-02.png",
+      "kind": "diagram",
+      "title": "可能安全，与必然安全不同",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：可能安全，与必然安全不同。",
+      "format": "PNG",
+      "sha256": "06a9e7e8da2da7bdded40a4038c80b03f06268432e58f360e26b5f8ebc0a1faf",
+      "path": "images/MS05-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 6,
+      "slot": 0,
+      "filename": "MS06-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 06 · 回溯传播与剪枝",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-b5fba4fd-41bc-4d0c-a916-d75e67e5e1b8.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "1ad89f46b74ec5bd533aded7009e4793bdcf601a1d876ca5281c09dd5e52e87c",
+      "path": "images/MS06-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 6,
+      "slot": 1,
+      "filename": "MS06-inline-01.png",
+      "kind": "diagram",
+      "title": "传播的四种结果，只看剩余数量",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：传播的四种结果，只看剩余数量。",
+      "format": "PNG",
+      "sha256": "601bd1b08c60d510280f7eb9bbf1275d72a0fee7dcca0784417ed4229d3be1a0",
+      "path": "images/MS06-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 6,
+      "slot": 2,
+      "filename": "MS06-inline-02.png",
+      "kind": "diagram",
+      "title": "一次回退：首选失败后仍要试另一支",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：一次回退：首选失败后仍要试另一支。",
+      "format": "PNG",
+      "sha256": "b0d31a233f10e4ac50c40dd39f6c6b0d0c5e18d7e7717e9a2cf9ae88864ceb55",
+      "path": "images/MS06-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 7,
+      "slot": 0,
+      "filename": "MS07-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 07 · 局部换雷与随机",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-919b9653-8eba-417f-9eff-3a2d473d8a33.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "740e1ae187241604c2c211d4b70a9753a98d1b85324c6284a3bee7375d6ae008",
+      "path": "images/MS07-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 7,
+      "slot": 1,
+      "filename": "MS07-inline-01.png",
+      "kind": "diagram",
+      "title": "两格换雷：邻接同一组已揭数字",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：两格换雷：邻接同一组已揭数字。",
+      "format": "PNG",
+      "sha256": "9fcc079d277c5a6759b4f7a7186afa2316ee58f9f9f957c569ec32cf175bba4d",
+      "path": "images/MS07-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 7,
+      "slot": 2,
+      "filename": "MS07-inline-02.png",
+      "kind": "diagram",
+      "title": "分区回归：检查明显顶部聚集",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：分区回归：检查明显顶部聚集。",
+      "format": "PNG",
+      "sha256": "960ae780d785766dc471af217de6e1761cc781cf41827ff0ecbe4b1e96c85d9d",
+      "path": "images/MS07-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 8,
+      "slot": 0,
+      "filename": "MS08-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 08 · 后台任务与取消",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-7fd4fc71-4a5e-4c74-8c05-5f80e2b93f37.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "8c0a59c884732e7ad655187983060bcba03f10b8e58756b4e1f3d9d5119516eb",
+      "path": "images/MS08-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 8,
+      "slot": 1,
+      "filename": "MS08-inline-01.png",
+      "kind": "diagram",
+      "title": "旧任务返回，不代表还能写入",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：旧任务返回，不代表还能写入。",
+      "format": "PNG",
+      "sha256": "e425b44fe5a36489598cca4264a1c27be7e395e210e08a7544f280ac23730a51",
+      "path": "images/MS08-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 8,
+      "slot": 2,
+      "filename": "MS08-inline-02.png",
+      "kind": "diagram",
+      "title": "写回之前，先守住整段副作用",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：写回之前，先守住整段副作用。",
+      "format": "PNG",
+      "sha256": "ccf768ca39a3bba11e28cd0955c94fff266dd0dd8f99aab0c83a689757df8bd5",
+      "path": "images/MS08-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 9,
+      "slot": 0,
+      "filename": "MS09-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 09 · 延迟提示与动画",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-a8aef7c4-dffb-4093-9de2-f32c4aeffbe6.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "f39253eaf609e36ae8e360b5a1223dc550fe8449ca7572e38066be7c7e4399e0",
+      "path": "images/MS09-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 9,
+      "slot": 1,
+      "filename": "MS09-inline-01.png",
+      "kind": "diagram",
+      "title": "忙碌立即生效，文字晚一点出现",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：忙碌立即生效，文字晚一点出现。",
+      "format": "PNG",
+      "sha256": "8d7f6ee17a52674accd8fbf434450deec08eb039c9837bca51d67503f0ed2a74",
+      "path": "images/MS09-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 9,
+      "slot": 2,
+      "filename": "MS09-inline-02.png",
+      "kind": "diagram",
+      "title": "三个开关，分别回答三个问题",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：三个开关，分别回答三个问题。",
+      "format": "PNG",
+      "sha256": "cfa62f90ca559300284be3b9235d18ea40614d1011da9a4fa28318f0900dcb51",
+      "path": "images/MS09-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 10,
+      "slot": 0,
+      "filename": "MS10-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 10 · Canvas 棋盘绘制",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-c2ef118d-65d8-4a55-bdab-4c9b67f1a53a.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "428a1c47d2395400914985fc58e69cbe52a20946e855c17daa1ca889d315ae49",
+      "path": "images/MS10-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 10,
+      "slot": 1,
+      "filename": "MS10-inline-01.png",
+      "kind": "diagram",
+      "title": "绘制与命中，共用一个格子边长",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：绘制与命中，共用一个格子边长。",
+      "format": "PNG",
+      "sha256": "4be735f927e32aa26a2a63e9000824aabd7b57a449e67048f127258acd2b9465",
+      "path": "images/MS10-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 10,
+      "slot": 2,
+      "filename": "MS10-inline-02.jpg",
+      "kind": "raw_screenshot",
+      "title": "外观与动画设置中的速度和减少动态效果说明",
+      "source": "materials/visuals/screenshots/03-settings-animation.jpg",
+      "caption": "应用实拍：外观与动画设置中的速度和减少动态效果说明。截图来自项目现有 1.1.0 构建，在独立验证目录中操作。",
+      "dimensions": [
+        1120,
+        1100
+      ],
+      "format": "JPEG",
+      "sha256": "89b665f9db6a0fe7fef307e118419c03c1b4abf9d516d74afa8d514d2ac8d25e",
+      "path": "images/MS10-inline-02.jpg",
+      "role": "inline"
+    },
+    {
+      "article": 11,
+      "slot": 0,
+      "filename": "MS11-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 11 · 鼠标键盘与焦点",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-36648b9f-5c8d-4e18-956e-6eb81261471b.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "eb818f1582115291db5169b1b7aa422134840e771d9510ca923997e276353fb9",
+      "path": "images/MS11-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 11,
+      "slot": 1,
+      "filename": "MS11-inline-01.png",
+      "kind": "diagram",
+      "title": "一次鼠标事件，先变成局部坐标",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：一次鼠标事件，先变成局部坐标。",
+      "format": "PNG",
+      "sha256": "04b5e6a5256704399e200f64deb4a7508129f9d492e1f3762938dd058857f197",
+      "path": "images/MS11-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 11,
+      "slot": 2,
+      "filename": "MS11-inline-02.png",
+      "kind": "diagram",
+      "title": "鼠标与键盘，汇合到同一组命令",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：鼠标与键盘，汇合到同一组命令。",
+      "format": "PNG",
+      "sha256": "9d82437e66c5a480cb17c01eed60b1d33510d25e72f1687cbef4285365a070fd",
+      "path": "images/MS11-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 12,
+      "slot": 0,
+      "filename": "MS12-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 12 · 计时与成绩记录",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-591d565b-29e9-4b89-9824-4c307cbeb7b3.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "4e95ba9156999d5946e997bba105e11713e598a6f295333cf94d0a78a0c12839",
+      "path": "images/MS12-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 12,
+      "slot": 1,
+      "filename": "MS12-inline-01.png",
+      "kind": "diagram",
+      "title": "有效用时账本：暂停时间不补回来",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：有效用时账本：暂停时间不补回来。",
+      "format": "PNG",
+      "sha256": "fa280f95944d3f18377175095d92dd0c2a3e2192b482f5438bcc12cc5b1a0352",
+      "path": "images/MS12-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 12,
+      "slot": 2,
+      "filename": "MS12-inline-02.png",
+      "kind": "diagram",
+      "title": "成绩比较前，先确定属于哪一局、哪一组",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：成绩比较前，先确定属于哪一局、哪一组。",
+      "format": "PNG",
+      "sha256": "cdc7d76c7e3a9e1648c2c3cb5abba6c12c914ebbdedbd8480791387314a50cbc",
+      "path": "images/MS12-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 13,
+      "slot": 0,
+      "filename": "MS13-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 13 · 存档校验与恢复",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-b1d40b25-c4e9-4492-a97e-154cca2e9326.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "3848127f2cc89bd4ede2d8e2a238b75299b6fa57256a9daa214aba9b95540432",
+      "path": "images/MS13-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 13,
+      "slot": 1,
+      "filename": "MS13-inline-01.png",
+      "kind": "diagram",
+      "title": "恢复存档：解码以后还要检查状态",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：恢复存档：解码以后还要检查状态。",
+      "format": "PNG",
+      "sha256": "811008105480b5afee6b570280ad028a7e727bbcf12e5b5d3dc3a0a88f09c5c8",
+      "path": "images/MS13-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 13,
+      "slot": 2,
+      "filename": "MS13-inline-02.png",
+      "kind": "diagram",
+      "title": "坏档备份：当前实现还有失败缺口",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：坏档备份：当前实现还有失败缺口。",
+      "format": "PNG",
+      "sha256": "9bb3add7f162de35232f8a0b3dbf9332ad054d6f6589d81f3672642fb5dca65a",
+      "path": "images/MS13-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 14,
+      "slot": 0,
+      "filename": "MS14-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 14 · 全屏设置面板",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-261aeab3-2ef4-4c0e-a1e2-1a6c33015b45.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "0cc7d4d3e2ae25cc7c51ccdbabec8fdd9ec5f46f69b3db14bfb2c19067db048c",
+      "path": "images/MS14-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 14,
+      "slot": 1,
+      "filename": "MS14-inline-01.png",
+      "kind": "diagram",
+      "title": "设置随主窗口展示，关闭后仍保持暂停",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：设置随主窗口展示，关闭后仍保持暂停。",
+      "format": "PNG",
+      "sha256": "105d41b8218c9337485b4b7952fb7451b7a578af4e23adfe57b5938dc3641e77",
+      "path": "images/MS14-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 14,
+      "slot": 2,
+      "filename": "MS14-inline-02.jpg",
+      "kind": "raw_screenshot",
+      "title": "设置面板按游戏、外观与动画、颜色、声音、关于分组",
+      "source": "materials/visuals/screenshots/02-settings-game.jpg",
+      "caption": "应用实拍：设置面板按游戏、外观与动画、颜色、声音、关于分组。截图来自项目现有 1.1.0 构建，在独立验证目录中操作。",
+      "dimensions": [
+        1120,
+        1100
+      ],
+      "format": "JPEG",
+      "sha256": "028c53f393bc9645d62140ce62039a71769a4ab527e068cac3605df4fb56ec65",
+      "path": "images/MS14-inline-02.jpg",
+      "role": "inline"
+    },
+    {
+      "article": 15,
+      "slot": 0,
+      "filename": "MS15-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 15 · 亮暗语义配色",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-74f4f5fe-de76-4b68-b032-2d3952b92128.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "c85b9d4313152dd5e5dcd581c38f0037dab82d28c3141cffb6723bf7ddbe74c5",
+      "path": "images/MS15-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 15,
+      "slot": 1,
+      "filename": "MS15-inline-01.png",
+      "kind": "diagram",
+      "title": "默认值 + 用户覆盖，亮暗分别保存",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：默认值 + 用户覆盖，亮暗分别保存。",
+      "format": "PNG",
+      "sha256": "db920ee8842a2b41af097ffe2880b6ce300a9b4acaf0e7f896b9bd099c7f8edf",
+      "path": "images/MS15-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 15,
+      "slot": 2,
+      "filename": "MS15-inline-02.jpg",
+      "kind": "raw_screenshot",
+      "title": "暗色外观下的语义配色与棋盘预览",
+      "source": "materials/visuals/screenshots/04-colors-dark.jpg",
+      "caption": "应用实拍：暗色外观下的语义配色与棋盘预览。截图来自项目现有 1.1.0 构建，在独立验证目录中操作。",
+      "dimensions": [
+        1120,
+        1100
+      ],
+      "format": "JPEG",
+      "sha256": "08767ebe055f0a7f572d26d512c3d84e76de8750ebf43e7179bd80a7ee57fa69",
+      "path": "images/MS15-inline-02.jpg",
+      "role": "inline"
+    },
+    {
+      "article": 16,
+      "slot": 0,
+      "filename": "MS16-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 16 · 内嵌选色器",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-f26597f5-76cc-48da-9704-7b124ee1f69c.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "8f1ca6d1bb2a21a2fd2888b1b331c54b8443bae222c349fecbb14743cb7908e9",
+      "path": "images/MS16-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 16,
+      "slot": 1,
+      "filename": "MS16-inline-01.png",
+      "kind": "diagram",
+      "title": "三种输入，一份 RGB 事实",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：三种输入，一份 RGB 事实。",
+      "format": "PNG",
+      "sha256": "1cbe65e2c0b14d2d2892071bb3e0a74da1bb88f6249b815183e2d9a2f0eba966",
+      "path": "images/MS16-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 16,
+      "slot": 2,
+      "filename": "MS16-inline-02.jpg",
+      "kind": "raw_screenshot",
+      "title": "内嵌选色器中的 HSV、RGB 与 HEX 输入",
+      "source": "materials/visuals/screenshots/05-inline-picker.jpg",
+      "caption": "应用实拍：内嵌选色器中的 HSV、RGB 与 HEX 输入。截图来自项目现有 1.1.0 构建，在独立验证目录中操作。",
+      "dimensions": [
+        1120,
+        1100
+      ],
+      "format": "JPEG",
+      "sha256": "9d8cd61f7fcc43289f0081e3b9fe2e81eba590bc7dceacc0bc65b0f145d4543e",
+      "path": "images/MS16-inline-02.jpg",
+      "role": "inline"
+    },
+    {
+      "article": 17,
+      "slot": 0,
+      "filename": "MS17-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 17 · 穷举对照测试",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-66b24f58-4091-41f7-ac87-c91c633cf23f.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "fac05e21b6e356683d55d3010aa5e784dfdc485e254b28a9cc3fa4cefe49403a",
+      "path": "images/MS17-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 17,
+      "slot": 1,
+      "filename": "MS17-inline-01.png",
+      "kind": "diagram",
+      "title": "穷举对照器：验证“有没有解”",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：穷举对照器：验证“有没有解”。",
+      "format": "PNG",
+      "sha256": "211028dd302b09813a7535de2ebbdeace04ce2975ff8576ba1cec003154efe67",
+      "path": "images/MS17-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 17,
+      "slot": 2,
+      "filename": "MS17-inline-02.png",
+      "kind": "diagram",
+      "title": "测试结论，要与实际执行范围对应",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：测试结论，要与实际执行范围对应。",
+      "format": "PNG",
+      "sha256": "14490910f3b7b0f7aed863fb92571415aebd799d35439c35a50f57e7e48a836e",
+      "path": "images/MS17-inline-02.png",
+      "role": "inline"
+    },
+    {
+      "article": 18,
+      "slot": 0,
+      "filename": "MS18-cover.png",
+      "kind": "ai_cover",
+      "title": "扫雷篇 18 · 资源打包与 DMG",
+      "source": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-a99df0b9-6880-4476-8511-ff1a54a96bcb.png",
+      "caption": "封面为深色技术风主题示意，棋盘用于装饰。",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "d9456629b2167113e40b20758d5c335789b861be8cd21a92c5ba966ce048bfa0",
+      "path": "images/MS18-cover.png",
+      "role": "cover"
+    },
+    {
+      "article": 18,
+      "slot": 1,
+      "filename": "MS18-inline-01.png",
+      "kind": "diagram",
+      "title": "交付链：程序、资源与说明一起进入 App",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "source": "materials/visuals/render_diagrams.py",
+      "caption": "技术示意：交付链：程序、资源与说明一起进入 App。",
+      "format": "PNG",
+      "sha256": "71172f897f98da2d132774dca84feca09b3ebeb8b0fd98ed112e668f7124119b",
+      "path": "images/MS18-inline-01.png",
+      "role": "inline"
+    },
+    {
+      "article": 18,
+      "slot": 2,
+      "filename": "MS18-inline-02.jpg",
+      "kind": "raw_screenshot",
+      "title": "声音设置展示背景音乐署名与操作音效入口",
+      "source": "materials/visuals/screenshots/06-settings-sound.jpg",
+      "caption": "应用实拍：声音设置展示背景音乐署名与操作音效入口。截图来自项目现有 1.1.0 构建，在独立验证目录中操作。",
+      "dimensions": [
+        1120,
+        1100
+      ],
+      "format": "JPEG",
+      "sha256": "c827aef999f0bb125d7c9370d4cc43c5996738ba3d1bd3cbb7f9a65e7ed91992",
+      "path": "images/MS18-inline-02.jpg",
+      "role": "inline"
+    }
+  ]
+}

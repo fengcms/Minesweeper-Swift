@@ -56,7 +56,14 @@ public struct Game: Codable, Sendable {
         var move = Move()
         guard index >= 0, index < configuration.count, !flags.contains(index), !revealed.contains(index), outcome == .ready || outcome == .playing else { return move }
         if outcome == .ready {
-            mines = Set((0..<configuration.count).filter { $0 != index }.shuffled().prefix(configuration.mines))
+            let adjacent = Set(neighbors(index))
+            let outside = (0..<configuration.count).filter { $0 != index && !adjacent.contains($0) }
+            var layout = outside.shuffled().prefix(configuration.mines)
+            // Dense custom boards may need some of the neighbors to hold mines.
+            if layout.count < configuration.mines {
+                layout.append(contentsOf: adjacent.shuffled().prefix(configuration.mines - layout.count))
+            }
+            mines = Set(layout)
             outcome = .playing; startedAt = Date()
         }
         if configuration.easy, mines.contains(index), let layout = safeLayout(at: index) { mines = layout }

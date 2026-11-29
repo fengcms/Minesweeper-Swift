@@ -1,0 +1,38 @@
+{
+  "number": 16,
+  "title": "SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
+  "file": "MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/ColorSettings.swift",
+      "start": 161,
+      "end": 176,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/ColorSettings.swift#L161-L176",
+      "sha256": "2a1452fca1cc0976dea62368defa3a23d3b13ec532228e3a00a4c6bb4bd60cfe"
+    },
+    {
+      "path": "Sources/MinesweeperApp/ColorSettings.swift",
+      "start": 183,
+      "end": 193,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/ColorSettings.swift#L183-L193",
+      "sha256": "ac157edbc5e5d8261d2075b6582e21570562f2c79f7e29f1e5752bab3d2dfb44"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 154,
+      "end": 170,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L154-L170",
+      "sha256": "e5840177eb0bb7937d8ae533c461bb49cb946ee3648940319efa241f70f4cd34"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 170781231,
+      "title": "成为全栈·Vue 管理后台篇·Naive UI 主题对齐：React 后台配色与明暗模式",
+      "reason": "可继续对照颜色编辑结果如何进入统一主题，而不是只改变一个预览控件。"
+    }
+  ]
+}

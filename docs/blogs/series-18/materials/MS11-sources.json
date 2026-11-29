@@ -1,0 +1,38 @@
+{
+  "number": 11,
+  "title": "SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
+  "file": "MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/Board.swift",
+      "start": 110,
+      "end": 118,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Board.swift#L110-L118",
+      "sha256": "f1fc1eb8a48f92bdf9eaaf42cdf0825d257f12a4bd4f0743a9fbaeb5457f9126"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Board.swift",
+      "start": 119,
+      "end": 140,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Board.swift#L119-L140",
+      "sha256": "8931c3bb528d0576b4e01f6d586eb9c6d8e5c58cf00555138734c3d99943b5a6"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 271,
+      "end": 284,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L271-L284",
+      "sha256": "167a46f4735d0ff5e919a6a65b625a928583c6ba69b428e1ed9df699284d812b"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 167172856,
+      "title": "成为全栈·Next.js 网站前台篇·响应式、可访问性与错误状态：内容站不能只验桌面首页",
+      "reason": "可对照响应式、可访问性与错误状态的验收范围，避免只看正常鼠标路径。"
+    }
+  ]
+}

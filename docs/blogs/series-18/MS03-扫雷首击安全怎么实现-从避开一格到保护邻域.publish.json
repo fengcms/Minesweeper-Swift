@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "MS03",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战·扫雷篇 03｜扫雷首击安全怎么实现：从避开一格到保护邻域",
+  "description": "对照已提交实现与本地未提交补丁，说明 Swift 扫雷如何从首击避开一格扩展到优先保护邻域。结合 9×9 棋盘的容量计算与高密度案例，分析候选位置不足时如何降级，在保证点击格安全的同时保持地雷总数正确。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "扫雷算法",
+    "首击保护",
+    "边界条件"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/MS03-cover.png",
+  "ready": true
+}

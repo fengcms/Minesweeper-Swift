@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "MS18",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战·扫雷篇 18｜从 Swift 项目到 DMG：资源、签名与交付复盘",
+  "description": "沿现有 Swift 项目脚本梳理扫雷从资源包到 App、DMG 的交付流程，说明音频来源、图标、版本信息、临时签名与文件摘要如何进入安装材料。区分脚本能力、历史发行记录和本轮验证范围，整理从下载者视角检查交付的要点。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "应用打包",
+    "DMG",
+    "软件发布"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/MS18-cover.png",
+  "ready": true
+}

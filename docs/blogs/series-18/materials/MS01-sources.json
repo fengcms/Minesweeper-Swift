@@ -1,0 +1,38 @@
+{
+  "number": 1,
+  "title": "用 Swift 开发原生扫雷，如何划分规则与桌面体验",
+  "file": "MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.md",
+  "snippets": [
+    {
+      "path": "Package.swift",
+      "start": 1,
+      "end": 11,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Package.swift#L1-L11",
+      "sha256": "0a30b6b254753f001567d171e1c8a092331fd0d099e0297c4245ab82c5f5e269"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 25,
+      "end": 41,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L25-L41",
+      "sha256": "2356fc02a6738ee09a14ae58603be31d9d5ada76b49c1972ea822a9b376dcd60"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 71,
+      "end": 83,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L71-L83",
+      "sha256": "cd17bbb4c13ea803023ec70495834d68160d3d94a11461f93dd6bebda0171753"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 170566676,
+      "title": "成为全栈·Vue 管理后台篇·Pinia 与 Zustand：客户端状态应该保存什么",
+      "reason": "它同样讨论客户端应该保存哪些状态，可对照棋盘事实与界面状态的分工。"
+    }
+  ]
+}

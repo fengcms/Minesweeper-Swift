@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "MS15",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战·扫雷篇 15｜Swift 语义配色系统：亮暗隔离与局部容错解码",
+  "description": "以扫雷的 42 个颜色角色为例，使用 Swift 建立按用途命名的语义配色模型。说明亮暗方案独立保存、默认值与用户覆盖的合并及重置方式，再分析局部损坏的容错解码、棋盘预览和对比度提示，避免颜色错误拖累整份存档。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "主题设计",
+    "深色模式",
+    "Codable"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/MS15-cover.png",
+  "ready": true
+}

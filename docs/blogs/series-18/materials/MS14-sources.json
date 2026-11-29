@@ -1,0 +1,38 @@
+{
+  "number": 14,
+  "title": "macOS 全屏中的设置面板：从独立窗口到附属面板",
+  "file": "MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/App.swift",
+      "start": 125,
+      "end": 127,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/App.swift#L125-L127",
+      "sha256": "bfbf79dc02b453710c172f1a7274158750a69d9ba92e095f7219d0129f5d4ebf"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 173,
+      "end": 178,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L173-L178",
+      "sha256": "55f7b67deb3b77a9c4c8e2d404fb60bc6960e9acbff9104309e495b4a362a82d"
+    },
+    {
+      "path": "Sources/MinesweeperApp/WindowSupport.swift",
+      "start": 42,
+      "end": 54,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/WindowSupport.swift#L42-L54",
+      "sha256": "6a042c008ccef5cd0afce922ff760c68b7c40c95c560926cf80372fd129eb070"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 168641359,
+      "title": "成为全栈·Taro 小程序篇·四 Tab 与页面栈：小程序生命周期如何影响页面状态",
+      "reason": "虽然平台不同，但页面与窗口生命周期如何影响状态保留，是可以相互对照的问题。"
+    }
+  ]
+}

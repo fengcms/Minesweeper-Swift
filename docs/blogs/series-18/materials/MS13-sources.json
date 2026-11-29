@@ -1,0 +1,38 @@
+{
+  "number": 13,
+  "title": "Swift Codable 存档恢复：状态校验与失败边界",
+  "file": "MS13-Swift Codable 存档恢复-状态校验与失败边界.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 40,
+      "end": 46,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L40-L46",
+      "sha256": "89d554c16390cb850ee48cdcbb76a21b6a807bc45234a2ac3d989450e8e59ad2"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 120,
+      "end": 130,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L120-L130",
+      "sha256": "9345b435c668d18a9986c13dd13a91e95cc12a09e5ec04dc43d45ac2940bc4f8"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 261,
+      "end": 270,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L261-L270",
+      "sha256": "0ac0d9010bb88091bfb0d70713ef1604f267d5a5bbf2d357869114ecf8dc9f22"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 169828318,
+      "title": "成为全栈·Go 后端篇·文件与数据库没有共同事务：共享附件怎样补偿",
+      "reason": "其中的补偿与失败后置状态，可帮助理解为什么一次复制尝试不等于数据已经受到保护。"
+    }
+  ]
+}

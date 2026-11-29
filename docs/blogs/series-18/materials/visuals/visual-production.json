@@ -1,0 +1,17 @@
+{
+  "reference": "../../cover-templates/C-dark-technical.png",
+  "status": "complete",
+  "source_app": "/Users/fungleo/Sites/Study/Minesweeper-Swift/build/Minesweeper.app",
+  "capture_app": "/tmp/minesweeper-blog-capture/Minesweeper-BlogCapture.app",
+  "capture_data": "/tmp/minesweeper-blog-capture/data",
+  "source_app_executable_sha256": "0606596230a3fcba289542b11443d73cb758fd8f8c3f270e3be444c8ba0ff2c6",
+  "counts": {
+    "cover": 18,
+    "diagram": 31,
+    "raw_screenshot": 5,
+    "total": 54
+  },
+  "screenshot_note": "原始截图直接复制，未重绘或修饰；现有构建不用于证明未提交补丁已打包。",
+  "diagram_note": "由绘图原语生成，技术内容依据各篇源码与核对记录。",
+  "capture_session_cleanup": "独立截图会话已请求终止；原始应用与源文件保留。"
+}

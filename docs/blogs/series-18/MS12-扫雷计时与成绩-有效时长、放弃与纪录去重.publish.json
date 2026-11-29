@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "MS12",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战·扫雷篇 12｜扫雷计时与成绩：有效时长、放弃与纪录去重",
+  "description": "从暂停、切出应用和后台计算等场景出发，分析扫雷有效用时的累计方式。结合 Swift Session 代码和时间账本，区分开始日期与游戏时长，说明对局 ID 去重、放弃记录及按配置分组的最佳成绩，检查状态转换中的统计边界。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "游戏计时",
+    "数据统计",
+    "状态管理"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/MS12-cover.png",
+  "ready": true
+}

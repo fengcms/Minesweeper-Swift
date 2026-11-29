@@ -1,0 +1,38 @@
+{
+  "number": 5,
+  "title": "用 Swift 建立扫雷约束：怎样判断一格能否安全",
+  "file": "MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 125,
+      "end": 129,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L125-L129",
+      "sha256": "fca4d9369d548e4147eaf80d9e68f630806b9ca9f0e3de304765e6904d0d2cce"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 112,
+      "end": 113,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L112-L113",
+      "sha256": "e245c95bd2aed85d7917a0099c93924a1c53d13c0488def5870f6a9dddb48681"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 146,
+      "end": 156,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L146-L156",
+      "sha256": "6dc9119f2a98969178d1c1762e831ccff96413aa9b3ceee832b2b9ff3a65b4fc"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 169252089,
+      "title": "成为全栈·Go 后端篇·契约一致性与差分测试：两套实现如何互相校验",
+      "reason": "其中的契约与对照验证思路，适合用于比较方程模型和实际棋盘行为。"
+    }
+  ]
+}

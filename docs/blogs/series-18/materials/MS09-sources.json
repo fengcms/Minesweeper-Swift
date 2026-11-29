@@ -1,0 +1,38 @@
+{
+  "number": 9,
+  "title": "加载提示不该闪烁：把忙碌、提示和动画分开",
+  "file": "MS09-加载提示不该闪烁-把忙碌、提示和动画分开.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 209,
+      "end": 216,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L209-L216",
+      "sha256": "f68e683bc72635287139677e2d28b5c02a496a28a5c4a2f1d543991515497648"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 143,
+      "end": 149,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L143-L149",
+      "sha256": "63d808f43e40d8c3868bc98fdf4b0a470f2f1bfee081f4eda11b00b7989da7ea"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 244,
+      "end": 254,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L244-L254",
+      "sha256": "bca0a5d659bfe174211f5f5560b5f0563d85207c47379b6c87ca6e178ad374c6"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 170692426,
+      "title": "成为全栈·Vue管理后台篇·评论审核工作台：状态流、上下文与操作反馈",
+      "reason": "操作状态与反馈需要分别设计，工作台中的等待和结果呈现也有类似边界。"
+    }
+  ]
+}

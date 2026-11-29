@@ -1,0 +1,38 @@
+{
+  "number": 2,
+  "title": "Swift 扫雷状态建模：格子、邻域与空白展开",
+  "file": "MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 42,
+      "end": 49,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L42-L49",
+      "sha256": "438a5d23baefaa407520638cdd84a03124c22d6d55cd37ad5b38667530819d24"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 65,
+      "end": 72,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L65-L72",
+      "sha256": "d76f5b22612c8e9a66295fd886b244e4484fb23772f528cc53a1717728131244"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 115,
+      "end": 122,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L115-L122",
+      "sha256": "e34f512b303446ed4fcf03a370f0cc5b9e24fe6f3330f193daf2e942625a2476"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 165445806,
+      "title": "成为全栈·Node 后端篇·数据建模手艺：状态机、冗余计数与适配层的心法清单",
+      "reason": "可对照其中状态机与冗余计数的讨论，理解为什么数字可以由布局推导。"
+    }
+  ]
+}

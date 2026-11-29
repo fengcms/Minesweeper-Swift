@@ -1,0 +1,38 @@
+{
+  "number": 3,
+  "title": "扫雷首击安全怎么实现：从避开一格到保护邻域",
+  "file": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 55,
+      "end": 68,
+      "local_uncommitted": true,
+      "url": null,
+      "sha256": "128ea6af3f19fa6eb7793d68c69605186176b58fbc85544153279b6e13e15900"
+    },
+    {
+      "path": "Tests/MinesweeperChecks/main.swift",
+      "start": 84,
+      "end": 95,
+      "local_uncommitted": true,
+      "url": null,
+      "sha256": "23797ffe500f69763a63a59b6e9a82a44ae2bd29ac1aa954309837a2aeb554df"
+    },
+    {
+      "path": "Tests/MinesweeperChecks/main.swift",
+      "start": 96,
+      "end": 101,
+      "local_uncommitted": true,
+      "url": null,
+      "sha256": "c0c79b21ee1588db797139b01026a03d3dd8b8e06c4a8b625ddf32c5c4fae648"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 169830493,
+      "title": "成为全栈·Go 后端篇·Go 后端怎么测试：从成功响应到故障后置状态",
+      "reason": "可参考故障后置状态的验证思路：不仅看“没有报错”，还要检查降级后保留下来的约束。"
+    }
+  ]
+}

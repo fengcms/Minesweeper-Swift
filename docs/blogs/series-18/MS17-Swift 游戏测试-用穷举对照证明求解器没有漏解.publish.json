@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "MS17",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用穷举对照证明求解器没有漏解",
+  "description": "用小规模穷举对照 Swift 扫雷求解器，检查有限测试系统内的可满足性与返回布局。说明对照器为何不应复制生产剪枝，再结合完整对局、会话时序和工具链适配记录，区分已通过断言与尚未覆盖的 GUI、安装及故障场景。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "软件测试",
+    "穷举算法",
+    "测试覆盖"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/MS17-cover.png",
+  "ready": true
+}

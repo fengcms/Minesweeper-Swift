@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "article_count": 18,
+  "image_count": 54,
+  "covers": 18,
+  "diagrams": 31,
+  "raw_screenshots": 5,
+  "image_links_valid": true,
+  "dimensions_format_sha256_valid": true,
+  "screenshots_and_covers_byte_preserved": true
+}

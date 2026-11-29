@@ -1,0 +1,38 @@
+{
+  "number": 4,
+  "title": "扫雷插旗与双击展开：数量正确为什么仍会触雷",
+  "file": "MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 50,
+      "end": 54,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L50-L54",
+      "sha256": "b48e9974e9552fa2ba32845a7b01c7a9b444c666097f7c5ae7f09dfb6db87a58"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 74,
+      "end": 79,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L74-L79",
+      "sha256": "025b488ec074ffd1741a30731ffba9234779a665f523e4c2068dfc03faec9681"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 80,
+      "end": 92,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L80-L92",
+      "sha256": "72500f0e6e59d4fa0902549fbcfaf7b0e21460fe4fa84e6f118e240b9fd6a17c"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 170692426,
+      "title": "成为全栈·Vue管理后台篇·评论审核工作台：状态流、上下文与操作反馈",
+      "reason": "可对照工作台中的动作资格与状态反馈：允许一个动作，并不等于它已经成功完成。"
+    }
+  ]
+}

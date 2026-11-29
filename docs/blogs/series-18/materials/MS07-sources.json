@@ -1,0 +1,38 @@
+{
+  "number": 7,
+  "title": "动态布雷为何集中在顶部：局部换雷与搜索偏向",
+  "file": "MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 103,
+      "end": 111,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L103-L111",
+      "sha256": "2fe075ad4eb30bec233f3513da56bf826c0e795585661f1a807648470070ccd3"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 150,
+      "end": 156,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L150-L156",
+      "sha256": "14102c0e89a7072da2615d76f958d522f3ac80daf0fce485eab45a7026551220"
+    },
+    {
+      "path": "Tests/MinesweeperChecks/main.swift",
+      "start": 29,
+      "end": 36,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Tests/MinesweeperChecks/main.swift#L29-L36",
+      "sha256": "6b5961b9e9e7786de27502a8b1465bc15f1b1b9ab240b3e4d7a4351a66f51657"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 171378413,
+      "title": "FengCMS ·PHP+MySQL 升级实录 · 性能测量方法论：先建基线、再判定，以及为什么暂缓 UNION 改写",
+      "reason": "同样强调先定义可观察指标，再判断优化结果与结论范围。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "number": 12,
+  "title": "扫雷计时与成绩：有效时长、放弃与纪录去重",
+  "file": "MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 139,
+      "end": 148,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L139-L148",
+      "sha256": "08f40afda641fe2d9e64a5bc4748ec488c5b4816dc4c2eece8160d57fe771782"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 240,
+      "end": 243,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L240-L243",
+      "sha256": "70ba8f3999c80cbf903f8928b4f3e360368019a4f551aef8d6db33ca654c9a68"
+    },
+    {
+      "path": "Sources/MinesweeperApp/Session.swift",
+      "start": 255,
+      "end": 256,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperApp/Session.swift#L255-L256",
+      "sha256": "19e3f7b9c26534e5612a83089d23223877f1696c5e9e3a31a025b46976f623c9"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 170345077,
+      "title": "成为全栈·基础补充·并发幂等与重复请求：怎样避免业务状态被改坏",
+      "reason": "可对照重复操作与幂等边界，理解为何需要稳定 ID 和明确的去重范围。"
+    }
+  ]
+}

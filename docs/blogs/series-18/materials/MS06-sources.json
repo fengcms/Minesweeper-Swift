@@ -1,0 +1,38 @@
+{
+  "number": 6,
+  "title": "Swift 回溯求解器：约束传播、分支与剪枝",
+  "file": "MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
+  "snippets": [
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 161,
+      "end": 175,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L161-L175",
+      "sha256": "9bb7540d58efc157ae83e0dfa81af5407b2b8a7f615567fba275053bc2ddfbcd"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 186,
+      "end": 191,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L186-L191",
+      "sha256": "ce1d852ee726d5d51ed6c24f4e3b18aad8ee1ee8e8f7041dfafd7ccb0fc56a1c"
+    },
+    {
+      "path": "Sources/MinesweeperCore/Game.swift",
+      "start": 176,
+      "end": 185,
+      "local_uncommitted": false,
+      "url": "https://github.com/fengcms/Minesweeper-Swift/blob/9dcffc85c0b1a853962a67710f5e4410879507cd/Sources/MinesweeperCore/Game.swift#L176-L185",
+      "sha256": "d5822921594d6208ab5c061af49c0aa88c3f6bb5adc69ba6dd8d81dd05a30ec4"
+    }
+  ],
+  "related_reading": [
+    {
+      "id": 171378413,
+      "title": "FengCMS ·PHP+MySQL 升级实录 · 性能测量方法论：先建基线、再判定，以及为什么暂缓 UNION 改写",
+      "reason": "可参考基线与测量范围的区分，避免把一次快速样本写成算法性能保证。"
+    }
+  ]
+}

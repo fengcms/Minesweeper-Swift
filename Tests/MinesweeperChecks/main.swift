@@ -80,6 +80,25 @@ for _ in 0..<10 {
         expect(game.outcome != .lost && numbers.allSatisfy { game.number($0.key) == $0.value }, "局部换雷保持安全和全部数字")
     }
 }
+// A zero opening works at the corner, edge and center in both modes.
+for preset in Configuration.presets {
+    for easy in [false, true] {
+        var config = preset
+        config.easy = easy
+        for first in [0, config.columns / 2, (config.rows / 2) * config.columns + config.columns / 2] {
+            var game = Game(configuration: config)
+            let move = game.reveal(first)
+            expect(game.number(first) == 0 && game.neighbors(first).allSatisfy { game.revealed.contains($0) }, "首击空白并展开相邻格")
+            expect(move.revealed.count > 1 && game.mines.count == config.mines && game.structurallyValid, "首击保留总雷数和有效布局")
+        }
+    }
+}
+for mineCount in [72, 73, 79, 80] {
+    var game = Game(configuration: Configuration(columns: 9, rows: 9, mines: mineCount))
+    _ = game.reveal(40)
+    expect(game.number(40) == max(0, mineCount - 72) && game.revealed.contains(40), "密集棋盘尽量保护首击邻格")
+    expect(game.mines.count == mineCount && game.structurallyValid, "密集棋盘保持总雷数")
+}
 var won = Game(configuration: Configuration(columns: 9, rows: 9, mines: 1))
 _ = won.reveal(0)
 for cell in 0..<81 where !won.mines.contains(cell) { _ = won.reveal(cell) }
