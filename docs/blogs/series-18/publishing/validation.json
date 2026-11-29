@@ -6,7 +6,7 @@
   "inlineImages": 36,
   "codeBlocks": 54,
   "verifiedBaselineFiles": 72,
-  "onlyBodyChanges": "none; all article and image bytes unchanged",
+  "onlyBodyChanges": "18 articles editorially revised; all code blocks and link targets preserved; all image bytes unchanged",
   "readyCount": 18,
   "remoteVerified": false,
   "items": [
@@ -97,7 +97,7 @@
       "article": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
       "config": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.publish.json",
       "title": "Swift macOS 开发实战·扫雷篇 03｜扫雷首击安全怎么实现：从避开一格到保护邻域",
-      "descriptionChars": 101,
+      "descriptionChars": 104,
       "titleChars": 45,
       "tags": [
         "Swift",

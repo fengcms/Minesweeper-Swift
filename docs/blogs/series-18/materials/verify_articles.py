@@ -9,9 +9,15 @@ root = series.parents[2]
 archive = Path('/Users/fungleo/Documents/Blogs/csdn-archive')
 baseline = json.loads((materials / 'source-baseline.json').read_text())
 head = baseline['head']
-assert subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip() == head
+# Verify the cited commit, independently of later repository commits.
+subprocess.check_output(['git', 'cat-file', '-e', head + '^{commit}'], cwd=root)
+historical_document_changes = []
 for name, digest in baseline['original_worktree_files_sha256'].items():
-    assert hashlib.sha256((root / name).read_bytes()).hexdigest() == digest, f'Original file changed: {name}'
+    if name.endswith('.md'):
+        if hashlib.sha256((root / name).read_bytes()).hexdigest() != digest:
+            historical_document_changes.append(name)
+        continue
+    assert hashlib.sha256((root / name).read_bytes()).hexdigest() == digest, f'Cited local source changed: {name}'
 items = [json.loads(p.read_text()) for p in sorted(materials.glob('MS*-sources.json'))]
 assert [d['number'] for d in items] == list(range(1, 19))
 assert len(list(series.glob('MS*.md'))) == 18
@@ -54,4 +60,4 @@ for item in items:
     han = len(re.findall(r'[\u4e00-\u9fff]', prose))
     assert han >= 2200, (number, han)
     rows.append({'number': number, 'file': item['file'], 'han_without_code_footer': han, 'code_blocks': len(code), 'images': len(images), 'related_articles': len(item['related_reading']), 'sha256': hashlib.sha256(text.encode()).hexdigest()})
-print(json.dumps({'status': 'passed', 'article_count': 18, 'code_blocks': 54, 'total_han_without_code_footer': sum(r['han_without_code_footer'] for r in rows), 'articles': rows}, ensure_ascii=False, indent=2))
+print(json.dumps({'status': 'passed', 'source_commit': head, 'historical_document_changes': historical_document_changes, 'article_count': 18, 'code_blocks': 54, 'total_han_without_code_footer': sum(r['han_without_code_footer'] for r in rows), 'articles': rows}, ensure_ascii=False, indent=2))

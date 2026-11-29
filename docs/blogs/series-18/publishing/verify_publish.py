@@ -22,8 +22,15 @@ def verify():
     assert len(list(ROOT.glob('MS[0-9][0-9]-*.md')))==18
     baseline=json.loads((ROOT/'publishing/content-baseline.json').read_text())
     assert len(baseline)==72
+    editorial=json.loads((ROOT/'publishing/editorial-review.json').read_text())
+    assert editorial['status']=='complete'
+    reviewed={x['article']:x for x in editorial['items']}
+    assert set(reviewed)=={name for name in baseline if name.endswith('.md')}
     for name,sha in baseline.items():
-        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==sha,f'Content changed: {name}'
+        if name in reviewed:
+            assert reviewed[name]['originalSha256']==sha
+            sha=reviewed[name]['finalSha256']
+        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==sha,f'Content changed after review: {name}'
     result=[]
     required={'schemaVersion','id','platform','title','description','tags','categoryNames','articleType','cover','ready'}
     for n,p in enumerate(configs,1):
@@ -47,7 +54,7 @@ def verify():
         fences=re.findall(r'^```([^\n]*)$',s,re.M);assert len(fences)%2==0
         code_count=sum(bool(x) and x!='text' for x in fences);assert code_count==3
         assert s.count('本文由 FungLeo 主导，Deepseek 优化校阅')==1
-        assert '点赞' in s and '关注' in s
+        assert '点赞' in s.split('各位看官')[-1] and '关注' in s.split('各位看官')[-1]
         assert not re.search(r'/Users/|TODO|待补充|图片占位',s)
         reading=s.split('## 延伸阅读',1)[1]
         assert all(int(x)<n for x in re.findall(r'第 (\d+) 篇',reading))
@@ -64,5 +71,5 @@ def verify():
         c=json.loads(config.read_text())
         assert c['description'] in preview and '、'.join(c['tags']) in preview
     assert sum(x['codeBlocks'] for x in result)==54
-    return dict(scope='local-only',articles=18,configs=18,covers=18,inlineImages=36,codeBlocks=54,verifiedBaselineFiles=len(baseline),onlyBodyChanges='none; all article and image bytes unchanged',readyCount=18,remoteVerified=False,items=result)
+    return dict(scope='local-only',articles=18,configs=18,covers=18,inlineImages=36,codeBlocks=54,verifiedBaselineFiles=len(baseline),onlyBodyChanges='18 articles editorially revised; all code blocks and link targets preserved; all image bytes unchanged',readyCount=18,remoteVerified=False,items=result)
 if __name__=='__main__':print(json.dumps(verify(),ensure_ascii=False,indent=2))

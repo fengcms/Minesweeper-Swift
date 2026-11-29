@@ -1,170 +1,174 @@
 {
   "status": "passed",
+  "source_commit": "9dcffc85c0b1a853962a67710f5e4410879507cd",
+  "historical_document_changes": [
+    "README.md"
+  ],
   "article_count": 18,
   "code_blocks": 54,
-  "total_han_without_code_footer": 44050,
+  "total_han_without_code_footer": 42712,
   "articles": [
     {
       "number": 1,
       "file": "MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.md",
-      "han_without_code_footer": 2580,
-      "code_blocks": 3,
-      "images": 3,
-      "related_articles": 1,
-      "sha256": "ab4d8514f2eff26b896e95a22d068b74809197c834a6f6869d891806d4d759f5"
-    },
-    {
-      "number": 2,
-      "file": "MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
-      "han_without_code_footer": 2456,
-      "code_blocks": 3,
-      "images": 3,
-      "related_articles": 1,
-      "sha256": "3f0459cd2e5bc5eae71b694ac05a7d8d621bbf4221f360e0709b3cd11a868085"
-    },
-    {
-      "number": 3,
-      "file": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
-      "han_without_code_footer": 2448,
-      "code_blocks": 3,
-      "images": 3,
-      "related_articles": 1,
-      "sha256": "515ffe6b0d87f8efbbd64b1b414efcf2651def82460f0429fc8a42c787b77026"
-    },
-    {
-      "number": 4,
-      "file": "MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
-      "han_without_code_footer": 2447,
-      "code_blocks": 3,
-      "images": 3,
-      "related_articles": 1,
-      "sha256": "e0c875e78fdbbdcca72dde96daac14b30e673e90243c6cbc1a0d5314023c84d8"
-    },
-    {
-      "number": 5,
-      "file": "MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
-      "han_without_code_footer": 2424,
-      "code_blocks": 3,
-      "images": 3,
-      "related_articles": 1,
-      "sha256": "53acc8942bd94cb2fd38734d2166d4214813648b7729a368bc1dea696839fe8b"
-    },
-    {
-      "number": 6,
-      "file": "MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
-      "han_without_code_footer": 2446,
-      "code_blocks": 3,
-      "images": 3,
-      "related_articles": 1,
-      "sha256": "765c0345066c41251247902b262d52f9dcead03fb6d3f3a409e942d1c5c95029"
-    },
-    {
-      "number": 7,
-      "file": "MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
       "han_without_code_footer": 2454,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "1c7037ff8d30abb5cbd4720cc2834dd4e333ee716c33c5ac926780c4dd91b15b"
+      "sha256": "8d0fa3a51272c434c8ce935f7fe42e8742f48d0980ea7b6844ddf22ba99757f4"
+    },
+    {
+      "number": 2,
+      "file": "MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
+      "han_without_code_footer": 2391,
+      "code_blocks": 3,
+      "images": 3,
+      "related_articles": 1,
+      "sha256": "9385d8d4366bdbcc7da8ea4d7119a458f5c28bd3f72274d9b4284db2ed66c3a9"
+    },
+    {
+      "number": 3,
+      "file": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
+      "han_without_code_footer": 2413,
+      "code_blocks": 3,
+      "images": 3,
+      "related_articles": 1,
+      "sha256": "f1ace2a83a3d53ee48d732e4a73359d151ead855cc67539c003dcad1d8b7e9f3"
+    },
+    {
+      "number": 4,
+      "file": "MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
+      "han_without_code_footer": 2373,
+      "code_blocks": 3,
+      "images": 3,
+      "related_articles": 1,
+      "sha256": "2532ac498779c103d3e34605792abdb7749fde5f2244fd17f2a67a17742cc59d"
+    },
+    {
+      "number": 5,
+      "file": "MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
+      "han_without_code_footer": 2374,
+      "code_blocks": 3,
+      "images": 3,
+      "related_articles": 1,
+      "sha256": "7e9dcce5a6f9c17964d15bc9e246425d4fdaf5ca35662c0e983f3347824fefb3"
+    },
+    {
+      "number": 6,
+      "file": "MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
+      "han_without_code_footer": 2395,
+      "code_blocks": 3,
+      "images": 3,
+      "related_articles": 1,
+      "sha256": "dfda23e2027500fc453a4cda05a8a12b063c880262f1508a4a65f51cdffa95a2"
+    },
+    {
+      "number": 7,
+      "file": "MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
+      "han_without_code_footer": 2383,
+      "code_blocks": 3,
+      "images": 3,
+      "related_articles": 1,
+      "sha256": "9493d7e5488bdaced9b4145a9a311a72d176f505fe2600710de9e6f35d0d73a6"
     },
     {
       "number": 8,
       "file": "MS08-Swift 后台计算-取消任务后怎样隔离过期结果.md",
-      "han_without_code_footer": 2401,
+      "han_without_code_footer": 2327,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "44dc10a3aad84913dc60a64b0f343f4c5828da5ac39af87a12d2f733b51347d7"
+      "sha256": "fe8c345722ff2ebcdd71e389df2acedcc95fe474c326d578f5a8cb71ce59cb00"
     },
     {
       "number": 9,
       "file": "MS09-加载提示不该闪烁-把忙碌、提示和动画分开.md",
-      "han_without_code_footer": 2388,
+      "han_without_code_footer": 2248,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "c8232cd7cc52e6e5c92127e6d94455adf97358a3e65ff63d1c45880b034fa6d0"
+      "sha256": "45af5b89b8170d0744af11b859e262871887af324a94d52ddbd7a5d672551567"
     },
     {
       "number": 10,
       "file": "MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.md",
-      "han_without_code_footer": 2416,
+      "han_without_code_footer": 2337,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "a3a3c9735b37fbaa9592f87347e62373ef8a41bd770bcad6a34bf1227adbfa66"
+      "sha256": "96f937d4174f17171a6e9cc66acdc695767960bb1505394ae7bf5ffc9e2a43dd"
     },
     {
       "number": 11,
       "file": "MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.md",
-      "han_without_code_footer": 2372,
+      "han_without_code_footer": 2326,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "5c86e37a456f966feb521ebff9895cf5f9ea5e026f3487b57bffb9be34f43734"
+      "sha256": "74a7d070bc92202c4f4e8c4e7a8b6c12e3d0bf81554292002b770e9253cd31fa"
     },
     {
       "number": 12,
       "file": "MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.md",
-      "han_without_code_footer": 2406,
+      "han_without_code_footer": 2337,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "faf90c6a3367e8248fa0e5403190adfe91f8f411885ac77dbab62900609b49be"
+      "sha256": "0ee1458646b12f943e84e58c2724a8b804ae817efa2af4def0fcb9295f76cca5"
     },
     {
       "number": 13,
       "file": "MS13-Swift Codable 存档恢复-状态校验与失败边界.md",
-      "han_without_code_footer": 2474,
+      "han_without_code_footer": 2421,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "2ccb973634f69a6599c012117911601e4ad152e7458d9c3dcd6bc29a5ae94d10"
+      "sha256": "53c6d9e6f31c3328d065b603fa0334b9ec1416d14d07108f7838236d2c1ecf8f"
     },
     {
       "number": 14,
       "file": "MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.md",
-      "han_without_code_footer": 2470,
+      "han_without_code_footer": 2394,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "d8db03b1d98536bd7e2deaf9a6c53ae2ac21017c104cf45efd3aeef6718933f6"
+      "sha256": "4e322738c03550b3c5596b5102a8905b6c152375ab8070ff3fb74937eddc56a5"
     },
     {
       "number": 15,
       "file": "MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.md",
-      "han_without_code_footer": 2469,
+      "han_without_code_footer": 2393,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "b1cc144e09a44e684b4de76b3038072d98c19ccb7f21cf6d0649e1527eb9d896"
+      "sha256": "c64833d5b188179d8a32d8c05c8d78564c5b47b502d4e92156a455e1b4c360cb"
     },
     {
       "number": 16,
       "file": "MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.md",
-      "han_without_code_footer": 2443,
+      "han_without_code_footer": 2345,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "0f2afac25a1cebe2ad7876a17d13318914f3a397e546b2ff474f1225308aadda"
+      "sha256": "3344f3b1f7ffbf2d5d4e3ef1022bab4a93c0f39bd116f2d0bd8f1ca76691b896"
     },
     {
       "number": 17,
       "file": "MS17-Swift 游戏测试-用穷举对照证明求解器没有漏解.md",
-      "han_without_code_footer": 2396,
+      "han_without_code_footer": 2298,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 2,
-      "sha256": "ea83009ef301fe75df57cba4fc361bb3a9ab166b63f97a90e89d92cba798b39b"
+      "sha256": "6dc97467418213e8c24f6fdd71e1cae1f8abfae9cd4bc923a282531d30368cd7"
     },
     {
       "number": 18,
       "file": "MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
-      "han_without_code_footer": 2560,
+      "han_without_code_footer": 2503,
       "code_blocks": 3,
       "images": 3,
       "related_articles": 1,
-      "sha256": "cac93a2f1ad1364c7fc0a6e8b897e62b749f04d3ef5ef2de679d49f58663ae39"
+      "sha256": "f99714d33fb4f6b962c09a462808c8f6a158a093ce965ee127ad20581f59a016"
     }
   ]
 }
