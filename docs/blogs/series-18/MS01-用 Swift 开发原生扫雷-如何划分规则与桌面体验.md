@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验
+# Swift macOS 游戏开发实战｜扫雷 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验
 
 ![扫雷篇 01 · 规则与桌面体验](images/MS01-cover.png)
 

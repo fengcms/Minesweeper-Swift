@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS05",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全",
+  "title": "Swift macOS 游戏开发实战｜扫雷 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全",
   "description": "把扫雷未知格写成零一变量，将已揭数字、地雷总数和本次点击组织成约束。通过四变量手算案例对应 Swift Equation 模型，区分可能安全与必然安全，说明容易模式调整布局的依据，以及求解返回值能够支持的结论。",
   "tags": [
     "Swift",

@@ -26,7 +26,7 @@ for item in items:
     number = item['number']
     article = series / item['file']
     text = article.read_text()
-    assert text.startswith(f'# Swift macOS 开发实战·扫雷篇 {number:02d}｜')
+    assert text.startswith(f'# Swift macOS 游戏开发实战｜扫雷 {number:02d}｜')
     code = re.findall(r'```\w+\n(.*?)\n```', text, re.S)
     assert len(code) == len(item['snippets']) == 3, article.name
     for actual, source in zip(code, item['snippets']):

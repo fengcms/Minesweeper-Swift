@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 02｜Swift 扫雷状态建模：格子、邻域与空白展开
+# Swift macOS 游戏开发实战｜扫雷 02｜Swift 扫雷状态建模：格子、邻域与空白展开
 
 ![扫雷篇 02 · 棋盘状态建模](images/MS02-cover.png)
 

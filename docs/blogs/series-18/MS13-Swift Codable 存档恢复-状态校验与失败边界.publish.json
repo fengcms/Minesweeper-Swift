@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS13",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 13｜Swift Codable 存档恢复：状态校验与失败边界",
+  "title": "Swift macOS 游戏开发实战｜扫雷 13｜Swift Codable 存档恢复：状态校验与失败边界",
   "description": "沿 Swift Codable 存档的保存与恢复流程，分析 JSON 解码、棋盘状态校验和偏好容错各自解决的问题。说明原子写入的适用范围，并指出当前坏档复制失败后仍可能继续覆盖的缺口，避免把解码成功或尝试备份误当成恢复安全。",
   "tags": [
     "Swift",

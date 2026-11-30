@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS14",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 14｜macOS 全屏中的设置面板：从独立窗口到附属面板",
+  "title": "Swift macOS 游戏开发实战｜扫雷 14｜macOS 全屏中的设置面板：从独立窗口到附属面板",
   "description": "结合 macOS 扫雷设置从独立窗口改为附属 sheet 的过程，说明全屏场景中的窗口归属与显示状态。分析设置打开、关闭时的暂停、音乐和保存处理，并区分默认配置、新局确认与五页设置组织，形成可逐项核对的交互流程。",
   "tags": [
     "Swift",

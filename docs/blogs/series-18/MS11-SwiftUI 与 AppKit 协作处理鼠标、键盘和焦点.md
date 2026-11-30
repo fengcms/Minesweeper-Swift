@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点
+# Swift macOS 游戏开发实战｜扫雷 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点
 
 ![扫雷篇 11 · 鼠标键盘与焦点](images/MS11-cover.png)
 

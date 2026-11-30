@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 18｜从 Swift 项目到 DMG：资源、签名与交付复盘
+# Swift macOS 游戏开发实战｜扫雷 18｜从 Swift 项目到 DMG：资源、签名与交付复盘
 
 ![扫雷篇 18 · 资源打包与 DMG](images/MS18-cover.png)
 

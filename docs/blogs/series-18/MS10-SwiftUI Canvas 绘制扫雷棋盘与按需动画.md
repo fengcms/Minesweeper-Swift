@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画
+# Swift macOS 游戏开发实战｜扫雷 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画
 
 ![扫雷篇 10 · Canvas 棋盘绘制](images/MS10-cover.png)
 

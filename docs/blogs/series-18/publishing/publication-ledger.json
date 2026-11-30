@@ -7,7 +7,7 @@
   "items": [
     {
       "id": "MS01",
-      "title": "Swift macOS 开发实战·扫雷篇 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验",
+      "title": "Swift macOS 游戏开发实战｜扫雷 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验",
       "article": "../MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.md",
       "config": "../MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.publish.json",
       "status": "unverified",
@@ -17,7 +17,7 @@
     },
     {
       "id": "MS02",
-      "title": "Swift macOS 开发实战·扫雷篇 02｜Swift 扫雷状态建模：格子、邻域与空白展开",
+      "title": "Swift macOS 游戏开发实战｜扫雷 02｜Swift 扫雷状态建模：格子、邻域与空白展开",
       "article": "../MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
       "config": "../MS02-Swift 扫雷状态建模-格子、邻域与空白展开.publish.json",
       "status": "unverified",
@@ -27,7 +27,7 @@
     },
     {
       "id": "MS03",
-      "title": "Swift macOS 开发实战·扫雷篇 03｜扫雷首击安全怎么实现：从避开一格到保护邻域",
+      "title": "Swift macOS 游戏开发实战｜扫雷 03｜扫雷首击安全怎么实现：从避开一格到保护邻域",
       "article": "../MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
       "config": "../MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.publish.json",
       "status": "unverified",
@@ -37,7 +37,7 @@
     },
     {
       "id": "MS04",
-      "title": "Swift macOS 开发实战·扫雷篇 04｜扫雷插旗与双击展开：数量正确为什么仍会触雷",
+      "title": "Swift macOS 游戏开发实战｜扫雷 04｜扫雷插旗与双击展开：数量正确为什么仍会触雷",
       "article": "../MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
       "config": "../MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.publish.json",
       "status": "unverified",
@@ -47,7 +47,7 @@
     },
     {
       "id": "MS05",
-      "title": "Swift macOS 开发实战·扫雷篇 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全",
+      "title": "Swift macOS 游戏开发实战｜扫雷 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全",
       "article": "../MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
       "config": "../MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.publish.json",
       "status": "unverified",
@@ -57,7 +57,7 @@
     },
     {
       "id": "MS06",
-      "title": "Swift macOS 开发实战·扫雷篇 06｜Swift 回溯求解器：约束传播、分支与剪枝",
+      "title": "Swift macOS 游戏开发实战｜扫雷 06｜Swift 回溯求解器：约束传播、分支与剪枝",
       "article": "../MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
       "config": "../MS06-Swift 回溯求解器-约束传播、分支与剪枝.publish.json",
       "status": "unverified",
@@ -67,7 +67,7 @@
     },
     {
       "id": "MS07",
-      "title": "Swift macOS 开发实战·扫雷篇 07｜动态布雷为何集中在顶部：局部换雷与搜索偏向",
+      "title": "Swift macOS 游戏开发实战｜扫雷 07｜动态布雷为何集中在顶部：局部换雷与搜索偏向",
       "article": "../MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
       "config": "../MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.publish.json",
       "status": "unverified",
@@ -77,7 +77,7 @@
     },
     {
       "id": "MS08",
-      "title": "Swift macOS 开发实战·扫雷篇 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+      "title": "Swift macOS 游戏开发实战｜扫雷 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
       "article": "../MS08-Swift 后台计算-取消任务后怎样隔离过期结果.md",
       "config": "../MS08-Swift 后台计算-取消任务后怎样隔离过期结果.publish.json",
       "status": "unverified",
@@ -87,7 +87,7 @@
     },
     {
       "id": "MS09",
-      "title": "Swift macOS 开发实战·扫雷篇 09｜加载提示不该闪烁：把忙碌、提示和动画分开",
+      "title": "Swift macOS 游戏开发实战｜扫雷 09｜加载提示不该闪烁：把忙碌、提示和动画分开",
       "article": "../MS09-加载提示不该闪烁-把忙碌、提示和动画分开.md",
       "config": "../MS09-加载提示不该闪烁-把忙碌、提示和动画分开.publish.json",
       "status": "unverified",
@@ -97,7 +97,7 @@
     },
     {
       "id": "MS10",
-      "title": "Swift macOS 开发实战·扫雷篇 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
+      "title": "Swift macOS 游戏开发实战｜扫雷 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
       "article": "../MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.md",
       "config": "../MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.publish.json",
       "status": "unverified",
@@ -107,7 +107,7 @@
     },
     {
       "id": "MS11",
-      "title": "Swift macOS 开发实战·扫雷篇 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
+      "title": "Swift macOS 游戏开发实战｜扫雷 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
       "article": "../MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.md",
       "config": "../MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.publish.json",
       "status": "unverified",
@@ -117,7 +117,7 @@
     },
     {
       "id": "MS12",
-      "title": "Swift macOS 开发实战·扫雷篇 12｜扫雷计时与成绩：有效时长、放弃与纪录去重",
+      "title": "Swift macOS 游戏开发实战｜扫雷 12｜扫雷计时与成绩：有效时长、放弃与纪录去重",
       "article": "../MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.md",
       "config": "../MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.publish.json",
       "status": "unverified",
@@ -127,7 +127,7 @@
     },
     {
       "id": "MS13",
-      "title": "Swift macOS 开发实战·扫雷篇 13｜Swift Codable 存档恢复：状态校验与失败边界",
+      "title": "Swift macOS 游戏开发实战｜扫雷 13｜Swift Codable 存档恢复：状态校验与失败边界",
       "article": "../MS13-Swift Codable 存档恢复-状态校验与失败边界.md",
       "config": "../MS13-Swift Codable 存档恢复-状态校验与失败边界.publish.json",
       "status": "unverified",
@@ -137,7 +137,7 @@
     },
     {
       "id": "MS14",
-      "title": "Swift macOS 开发实战·扫雷篇 14｜macOS 全屏中的设置面板：从独立窗口到附属面板",
+      "title": "Swift macOS 游戏开发实战｜扫雷 14｜macOS 全屏中的设置面板：从独立窗口到附属面板",
       "article": "../MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.md",
       "config": "../MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.publish.json",
       "status": "unverified",
@@ -147,7 +147,7 @@
     },
     {
       "id": "MS15",
-      "title": "Swift macOS 开发实战·扫雷篇 15｜Swift 语义配色系统：亮暗隔离与局部容错解码",
+      "title": "Swift macOS 游戏开发实战｜扫雷 15｜Swift 语义配色系统：亮暗隔离与局部容错解码",
       "article": "../MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.md",
       "config": "../MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.publish.json",
       "status": "unverified",
@@ -157,7 +157,7 @@
     },
     {
       "id": "MS16",
-      "title": "Swift macOS 开发实战·扫雷篇 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
+      "title": "Swift macOS 游戏开发实战｜扫雷 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
       "article": "../MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.md",
       "config": "../MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.publish.json",
       "status": "unverified",
@@ -167,7 +167,7 @@
     },
     {
       "id": "MS17",
-      "title": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用小规模穷举对照验证求解器",
+      "title": "Swift macOS 游戏开发实战｜扫雷 17｜Swift 游戏测试：用小规模穷举对照验证求解器",
       "article": "../MS17-Swift 游戏测试-用小规模穷举对照验证求解器.md",
       "config": "../MS17-Swift 游戏测试-用小规模穷举对照验证求解器.publish.json",
       "status": "unverified",
@@ -177,7 +177,7 @@
     },
     {
       "id": "MS18",
-      "title": "Swift macOS 开发实战·扫雷篇 18｜从 Swift 项目到 DMG：资源、签名与交付复盘",
+      "title": "Swift macOS 游戏开发实战｜扫雷 18｜从 Swift 项目到 DMG：资源、签名与交付复盘",
       "article": "../MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
       "config": "../MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.publish.json",
       "status": "unverified",

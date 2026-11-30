@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存
+# Swift macOS 游戏开发实战｜扫雷 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存
 
 ![扫雷篇 16 · 内嵌选色器](images/MS16-cover.png)
 

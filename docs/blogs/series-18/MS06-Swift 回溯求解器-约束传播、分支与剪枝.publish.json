@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS06",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 06｜Swift 回溯求解器：约束传播、分支与剪枝",
+  "title": "Swift macOS 游戏开发实战｜扫雷 06｜Swift 回溯求解器：约束传播、分支与剪枝",
   "description": "结合 Swift 扫雷求解器，推导剩余雷数与未知格数量的四种传播结果，再用搜索树说明分支、回退和矛盾剪枝。分析边界变量优先、自由区域补齐与随机顺序的作用，明确寻找可行布局与均匀采样、概率计算之间的区别。",
   "tags": [
     "Swift",

@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 14｜macOS 全屏中的设置面板：从独立窗口到附属面板
+# Swift macOS 游戏开发实战｜扫雷 14｜macOS 全屏中的设置面板：从独立窗口到附属面板
 
 ![扫雷篇 14 · 全屏设置面板](images/MS14-cover.png)
 

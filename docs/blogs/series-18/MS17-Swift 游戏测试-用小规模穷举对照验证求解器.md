@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用小规模穷举对照验证求解器
+# Swift macOS 游戏开发实战｜扫雷 17｜Swift 游戏测试：用小规模穷举对照验证求解器
 
 ![扫雷篇 17 · 穷举对照测试](images/MS17-cover.png)
 

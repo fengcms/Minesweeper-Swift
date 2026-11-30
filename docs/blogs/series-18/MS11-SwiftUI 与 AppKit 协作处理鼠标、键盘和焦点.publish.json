@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS11",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
+  "title": "Swift macOS 游戏开发实战｜扫雷 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
   "description": "结合 SwiftUI 与 AppKit 的混合实现，梳理扫雷鼠标坐标转换、双击和右键处理，以及方向键、空格与插旗命令。说明透明输入层如何与 Canvas 对齐，让不同输入汇合到同一会话，并明确焦点、暂停和辅助功能的完成范围。",
   "tags": [
     "Swift",

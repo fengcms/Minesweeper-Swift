@@ -24,8 +24,21 @@ def verify():
     baseline=json.loads((ROOT/'publishing/release-content-baseline.json').read_text())
     assert len(baseline)==72
     assert {x for x in baseline if x.endswith('.md')}=={p.name for p in ROOT.glob('MS*.md')}
+    title_changes=json.loads((ROOT/'publishing/title-changes.json').read_text())['changes']
+    titles={x['article']:x for x in title_changes}
+    assert len(titles)==18
     for name,sha in baseline.items():
-        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==sha,f'Content changed after release review: {name}'
+        data=(ROOT/name).read_bytes()
+        if name in titles:
+            change=titles[name]
+            assert hashlib.sha256(data).hexdigest()==change['afterSha256']
+            text=data.decode()
+            assert text.startswith('# '+change['to']+'\n')
+            data=text.replace(change['to'],change['from'],1).encode()
+            assert hashlib.sha256(data).hexdigest()==change['beforeSha256']==sha
+        else:
+            assert hashlib.sha256(data).hexdigest()==sha,f'Content changed after release review: {name}'
+    ledger=json.loads((ROOT/'publishing/publication-ledger.json').read_text())
     result=[]
     required={'schemaVersion','id','platform','title','description','tags','categoryNames','articleType','cover','ready'}
     for n,p in enumerate(configs,1):
@@ -33,6 +46,8 @@ def verify():
         assert set(c)==required,(p,'schema keys')
         assert c['schemaVersion']==2 and c['id']==f'MS{n:02}' and c['platform']=='csdn'
         assert c['title']==s.splitlines()[0][2:] and len(c['title'])<=100
+        assert c['title'].startswith(f'Swift macOS 游戏开发实战｜扫雷 {n:02}｜')
+        assert next(x for x in ledger['items'] if x['id']==c['id'])['title']==c['title']
         assert 60<=len(c['description'])<=180 and '\n' not in c['description']
         assert len(c['tags'])==5 and len(set(c['tags']))==len(c['tags'])
         assert all(isinstance(t,str) and t.strip()==t and t for t in c['tags'])
@@ -66,5 +81,5 @@ def verify():
         c=json.loads(config.read_text())
         assert c['description'] in preview and '、'.join(c['tags']) in preview
     assert sum(x['codeBlocks'] for x in result)==54
-    return dict(scope='local-only',articles=18,configs=18,covers=18,inlineImages=36,codeBlocks=54,verifiedBaselineFiles=len(baseline),onlyBodyChanges='MS03 committed-source links and diagram label updated; MS17 title narrowed and paths renamed; executable snippets unchanged',readyCount=18,remoteVerified=False,items=result)
+    return dict(scope='local-only',articles=18,configs=18,covers=18,inlineImages=36,codeBlocks=54,verifiedBaselineFiles=len(baseline),onlyBodyChanges='18 title prefixes unified with reversible audit; body below H1 and all image bytes unchanged since release review',readyCount=18,remoteVerified=False,items=result)
 if __name__=='__main__':print(json.dumps(verify(),ensure_ascii=False,indent=2))

@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 15｜Swift 语义配色系统：亮暗隔离与局部容错解码
+# Swift macOS 游戏开发实战｜扫雷 15｜Swift 语义配色系统：亮暗隔离与局部容错解码
 
 ![扫雷篇 15 · 亮暗语义配色](images/MS15-cover.png)
 

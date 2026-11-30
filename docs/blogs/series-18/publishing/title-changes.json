@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-30",
+  "scope": "local-only",
+  "changes": [
+    {
+      "article": "MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.md",
+      "from": "Swift macOS 开发实战·扫雷篇 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验",
+      "to": "Swift macOS 游戏开发实战｜扫雷 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验",
+      "beforeSha256": "8d0fa3a51272c434c8ce935f7fe42e8742f48d0980ea7b6844ddf22ba99757f4",
+      "afterSha256": "b578cef8c092fc94e7920ad6ac6e37a256c1df51cc36a60682ea846af62800e5"
+    },
+    {
+      "article": "MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
+      "from": "Swift macOS 开发实战·扫雷篇 02｜Swift 扫雷状态建模：格子、邻域与空白展开",
+      "to": "Swift macOS 游戏开发实战｜扫雷 02｜Swift 扫雷状态建模：格子、邻域与空白展开",
+      "beforeSha256": "9385d8d4366bdbcc7da8ea4d7119a458f5c28bd3f72274d9b4284db2ed66c3a9",
+      "afterSha256": "e38077868e01b315415e4fae3eaf5856206d4d4644dfb4352fdb220662d7d8cb"
+    },
+    {
+      "article": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
+      "from": "Swift macOS 开发实战·扫雷篇 03｜扫雷首击安全怎么实现：从避开一格到保护邻域",
+      "to": "Swift macOS 游戏开发实战｜扫雷 03｜扫雷首击安全怎么实现：从避开一格到保护邻域",
+      "beforeSha256": "39ee6c585e8c06f90e2759e5c0b8497022c34c68a0fe9b196160dbe0a1f203ca",
+      "afterSha256": "1172d9022b4c4a4e423dc0c5362df78e91b71ae731233cfa9f2b705644a97b61"
+    },
+    {
+      "article": "MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
+      "from": "Swift macOS 开发实战·扫雷篇 04｜扫雷插旗与双击展开：数量正确为什么仍会触雷",
+      "to": "Swift macOS 游戏开发实战｜扫雷 04｜扫雷插旗与双击展开：数量正确为什么仍会触雷",
+      "beforeSha256": "2532ac498779c103d3e34605792abdb7749fde5f2244fd17f2a67a17742cc59d",
+      "afterSha256": "098fbc008d2ea9c5ad168f16cf3a75a00457bba9504ab26b3f1921b3ce01d7ff"
+    },
+    {
+      "article": "MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
+      "from": "Swift macOS 开发实战·扫雷篇 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全",
+      "to": "Swift macOS 游戏开发实战｜扫雷 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全",
+      "beforeSha256": "7e9dcce5a6f9c17964d15bc9e246425d4fdaf5ca35662c0e983f3347824fefb3",
+      "afterSha256": "410bb3ac9c3c30d756e83a363117e9a4a3d1cbf68099566d32cf50f2133e2e23"
+    },
+    {
+      "article": "MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
+      "from": "Swift macOS 开发实战·扫雷篇 06｜Swift 回溯求解器：约束传播、分支与剪枝",
+      "to": "Swift macOS 游戏开发实战｜扫雷 06｜Swift 回溯求解器：约束传播、分支与剪枝",
+      "beforeSha256": "dfda23e2027500fc453a4cda05a8a12b063c880262f1508a4a65f51cdffa95a2",
+      "afterSha256": "f2d5c2facda7bb0298183e6ffd54889318718eb0f83f5cfc92ca6e1cf889370b"
+    },
+    {
+      "article": "MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
+      "from": "Swift macOS 开发实战·扫雷篇 07｜动态布雷为何集中在顶部：局部换雷与搜索偏向",
+      "to": "Swift macOS 游戏开发实战｜扫雷 07｜动态布雷为何集中在顶部：局部换雷与搜索偏向",
+      "beforeSha256": "9493d7e5488bdaced9b4145a9a311a72d176f505fe2600710de9e6f35d0d73a6",
+      "afterSha256": "cbc3d917cb27fa23782424d84e4d362d371a4a678e0be613911c01809e4ee124"
+    },
+    {
+      "article": "MS08-Swift 后台计算-取消任务后怎样隔离过期结果.md",
+      "from": "Swift macOS 开发实战·扫雷篇 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+      "to": "Swift macOS 游戏开发实战｜扫雷 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+      "beforeSha256": "fe8c345722ff2ebcdd71e389df2acedcc95fe474c326d578f5a8cb71ce59cb00",
+      "afterSha256": "af8981cd3296c547585d8c714420957b700cb4b0c2b2a35f6f2437381d2ca6da"
+    },
+    {
+      "article": "MS09-加载提示不该闪烁-把忙碌、提示和动画分开.md",
+      "from": "Swift macOS 开发实战·扫雷篇 09｜加载提示不该闪烁：把忙碌、提示和动画分开",
+      "to": "Swift macOS 游戏开发实战｜扫雷 09｜加载提示不该闪烁：把忙碌、提示和动画分开",
+      "beforeSha256": "45af5b89b8170d0744af11b859e262871887af324a94d52ddbd7a5d672551567",
+      "afterSha256": "ef8501560e2422d5747a5c295b7c006c848047a5cd03d6cac8aff4a2a163c5d1"
+    },
+    {
+      "article": "MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.md",
+      "from": "Swift macOS 开发实战·扫雷篇 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
+      "to": "Swift macOS 游戏开发实战｜扫雷 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
+      "beforeSha256": "96f937d4174f17171a6e9cc66acdc695767960bb1505394ae7bf5ffc9e2a43dd",
+      "afterSha256": "6639be2c0ad38421aaaf2c7be76acea762452ccf4587548ef80863d08ea6c7b1"
+    },
+    {
+      "article": "MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.md",
+      "from": "Swift macOS 开发实战·扫雷篇 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
+      "to": "Swift macOS 游戏开发实战｜扫雷 11｜SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点",
+      "beforeSha256": "74a7d070bc92202c4f4e8c4e7a8b6c12e3d0bf81554292002b770e9253cd31fa",
+      "afterSha256": "396b3fb8d259080d057d1b83570f52e9c8d8ca8fdfae077eb203b56ff2e6cc86"
+    },
+    {
+      "article": "MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.md",
+      "from": "Swift macOS 开发实战·扫雷篇 12｜扫雷计时与成绩：有效时长、放弃与纪录去重",
+      "to": "Swift macOS 游戏开发实战｜扫雷 12｜扫雷计时与成绩：有效时长、放弃与纪录去重",
+      "beforeSha256": "0ee1458646b12f943e84e58c2724a8b804ae817efa2af4def0fcb9295f76cca5",
+      "afterSha256": "fcac665bbfa5e1eeb1120b36a49e108226a19e03de7f86086f12eecc379e4a04"
+    },
+    {
+      "article": "MS13-Swift Codable 存档恢复-状态校验与失败边界.md",
+      "from": "Swift macOS 开发实战·扫雷篇 13｜Swift Codable 存档恢复：状态校验与失败边界",
+      "to": "Swift macOS 游戏开发实战｜扫雷 13｜Swift Codable 存档恢复：状态校验与失败边界",
+      "beforeSha256": "53c6d9e6f31c3328d065b603fa0334b9ec1416d14d07108f7838236d2c1ecf8f",
+      "afterSha256": "e5cab2f3c96726abea3c15faf042f3e98f7580cd210a8ffce891a1c934ef99e1"
+    },
+    {
+      "article": "MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.md",
+      "from": "Swift macOS 开发实战·扫雷篇 14｜macOS 全屏中的设置面板：从独立窗口到附属面板",
+      "to": "Swift macOS 游戏开发实战｜扫雷 14｜macOS 全屏中的设置面板：从独立窗口到附属面板",
+      "beforeSha256": "4e322738c03550b3c5596b5102a8905b6c152375ab8070ff3fb74937eddc56a5",
+      "afterSha256": "66e64b19f3685673b90984dbd801f9a65e991edbf5c77a1658967083d994b99a"
+    },
+    {
+      "article": "MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.md",
+      "from": "Swift macOS 开发实战·扫雷篇 15｜Swift 语义配色系统：亮暗隔离与局部容错解码",
+      "to": "Swift macOS 游戏开发实战｜扫雷 15｜Swift 语义配色系统：亮暗隔离与局部容错解码",
+      "beforeSha256": "c64833d5b188179d8a32d8c05c8d78564c5b47b502d4e92156a455e1b4c360cb",
+      "afterSha256": "16454030b5adcfdd323b122ab660a53f60a7820ec5893bca9e579bb30a739104"
+    },
+    {
+      "article": "MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.md",
+      "from": "Swift macOS 开发实战·扫雷篇 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
+      "to": "Swift macOS 游戏开发实战｜扫雷 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
+      "beforeSha256": "3344f3b1f7ffbf2d5d4e3ef1022bab4a93c0f39bd116f2d0bd8f1ca76691b896",
+      "afterSha256": "b607f57aa1d566bb702ab1706f1128679377194dffe420ff9313943c9b71a77a"
+    },
+    {
+      "article": "MS17-Swift 游戏测试-用小规模穷举对照验证求解器.md",
+      "from": "Swift macOS 开发实战·扫雷篇 17｜Swift 游戏测试：用小规模穷举对照验证求解器",
+      "to": "Swift macOS 游戏开发实战｜扫雷 17｜Swift 游戏测试：用小规模穷举对照验证求解器",
+      "beforeSha256": "6fc31728aad32769b34c18a9aaea602192e3a95b53a7e59a889c385f96ac796b",
+      "afterSha256": "287d64ff7221f2a11e1ec42205782227d05aeca3c4913bceead1b6b535da99e3"
+    },
+    {
+      "article": "MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
+      "from": "Swift macOS 开发实战·扫雷篇 18｜从 Swift 项目到 DMG：资源、签名与交付复盘",
+      "to": "Swift macOS 游戏开发实战｜扫雷 18｜从 Swift 项目到 DMG：资源、签名与交付复盘",
+      "beforeSha256": "5aa9947a97e5dfd2e049dd10ab7fed1bf14100f4922c656b0169a8dcf0e8ea6e",
+      "afterSha256": "c0793bd671ffe46a71c58ec784369ee588bf82b123ded0490a10622d43f2ed7c"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 08｜Swift 后台计算：取消任务后怎样隔离过期结果
+# Swift macOS 游戏开发实战｜扫雷 08｜Swift 后台计算：取消任务后怎样隔离过期结果
 
 ![扫雷篇 08 · 后台任务与取消](images/MS08-cover.png)
 

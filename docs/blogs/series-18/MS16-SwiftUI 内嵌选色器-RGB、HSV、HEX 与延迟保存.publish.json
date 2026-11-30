@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS16",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
+  "title": "Swift macOS 游戏开发实战｜扫雷 16｜SwiftUI 内嵌选色器：RGB、HSV、HEX 与延迟保存",
   "description": "围绕 SwiftUI 内嵌选色器，将 RGB 模型、HSV 拖动和 HEX 文本统一到同一颜色状态。分析灰黑色的色相保留、非法输入草稿、即时预览和延迟保存，说明切换亮暗角色与关闭设置时如何同步数据，减少窗口依赖与重复落盘。",
   "tags": [
     "Swift",

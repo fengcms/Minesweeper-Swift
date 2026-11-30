@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "local-release-inventory",
-  "series": "Swift macOS 开发实战·扫雷篇",
+  "series": "Swift macOS 游戏开发实战｜扫雷",
   "platform": "csdn",
   "pathBase": "manifest-directory",
   "publishOrder": "MS01 → MS18",

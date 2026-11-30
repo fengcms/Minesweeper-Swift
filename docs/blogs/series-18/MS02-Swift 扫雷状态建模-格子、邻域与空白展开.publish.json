@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS02",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 02｜Swift 扫雷状态建模：格子、邻域与空白展开",
+  "title": "Swift macOS 游戏开发实战｜扫雷 02｜Swift 扫雷状态建模：格子、邻域与空白展开",
   "description": "从扫雷格子的一维编号与二维坐标转换入手，使用 Swift 集合表达地雷、旗帜和已揭区域。通过跨行邻域反例与空白展开过程，说明边界检查、待处理栈、去重和胜负判断如何共用一套规则，并通过小棋盘独立验证。",
   "tags": [
     "Swift",

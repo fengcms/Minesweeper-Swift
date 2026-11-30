@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 13｜Swift Codable 存档恢复：状态校验与失败边界
+# Swift macOS 游戏开发实战｜扫雷 13｜Swift Codable 存档恢复：状态校验与失败边界
 
 ![扫雷篇 13 · 存档校验与恢复](images/MS13-cover.png)
 

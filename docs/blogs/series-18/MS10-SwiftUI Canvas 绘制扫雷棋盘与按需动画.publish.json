@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS10",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
+  "title": "Swift macOS 游戏开发实战｜扫雷 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
   "description": "使用 SwiftUI Canvas 绘制扫雷棋盘，从可用空间推导格子边长，并让绘制与输入命中共用几何信息。结合 TimelineView、揭格反馈与终局显示，说明按需推进动画和减少动态效果的处理，同时交代自绘界面的实现成本。",
   "tags": [
     "Swift",

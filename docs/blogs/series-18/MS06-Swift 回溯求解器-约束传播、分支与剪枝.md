@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 06｜Swift 回溯求解器：约束传播、分支与剪枝
+# Swift macOS 游戏开发实战｜扫雷 06｜Swift 回溯求解器：约束传播、分支与剪枝
 
 ![扫雷篇 06 · 回溯传播与剪枝](images/MS06-cover.png)
 

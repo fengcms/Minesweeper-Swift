@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS08",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+  "title": "Swift macOS 游戏开发实战｜扫雷 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
   "description": "围绕 Swift 扫雷的后台布局计算，说明任务取消与结果写回资格为何需要分别处理。通过旧任务返回、新局已经开始的时序案例，分析 generation 代次、快照和统一失效入口，避免过期结果修改新棋盘、计时、音效与保存状态。",
   "tags": [
     "Swift",

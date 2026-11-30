@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "MS01",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战·扫雷篇 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验",
+  "title": "Swift macOS 游戏开发实战｜扫雷 01｜用 Swift 开发原生扫雷，如何划分规则与桌面体验",
   "description": "以 Swift 原生扫雷项目为例，梳理规则核心与 macOS 桌面应用的职责边界。沿一次点击说明 Game、Session、SwiftUI 和 AppKit 如何协作，再用完整对局组织验收，明确经典模式、容易模式及可交付体验各自需要承担的责任。",
   "tags": [
     "Swift",

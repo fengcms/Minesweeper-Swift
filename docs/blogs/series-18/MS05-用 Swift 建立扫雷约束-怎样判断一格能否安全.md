@@ -1,4 +1,4 @@
-# Swift macOS 开发实战·扫雷篇 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全
+# Swift macOS 游戏开发实战｜扫雷 05｜用 Swift 建立扫雷约束：怎样判断一格能否安全
 
 ![扫雷篇 05 · 安全布局约束](images/MS05-cover.png)
 
