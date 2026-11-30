@@ -150,4 +150,4 @@ public struct Game: Codable, Sendable {
 
 各位看官，你在小项目中怎样判断模块划分是否合适？欢迎结合一次具体需求变更聊聊。如果本文对你有帮助，欢迎点赞、收藏，也欢迎关注我的博客，谢谢大家！
 
-> **本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！**
+> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**

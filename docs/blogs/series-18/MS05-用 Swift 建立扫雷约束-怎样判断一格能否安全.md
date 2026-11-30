@@ -137,4 +137,4 @@ public static func solve(count: Int, total: Int, equations: [Equation], safe: Se
 
 各位看官，你还会用哪些小例子检查约束有没有漏写？欢迎在评论区补充。如果本文对你有帮助，欢迎点赞、收藏，也欢迎关注我的博客，谢谢大家！
 
-> **本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！**
+> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**

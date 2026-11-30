@@ -137,4 +137,4 @@ func remove() { if let monitor { NSEvent.removeMonitor(monitor) }; monitor = nil
 
 各位看官，设置关闭后是否自动继续游戏，你会怎样选择？欢迎结合实际操作场景讨论。如果本文对你有帮助，欢迎点赞、收藏，也欢迎关注我的博客，谢谢大家！
 
-> **本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！**
+> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**

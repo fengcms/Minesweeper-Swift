@@ -27,8 +27,17 @@ def verify():
     title_changes=json.loads((ROOT/'publishing/title-changes.json').read_text())['changes']
     titles={x['article']:x for x in title_changes}
     assert len(titles)==18
+    signature_log=json.loads((ROOT/'publishing/signature-changes.json').read_text())
+    signature_changes={x['article']:x for x in signature_log['changes']}
     for name,sha in baseline.items():
         data=(ROOT/name).read_bytes()
+        if name in signature_changes:
+            change=signature_changes[name]
+            assert hashlib.sha256(data).hexdigest()==change['afterSha256']
+            text=data.decode()
+            assert text.count(signature_log['to'])==1
+            data=text.replace(signature_log['to'],signature_log['from'],1).encode()
+            assert hashlib.sha256(data).hexdigest()==change['beforeSha256']
         if name in titles:
             change=titles[name]
             assert hashlib.sha256(data).hexdigest()==change['afterSha256']

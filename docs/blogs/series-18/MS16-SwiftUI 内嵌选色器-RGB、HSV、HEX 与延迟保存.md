@@ -165,4 +165,4 @@ private func scheduleColorSave() {
 
 各位看官，选色器变成灰黑以后，你怎样保留用户之前选择的色相？欢迎交流实现中遇到的问题。如果本文对你有帮助，欢迎点赞、收藏，也欢迎关注我的博客，谢谢大家！
 
-> **本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！**
+> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**

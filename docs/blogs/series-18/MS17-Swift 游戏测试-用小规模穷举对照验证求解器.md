@@ -155,4 +155,4 @@ swiftc -parse-as-library -I "$binary_dir/Modules" Sources/MinesweeperApp/Session
 
 各位看官，除了小系统穷举，你还会用什么独立方法核对求解器？欢迎分享验证思路。如果本文对你有帮助，欢迎点赞、收藏，也欢迎关注我的博客，谢谢大家！
 
-> **本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！**
+> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**

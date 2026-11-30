@@ -47,7 +47,7 @@ for item in items:
     for back, title in re.findall(r'^- 第 (\d+) 篇《(.+)》。$', text, re.M):
         back = int(back)
         assert back < number and items[back-1]['title'] == title
-    signature = '本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！'
+    signature = '本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！'
     assert text.count(signature) == 1 and '欢迎点赞、收藏' in text and '关注我的博客' in text
     assert '大家好，我是 FungLeo' not in text
     assert '{{CODE' not in text and not re.search(r'TODO|待补图|占位图', text)

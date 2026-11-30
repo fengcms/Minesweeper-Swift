@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-30",
+  "from": "本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！",
+  "to": "本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！",
+  "changes": [
+    {
+      "article": "MS01-用 Swift 开发原生扫雷-如何划分规则与桌面体验.md",
+      "beforeSha256": "b578cef8c092fc94e7920ad6ac6e37a256c1df51cc36a60682ea846af62800e5",
+      "afterSha256": "d999fe5a2758c7a9daf247d1c80bfb7ef0bde4fb0c77fab07caaf3338d3db5bb"
+    },
+    {
+      "article": "MS02-Swift 扫雷状态建模-格子、邻域与空白展开.md",
+      "beforeSha256": "e38077868e01b315415e4fae3eaf5856206d4d4644dfb4352fdb220662d7d8cb",
+      "afterSha256": "92ee1cd8ae91421a15a7c38f5cc79758b43dfc11233133f8efd6e099f133d3f5"
+    },
+    {
+      "article": "MS03-扫雷首击安全怎么实现-从避开一格到保护邻域.md",
+      "beforeSha256": "1172d9022b4c4a4e423dc0c5362df78e91b71ae731233cfa9f2b705644a97b61",
+      "afterSha256": "e2d24ff34ee1d27c413f0603cd42b52dced1bc3248a71e3a40960b90fe5e2606"
+    },
+    {
+      "article": "MS04-扫雷插旗与双击展开-数量正确为什么仍会触雷.md",
+      "beforeSha256": "098fbc008d2ea9c5ad168f16cf3a75a00457bba9504ab26b3f1921b3ce01d7ff",
+      "afterSha256": "4171ce4d96c9a4bb573bd1bbefca0256863fed615f0448a17f7edae8f376bd25"
+    },
+    {
+      "article": "MS05-用 Swift 建立扫雷约束-怎样判断一格能否安全.md",
+      "beforeSha256": "410bb3ac9c3c30d756e83a363117e9a4a3d1cbf68099566d32cf50f2133e2e23",
+      "afterSha256": "8c52f6a887a9a87ac01f85c2cee84f20e74b058c2e1c0f1393c2eb13877ccc60"
+    },
+    {
+      "article": "MS06-Swift 回溯求解器-约束传播、分支与剪枝.md",
+      "beforeSha256": "f2d5c2facda7bb0298183e6ffd54889318718eb0f83f5cfc92ca6e1cf889370b",
+      "afterSha256": "7364d6dbe106eb4b640098e08e4f3b1629429c4b76526de845ef90de90878b9a"
+    },
+    {
+      "article": "MS07-动态布雷为何集中在顶部-局部换雷与搜索偏向.md",
+      "beforeSha256": "cbc3d917cb27fa23782424d84e4d362d371a4a678e0be613911c01809e4ee124",
+      "afterSha256": "9c37cd8962a37f23f3a1e2d1cd2ac031d5cdd6097f11d22ca1e5b0b828f6b3e7"
+    },
+    {
+      "article": "MS08-Swift 后台计算-取消任务后怎样隔离过期结果.md",
+      "beforeSha256": "af8981cd3296c547585d8c714420957b700cb4b0c2b2a35f6f2437381d2ca6da",
+      "afterSha256": "1dd1a120bd571da72fb75e303e36968fe1d8f211b95dfe2b09860cc504d71ebd"
+    },
+    {
+      "article": "MS09-加载提示不该闪烁-把忙碌、提示和动画分开.md",
+      "beforeSha256": "ef8501560e2422d5747a5c295b7c006c848047a5cd03d6cac8aff4a2a163c5d1",
+      "afterSha256": "a1f90187b7d897720d45c15f4deeeb427ed012ee6551d1ff9910b4f42ce197ce"
+    },
+    {
+      "article": "MS10-SwiftUI Canvas 绘制扫雷棋盘与按需动画.md",
+      "beforeSha256": "6639be2c0ad38421aaaf2c7be76acea762452ccf4587548ef80863d08ea6c7b1",
+      "afterSha256": "41cdf541a6cb5d887632ff256d3bfa43341613f1fd071d2636dcf1bc0f932920"
+    },
+    {
+      "article": "MS11-SwiftUI 与 AppKit 协作处理鼠标、键盘和焦点.md",
+      "beforeSha256": "396b3fb8d259080d057d1b83570f52e9c8d8ca8fdfae077eb203b56ff2e6cc86",
+      "afterSha256": "a14b2da78df9e8015746c1cad7fabd3f69daf10bb9afa789e3a28dd86cf993f3"
+    },
+    {
+      "article": "MS12-扫雷计时与成绩-有效时长、放弃与纪录去重.md",
+      "beforeSha256": "fcac665bbfa5e1eeb1120b36a49e108226a19e03de7f86086f12eecc379e4a04",
+      "afterSha256": "e03347695bc051a6b0d80186c42e72f0b7c6404663cce872a173094a27f72447"
+    },
+    {
+      "article": "MS13-Swift Codable 存档恢复-状态校验与失败边界.md",
+      "beforeSha256": "e5cab2f3c96726abea3c15faf042f3e98f7580cd210a8ffce891a1c934ef99e1",
+      "afterSha256": "c5f886f4fdcc0e08e845d29a017969b8550c07a1b620c722dd0eb65e0d910bef"
+    },
+    {
+      "article": "MS14-macOS 全屏中的设置面板-从独立窗口到附属面板.md",
+      "beforeSha256": "66e64b19f3685673b90984dbd801f9a65e991edbf5c77a1658967083d994b99a",
+      "afterSha256": "b01aec79e8acda7e7a6b26c85b69a8b8e35d68d590798aa9f78f230ec24ad418"
+    },
+    {
+      "article": "MS15-Swift 语义配色系统-亮暗隔离与局部容错解码.md",
+      "beforeSha256": "16454030b5adcfdd323b122ab660a53f60a7820ec5893bca9e579bb30a739104",
+      "afterSha256": "a49a537569c8ba848f43f75cf4b95c92bbde3ab89569dc8dd90475db00f54257"
+    },
+    {
+      "article": "MS16-SwiftUI 内嵌选色器-RGB、HSV、HEX 与延迟保存.md",
+      "beforeSha256": "b607f57aa1d566bb702ab1706f1128679377194dffe420ff9313943c9b71a77a",
+      "afterSha256": "6ade58c14cda12abaa090ad988f04f9c6994b9824b717224ed827d7a32278215"
+    },
+    {
+      "article": "MS17-Swift 游戏测试-用小规模穷举对照验证求解器.md",
+      "beforeSha256": "287d64ff7221f2a11e1ec42205782227d05aeca3c4913bceead1b6b535da99e3",
+      "afterSha256": "4497942e6fe4ace6807543fa29a4f7b748a4c1f71655c6d4012f5bc21ab01724"
+    },
+    {
+      "article": "MS18-从 Swift 项目到 DMG-资源、签名与交付复盘.md",
+      "beforeSha256": "c0793bd671ffe46a71c58ec784369ee588bf82b123ded0490a10622d43f2ed7c",
+      "afterSha256": "9fd91a3a90c99c887413b0cee9e8a481e5df5c4a959655d4e830ad8593feba1a"
+    }
+  ]
+}

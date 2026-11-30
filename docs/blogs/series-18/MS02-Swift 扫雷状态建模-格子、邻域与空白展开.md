@@ -138,4 +138,4 @@ public var structurallyValid: Bool {
 
 各位看官，如果你也写过棋盘类游戏，欢迎分享邻域计算和边界检查中遇到的问题。如果本文对你有帮助，欢迎点赞、收藏，也欢迎关注我的博客，谢谢大家！
 
-> **本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！**
+> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**

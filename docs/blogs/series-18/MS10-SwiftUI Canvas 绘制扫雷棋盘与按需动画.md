@@ -143,4 +143,4 @@ BoardInput(session: session, cell: cell, focus: session.focused, revision: sessi
 
 各位看官，你遇到过绘制和命中位置不一致的问题吗？欢迎分享定位过程。如果本文对你有帮助，欢迎点赞、收藏，也欢迎关注我的博客，谢谢大家！
 
-> **本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！**
+> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**
